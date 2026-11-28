@@ -28,6 +28,22 @@ function createWeekly(){
     state,window,{},visible,()=>{},()=>{},()=>{},()=>{},()=>{});
 }
 
+function scheduledFixture(){
+ const date=weekly.days[2].date;
+ return {
+   id:'weekly-scheduled-fixture',
+   title:'Evento de teste com horário confirmado',
+   summary:'Fixture isolada para validar a distribuição diária sem depender dos eventos ativos no relógio.',
+   category:'event',
+   tags:['Teste','Horário confirmado'],
+   start_brazil:`${date}T14:00:00-03:00`,
+   end_brazil:`${date}T17:00:00-03:00`,
+   source:{name:'Fixture local',url:'https://example.invalid/weekly-fixture',confidence:'official'},
+   art:{},
+   weekly_art:{url:'',width:0,height:0,sha256:'',source_role:'missing',kind:'missing',premium:false}
+ };
+}
+
 test('Dia a dia acompanha a semana atual sem depender de datas congeladas',()=>{
  const api=createWeekly();
  assert.match(weekly.week_start,/^\d{4}-\d{2}-\d{2}$/);
@@ -41,8 +57,10 @@ test('Dia a dia acompanha a semana atual sem depender de datas congeladas',()=>{
 
 test('Eventos curados só ocupam os dias da sua janela real',()=>{
  const api=createWeekly();
- const output=weekly.days.map(day=>({date:day.date,ids:api.weeklyCuratedDayItems(day,weekly,now).map(x=>x.id)}));
- const scheduled=weekly.sections.also_happening.filter(x=>x.start_brazil&&x.end_brazil);
+ const fixture=scheduledFixture();
+ const weeklyWithFixture={...weekly,sections:{...weekly.sections,also_happening:[fixture]}};
+ const output=weekly.days.map(day=>({date:day.date,ids:api.weeklyCuratedDayItems(day,weeklyWithFixture,now).map(x=>x.id)}));
+ const scheduled=weeklyWithFixture.sections.also_happening.filter(x=>x.start_brazil&&x.end_brazil);
  assert.ok(scheduled.length>0,'existem eventos com horários confirmados');
  for(const event of scheduled){
    const start=event.start_brazil.slice(0,10),end=event.end_brazil.slice(0,10);
@@ -54,8 +72,7 @@ test('Eventos curados só ocupam os dias da sua janela real',()=>{
 
 test('Cards compactos não duplicam datas, horários indefinidos nem tags',()=>{
  const api=createWeekly();
- const guide=weekly.sections.also_happening.find(x=>x.start_brazil&&x.end_brazil);
- assert.ok(guide,'existe evento com data confirmada');
+ const guide=scheduledFixture();
  const mini=api.weeklyItemCard(guide,true);
  const full=api.weeklyItemCard(guide,false);
  assert.ok(mini.length>0&&full.length>0);
