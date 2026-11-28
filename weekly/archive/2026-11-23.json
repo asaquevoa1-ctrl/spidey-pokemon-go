@@ -464,37 +464,7 @@
         }
       }
     ],
-    "also_happening": [
-      {
-        "id": "2026-11-28-super-mega-raid-day-preview",
-        "title": "Dia de Super Megarreides de Mega Clefable",
-        "summary": "Mega Clefable estreia em Super Megarreides em 28/11, das 14h às 17h, no horário local, com Explosão Lunar+ e chance aumentada de Clefable Brilhante.",
-        "category": "raid_day",
-        "tags": [
-          "Super Mega",
-          "Raid Day",
-          "Mega Clefable",
-          "Global"
-        ],
-        "start_brazil": "2026-11-28T14:00:00-03:00",
-        "end_brazil": "2026-11-28T17:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial em português",
-          "url": "https://pokemongo.com/pt-BR/news/clefable-super-mega-raid-day-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      }
-    ]
+    "also_happening": []
   },
   "stamps": [
     {
@@ -587,15 +557,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 10,
+    "calendar_events_in_week": 9,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 9,
-    "events_in_weekly": 10,
+    "events_without_weekly_art": 8,
+    "events_in_weekly": 9,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-11-28T15:24:08.935868-03:00",
-    "current_items_filtered_at": "2026-11-28T15:24:08.917477-03:00",
+    "generated_at": "2026-11-28T18:11:15.792464-03:00",
+    "current_items_filtered_at": "2026-11-28T18:11:15.779631-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
