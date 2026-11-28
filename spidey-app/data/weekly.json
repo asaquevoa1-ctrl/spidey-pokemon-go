@@ -402,36 +402,6 @@
         }
       },
       {
-        "id": "2026-11-25-mega-metagross-raids",
-        "title": "Megarreides: Mega Metagross",
-        "summary": "Mega Metagross aparece nas Megarreides de 25 de novembro a 1º de dezembro.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Novembro 2026",
-          "Calendário",
-          "Pokémon GO"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-11-25",
-        "source": {
-          "name": "Pokémon GO Hub • calendário de novembro (comunidade)",
-          "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
-          "confidence": "verified_community"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-11-28-shadow-tornadus-weekend",
         "title": "Reides Sombrosas: Tornadus (Fim de semana 28–29)",
         "summary": "Tornadus Sombroso (Forma Encarnada) em reides sombrosas de fim de semana.",
@@ -617,15 +587,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 11,
+    "calendar_events_in_week": 10,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 10,
-    "events_in_weekly": 11,
+    "events_without_weekly_art": 9,
+    "events_in_weekly": 10,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-11-28T10:25:09.265872-03:00",
-    "current_items_filtered_at": "2026-11-28T10:25:09.246669-03:00",
+    "generated_at": "2026-11-28T15:16:39.093055-03:00",
+    "current_items_filtered_at": "2026-11-28T15:16:39.071228-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
