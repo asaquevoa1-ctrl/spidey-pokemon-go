@@ -965,7 +965,7 @@
       "id": "2026-11-25-mega-metagross-raids",
       "slug": "2026-11-25-mega-metagross-raids",
       "title": "Megarreides: Mega Metagross",
-      "summary": "Mega Metagross aparece nas Megarreides de 25 de novembro a 1º de dezembro.",
+      "summary": "Mega Metagross entra nas Megarreides após o fim de Chamados do Crepúsculo, em 30 de novembro às 20h, e permanece até 1º de dezembro às 22h, no horário local.",
       "category": "mega_raid_rotation",
       "tags": [
         "Novembro 2026",
@@ -973,16 +973,17 @@
         "Pokémon GO"
       ],
       "source": {
-        "name": "Pokémon GO Hub • calendário de novembro (comunidade)",
-        "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
-        "confidence": "verified_community"
+        "name": "Scopely Explore Support • esclarecimento oficial",
+        "url": "https://x.com/ScopelyExplore/status/2125742615702159632",
+        "confidence": "official"
       },
       "schedule": {
-        "precision": "date",
         "local_timezone": "America/Sao_Paulo",
-        "start_date": "2026-11-25",
-        "end_date": "2026-12-01",
-        "brazil_timezone": "America/Sao_Paulo"
+        "start_local": "2026-11-30T20:00:00-03:00",
+        "end_local": "2026-12-01T22:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-11-30T20:00:00-03:00",
+        "end_brazil": "2026-12-01T22:00:00-03:00"
       },
       "calendar": {
         "mode": "span"
@@ -1003,20 +1004,61 @@
         }
       ],
       "bonuses": [],
-      "notes": [],
+      "notes": [
+        "O suporte oficial esclareceu em 26/11 que Mega Metagross só ficará disponível depois que Chamados do Crepúsculo terminar, em 30/11 às 20h no horário local.",
+        "O encerramento em 1º/12 às 22h permanece apoiado pelo calendário comunitário; a publicação oficial de esclarecimento informa o novo início, mas não repete o horário final."
+      ],
       "notifications": {
         "enabled": false,
         "reason": "Programação mensal informativa, não enviar alertas sem entrega e horários validados."
       },
       "status": "published",
-      "verified_at": "2026-10-19",
+      "news": {
+        "title": "Mega Metagross: início das Megarreides corrigido oficialmente",
+        "summary": "A rotação começa em 30/11 às 20h, após Chamados do Crepúsculo, e não em 25/11 como indicava o calendário comunitário anterior.",
+        "published_on": "2026-11-26",
+        "label": "OFICIAL • HORÁRIO CORRIGIDO"
+      },
+      "updated_at": "2026-11-28T15:32:00-03:00",
+      "verified_at": "2026-11-28",
       "verification_sources": [
+        {
+          "name": "Scopely Explore Support • publicação oficial",
+          "url": "https://x.com/ScopelyExplore/status/2125742615702159632",
+          "confidence": "official"
+        },
+        {
+          "name": "NWTV • reprodução pública do esclarecimento oficial",
+          "url": "https://www.nwtv.nl/325709/scopely-verduidelijkt-moment-waarop-mega-metagross-terugkeert",
+          "confidence": "verified_community"
+        },
         {
           "name": "Pokémon GO Hub • calendário comunitário",
           "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
           "confidence": "verified_community"
+        },
+        {
+          "name": "Leek Duck • calendário comunitário da rotação",
+          "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+          "confidence": "verified_community"
         }
-      ]
+      ],
+      "audit": {
+        "classification": "official_clarification_correcting_community_calendar",
+        "canonical_fulltext_url": "https://x.com/ScopelyExplore/status/2125742615702159632",
+        "editorial_detail_pending": false,
+        "prediction_history": {
+          "previous_source": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
+          "previous_start_date": "2026-11-25",
+          "superseded_by_official_clarification_on": "2026-11-26",
+          "preserved_id": true
+        },
+        "source_scope": {
+          "official_start": "2026-11-30T20:00:00 local time",
+          "community_end": "2026-12-01T22:00:00 local time",
+          "no_unverified_bonus_added": true
+        }
+      }
     },
     {
       "id": "2026-11-04-raid-hour-altered-giratina",
