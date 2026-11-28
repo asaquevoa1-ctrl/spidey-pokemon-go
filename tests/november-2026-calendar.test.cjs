@@ -39,6 +39,31 @@ test('Clefable announcement completes the November raid day preview without repl
  assert.equal(e.gpx.enabled,false);
  assert.equal(e.audit.prediction_history.preserved_id,true);
 });
+test('official Mega Metagross clarification replaces the old community start without changing its ID',()=>{
+ const e=find('2026-11-25-mega-metagross-raids');
+ assert.equal(e.source.confidence,'official');
+ assert.equal(e.schedule.start_local,'2026-11-30T20:00:00-03:00');
+ assert.equal(e.schedule.end_local,'2026-12-01T22:00:00-03:00');
+ assert.equal(e.audit.prediction_history.previous_start_date,'2026-11-25');
+ assert.equal(e.audit.prediction_history.preserved_id,true);
+ assert.ok(e.notes.some(n=>n.includes('só ficará disponível depois')));
+ assert.equal(e.gpx.enabled,false);
+});
+test('Mega Metagross leaves current surfaces exactly at the corrected closing boundary',()=>{
+ const e=find('2026-11-25-mega-metagross-raids');
+ const app=fs.readFileSync('spidey-app/app.js','utf8');
+ const context={window:{},Date,Number,Boolean,Intl};
+ vm.createContext(context);
+ vm.runInContext(fs.readFileSync('spidey-app/date-only.js','utf8'),context);
+ context.getBrazilRange=event=>({
+   start:new Date(event.schedule.start_brazil||event.schedule.start_local),
+   end:new Date(event.schedule.end_brazil||event.schedule.end_local)
+ });
+ const source=app.slice(app.indexOf('function eventVisibleInPublicAgenda'),app.indexOf('function isEventActive'));
+ vm.runInContext(source,context);
+ assert.equal(context.eventVisibleInPublicAgenda(e,new Date('2026-12-02T00:59:59.999Z')),true);
+ assert.equal(context.eventVisibleInPublicAgenda(e,new Date('2026-12-02T01:00:00.000Z')),false);
+});
 test('Twilight Wishes preview was completed from the official announcement without changing its ID',()=>{
  const e=find('2026-11-24-twilight-wishes-preview');
  assert.equal(e.source.confidence,'official');
