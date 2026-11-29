@@ -30,36 +30,7 @@
     {
       "date": "2026-11-27",
       "weekday": "friday",
-      "items": [
-        {
-          "id": "2026-11-27-clefable-global-challenge",
-          "title": "Desafio Global de Mega Clefable",
-          "summary": "Complete Batalhas de Reide com a comunidade global para ampliar os bônus posteriores de Mega Clefable.",
-          "category": "evento_especial",
-          "tags": [
-            "Mega Clefable",
-            "Desafio Global",
-            "Global"
-          ],
-          "start_brazil": "2026-11-27T22:00:00-03:00",
-          "end_brazil": "2026-11-29T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/clefable-super-mega-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-11-28",
@@ -83,34 +54,6 @@
             "name": "Pokémon GO Hub • calendário de novembro (comunidade)",
             "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
             "confidence": "verified_community"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-11-27-clefable-global-challenge",
-          "title": "Desafio Global de Mega Clefable",
-          "summary": "Complete Batalhas de Reide com a comunidade global para ampliar os bônus posteriores de Mega Clefable.",
-          "category": "evento_especial",
-          "tags": [
-            "Mega Clefable",
-            "Desafio Global",
-            "Global"
-          ],
-          "start_brazil": "2026-11-27T22:00:00-03:00",
-          "end_brazil": "2026-11-29T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/clefable-super-mega-raid-day-2026",
-            "confidence": "official"
           },
           "art": {},
           "weekly_art": {
@@ -158,34 +101,6 @@
             "kind": "missing",
             "premium": false
           }
-        },
-        {
-          "id": "2026-11-27-clefable-global-challenge",
-          "title": "Desafio Global de Mega Clefable",
-          "summary": "Complete Batalhas de Reide com a comunidade global para ampliar os bônus posteriores de Mega Clefable.",
-          "category": "evento_especial",
-          "tags": [
-            "Mega Clefable",
-            "Desafio Global",
-            "Global"
-          ],
-          "start_brazil": "2026-11-27T22:00:00-03:00",
-          "end_brazil": "2026-11-29T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/clefable-super-mega-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
         }
       ]
     }
@@ -209,34 +124,6 @@
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/twilight-wishes-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-11-27-clefable-global-challenge",
-        "title": "Desafio Global de Mega Clefable",
-        "summary": "Complete Batalhas de Reide com a comunidade global para ampliar os bônus posteriores de Mega Clefable.",
-        "category": "evento_especial",
-        "tags": [
-          "Mega Clefable",
-          "Desafio Global",
-          "Global"
-        ],
-        "start_brazil": "2026-11-27T22:00:00-03:00",
-        "end_brazil": "2026-11-29T01:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial em português",
-          "url": "https://pokemongo.com/pt-BR/news/clefable-super-mega-raid-day-2026",
           "confidence": "official"
         },
         "art": {},
@@ -557,15 +444,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 9,
+    "calendar_events_in_week": 8,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 8,
-    "events_in_weekly": 9,
+    "events_without_weekly_art": 7,
+    "events_in_weekly": 8,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-11-28T23:25:43.732015-03:00",
-    "current_items_filtered_at": "2026-11-28T23:25:43.713267-03:00",
+    "generated_at": "2026-11-29T07:48:59.044559-03:00",
+    "current_items_filtered_at": "2026-11-29T07:48:59.029619-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
