@@ -451,8 +451,8 @@
     "events_without_weekly_art": 7,
     "events_in_weekly": 8,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-11-29T16:28:33.919369-03:00",
-    "current_items_filtered_at": "2026-11-29T16:28:33.900400-03:00",
+    "generated_at": "2026-11-29T22:34:10.446294-03:00",
+    "current_items_filtered_at": "2026-11-29T22:34:10.433345-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
