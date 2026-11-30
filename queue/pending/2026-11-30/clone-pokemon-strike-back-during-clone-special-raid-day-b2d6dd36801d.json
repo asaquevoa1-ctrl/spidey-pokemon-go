@@ -1,0 +1,21 @@
+{
+  "titulo": "📰 Clone Pokémon strike back during Clone Special Raid Day!",
+  "mensagem": "Clone Pokémon strike back during Clone Special Raid Day!\n\n🔗 https://pokemongo.com/news/clone-special-raid-day-2026\n\n🔎 Fonte operacional: PokeMiners #miner-bot",
+  "url": "https://pokemongo.com/news/clone-special-raid-day-2026",
+  "source_channel_url": "https://discord.com/channels/1139279003451150467/1550962794814373898/1577022752899076138",
+  "image_url": "https://lh3.googleusercontent.com/aG9yK7gdGOfhtN-f24ejvJ5EnURdM8-aIBflBnO1Zt7iOm4sbKtMj06Duu9YO5UEh87wZMZFGhtaHkbU8CB9HS7I30hu8hXGG8DCXkTvTrEb",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "media_policy": "source_first",
+  "_source_id": "pokeminers-1577022752899076138",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-11-30T23:38:20.736720+00:00"
+}
