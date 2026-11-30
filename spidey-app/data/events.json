@@ -2623,7 +2623,7 @@
       },
       "status": "published",
       "verified_at": "2026-11-04",
-      "updated_at": "2026-11-04T07:27:00-03:00",
+      "updated_at": "2026-11-26T10:42:00-03:00",
       "verification_sources": [
         {
           "name": "Pokémon GO • anúncio completo",
@@ -2659,12 +2659,16 @@
           "observed_tasks": [
             {
               "task": "Use um Módulo Atrair em uma Poképarada",
-              "rewards": ["Applin"],
+              "rewards": [
+                "Applin"
+              ],
               "classification": "verified_community_observation"
             },
             {
               "task": "Choque um Ovo",
-              "rewards": ["Maschiff"],
+              "rewards": [
+                "Maschiff"
+              ],
               "classification": "verified_community_observation"
             }
           ]
@@ -2682,9 +2686,14 @@
           "observed_tasks": [
             {
               "task": "Use um Incenso",
-              "rewards": ["Bramblin"],
+              "rewards": [
+                "Bramblin"
+              ],
               "classification": "verified_community_observation",
-              "confirmed_by": ["Leek Duck", "Pokémon GO Hub"]
+              "confirmed_by": [
+                "Leek Duck",
+                "Pokémon GO Hub"
+              ]
             },
             {
               "task": "Vença uma Reide",
@@ -2693,25 +2702,45 @@
                 "Drifblim com fantasia Travessura de Halloween"
               ],
               "classification": "verified_community_observation",
-              "confirmed_by": ["Leek Duck", "Pokémon GO Hub"]
+              "confirmed_by": [
+                "Leek Duck",
+                "Pokémon GO Hub"
+              ]
             },
             {
               "task": "Capture 10 Pokémon",
-              "rewards": ["Electrike", "Flamigo", "Greavard", "Cottonee com coroa de flores"],
+              "rewards": [
+                "Electrike",
+                "Flamigo",
+                "Greavard",
+                "Cottonee com coroa de flores"
+              ],
               "classification": "verified_community_observation",
               "note": "Cottonee com coroa de flores aparece no levantamento do Leek Duck, mas não na tabela do Pokémon GO Hub."
             },
             {
               "task": "Explore 1 km",
-              "rewards": ["Staryu", "Elgyem"],
+              "rewards": [
+                "Staryu",
+                "Elgyem"
+              ],
               "classification": "verified_community_observation",
-              "confirmed_by": ["Leek Duck", "Pokémon GO Hub"]
+              "confirmed_by": [
+                "Leek Duck",
+                "Pokémon GO Hub"
+              ]
             },
             {
               "task": "Gire uma Poképarada que você ainda não visitou",
-              "rewards": ["1 Doce Raro GG", "10.000 Poeiras Estelares"],
+              "rewards": [
+                "1 Doce Raro GG",
+                "10.000 Poeiras Estelares"
+              ],
               "classification": "verified_community_observation",
-              "confirmed_by": ["Leek Duck", "Pokémon GO Hub"]
+              "confirmed_by": [
+                "Leek Duck",
+                "Pokémon GO Hub"
+              ]
             },
             {
               "task": "Megaevolua um Pokémon",
@@ -2733,7 +2762,6 @@
         "published_on": "2026-11-02",
         "label": "OFICIAL + COMUNIDADE • FASE ATUAL CONFERIDA"
       },
-      "updated_at": "2026-11-26T10:42:00-03:00",
       "audit": {
         "classification": "official_event_with_verified_community_task_observations",
         "editorial_detail_pending": false,
@@ -14962,7 +14990,12 @@
       "title": "Inteleon Gigamax — limite de Reides a Distância",
       "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
       "category": "event_bonus_window",
-      "tags": ["Pokémon GO oficial", "Global", "Inteleon Gigamax", "Reides a Distância"],
+      "tags": [
+        "Pokémon GO oficial",
+        "Global",
+        "Inteleon Gigamax",
+        "Reides a Distância"
+      ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
         "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
@@ -14976,15 +15009,27 @@
         "start_brazil": "2026-12-04T21:00:00-03:00",
         "end_brazil": "2026-12-06T01:00:00-03:00"
       },
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Bônus global sem coordenadas ou rota específica."},
+      "gpx": {
+        "enabled": false,
+        "reason": "Bônus global sem coordenadas ou rota específica."
+      },
       "notes": [
         "Esta janela altera somente o limite diário de Reides a Distância; o anúncio não afirma participação remota na Batalha Max de Inteleon.",
         "Janela oficial original: 04/12 às 16h a 05/12 às 20h PST (GMT−8)."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "related_news_id": "official-news-gigantamax-inteleon-max-battle-day-2026"
@@ -14995,7 +15040,12 @@
       "title": "Inteleon Gigamax — bônus de exploração",
       "summary": "Em 05/12, da meia-noite às 17h locais, ficam ativos 2× Partículas Max ao explorar e 1/4 da distância para recebê-las.",
       "category": "event_bonus_window",
-      "tags": ["Pokémon GO oficial", "Global", "Inteleon Gigamax", "Partículas Max"],
+      "tags": [
+        "Pokémon GO oficial",
+        "Global",
+        "Inteleon Gigamax",
+        "Partículas Max"
+      ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
         "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
@@ -15009,10 +15059,19 @@
         "start_brazil": "2026-12-05T00:00:00-03:00",
         "end_brazil": "2026-12-05T17:00:00-03:00"
       },
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Bônus global de exploração sem coordenadas ou rota específica."},
+      "gpx": {
+        "enabled": false,
+        "reason": "Bônus global de exploração sem coordenadas ou rota específica."
+      },
       "bonuses": [
         "2× mais Partículas Max ao explorar.",
         "1/4 da distância de aventura para receber Partículas Max."
@@ -15020,7 +15079,10 @@
       "notes": [
         "Para os bônus entrarem em vigor, é preciso primeiro coletar todas as Partículas Max disponíveis no menu Proximidades."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "related_news_id": "official-news-gigantamax-inteleon-max-battle-day-2026"
@@ -17830,14 +17892,25 @@
       "title": "Preparem-se para o Evento de Celebração de Pokémon Champions!",
       "summary": "De 8 a 14/12, o evento oficial conecta Pokémon GO, Pokémon HOME e Pokémon Champions com encontros, reides, bônus do Passe GO, Doces Raros de Pesquisa de Campo e uma campanha própria no Pokémon Champions.",
       "category": "official_update",
-      "tags": ["Novidade", "Pokémon GO oficial", "Pokémon Champions", "Destinos dos Sonhos"],
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Pokémon Champions",
+        "Destinos dos Sonhos"
+      ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
         "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
         "confidence": "official"
       },
-      "calendar": {"mode": "hidden"},
-      "presentation": {"requires_art": false, "fallback_visual": "none", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none",
+        "no_unverified_poster": true
+      },
       "news": {
         "title": "Celebração de Pokémon Champions: evento, reides e campanha no Pokémon HOME",
         "summary": "O anúncio confirma o evento de 8 a 14/12, a rotação sazonal de reides de cinco estrelas de 9 a 15/12, o resgate do Passe GO até 16/12 e a campanha vinculada ao Pokémon Champions até 18/12.",
@@ -17849,7 +17922,10 @@
         "A página oficial do Pokémon HOME foi consultada para registrar a campanha no Pokémon Champions em sua janela própria, sem confundi-la com o evento do Pokémon GO.",
         "As tarefas individuais da Pesquisa de Campo e do Passe GO não foram publicadas; somente recompensas e bônus anunciados estão resumidos."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "updated_at": "2026-11-25T22:00:00Z",
@@ -17874,14 +17950,26 @@
       "title": "O Pokémon Agente Secreto está em uma missão importante. Preparem-se para o Dia de Batalhas Max com Inteleon Gigamax.",
       "summary": "O anúncio confirma Inteleon Gigamax em Batalhas Max de seis estrelas em 05/12, das 14h às 17h locais, sua estreia Brilhante e janelas próprias de bônus.",
       "category": "official_update",
-      "tags": ["Novidade", "Pokémon GO oficial", "Inteleon Gigamax", "Batalhas Max", "Destinos dos Sonhos"],
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Inteleon Gigamax",
+        "Batalhas Max",
+        "Destinos dos Sonhos"
+      ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
         "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
         "confidence": "official"
       },
-      "calendar": {"mode": "hidden"},
-      "presentation": {"requires_art": false, "fallback_visual": "none", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none",
+        "no_unverified_poster": true
+      },
       "news": {
         "title": "Inteleon Gigamax: Dia de Batalhas Max confirmado para 5 de dezembro",
         "summary": "Além das Batalhas Max das 14h às 17h, há bônus de exploração desde a meia-noite e aumento do limite de Reides a Distância em uma janela absoluta separada.",
@@ -17893,7 +17981,10 @@
         "O guia comunitário do Pokémon GO Hub foi usado apenas para cruzamento e não acrescentou tarefas, coordenadas ou recompensas ao anúncio oficial.",
         "As tarefas individuais da Pesquisa Temporária não foram publicadas."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "updated_at": "2026-11-25T21:30:00-03:00",
@@ -17931,14 +18022,25 @@
       "title": "Liga de Batalha GO: lista oficial de problemas atualizada",
       "summary": "A página oficial, atualizada em 25/11, mantém um problema de rede em investigação, marca dois erros como corrigidos em uma versão futura e registra cinco problemas como resolvidos.",
       "category": "official_update",
-      "tags": ["Novidade", "Pokémon GO oficial", "Liga de Batalha GO", "PvP"],
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Liga de Batalha GO",
+        "PvP"
+      ],
       "source": {
         "name": "Pokémon GO • Central de Ajuda oficial",
         "url": "https://scopelyexplore.helpshift.com/hc/en/5-pokemon-go/faq/866-go-battle-league-known-issues-1793149376/",
         "confidence": "official"
       },
-      "calendar": {"mode": "hidden"},
-      "presentation": {"requires_art": false, "fallback_visual": "none", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none",
+        "no_unverified_poster": true
+      },
       "news": {
         "title": "Liga de Batalha GO: problemas conhecidos e correções a caminho",
         "summary": "Conexões adversas continuam em investigação. Partidas salvas apagadas por Pokémon inelegível e toque no Ataque Carregado acionando Ataque Ágil aparecem como corrigidos em uma versão futura.",
@@ -17951,7 +18053,10 @@
         "Resolvidos: escudo visual sem bloqueio, troca inesperada após desmaio simultâneo, animações repetidas de Ataques Ágeis, cena incorreta com Economia de bateria e HP incompleto de Mega Pokémon em Copa com limite de PC maior.",
         "A lista oficial não é completa e não informa o número nem a data da versão futura. O Spidey não atribui prazo de correção."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial de suporte; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial de suporte; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-26",
       "updated_at": "2026-11-26T04:05:00Z",
@@ -17979,15 +18084,29 @@
       "title": "Evento de Celebração de Pokémon Champions",
       "summary": "De 08/12 às 10h a 14/12 às 20h locais: encontros, reides, Kecleon em Poképaradas, Pesquisa de Campo com Doce Raro e um Passe GO próprio.",
       "category": "event",
-      "tags": ["Pokémon GO oficial", "Destinos dos Sonhos", "Global", "Pokémon Champions", "Passe GO"],
+      "tags": [
+        "Pokémon GO oficial",
+        "Destinos dos Sonhos",
+        "Global",
+        "Pokémon Champions",
+        "Passe GO"
+      ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
         "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
         "confidence": "official"
       },
       "verification_sources": [
-        {"name": "Pokémon GO • anúncio em inglês", "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026", "confidence": "official"},
-        {"name": "Pokémon HOME • campanha vinculada", "url": "https://news.pokemon-home.com/en/page/879.html", "confidence": "official"}
+        {
+          "name": "Pokémon GO • anúncio em inglês",
+          "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+          "confidence": "official"
+        },
+        {
+          "name": "Pokémon HOME • campanha vinculada",
+          "url": "https://news.pokemon-home.com/en/page/879.html",
+          "confidence": "official"
+        }
       ],
       "schedule": {
         "local_timezone": "America/Sao_Paulo",
@@ -17997,15 +18116,36 @@
         "start_brazil": "2026-12-08T10:00:00-03:00",
         "end_brazil": "2026-12-14T20:00:00-03:00"
       },
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Programação global; nenhuma coordenada, Poképarada, Ginásio ou rota específica foi anunciada."},
+      "gpx": {
+        "enabled": false,
+        "reason": "Programação global; nenhuma coordenada, Poképarada, Ginásio ou rota específica foi anunciada."
+      },
       "pokemon": [
-        {"name": "Charmander, Starly e Grookey", "note": "Encontros na natureza; podem ser Brilhantes, sem garantia."},
-        {"name": "Absol e Gible", "note": "Podem aparecer com sorte; formas Brilhantes possíveis, sem garantia."},
-        {"name": "Bagon, Litten e Frigibax", "note": "Reides de uma estrela; formas Brilhantes possíveis."},
-        {"name": "Raichu, Garchomp e Rillaboom", "note": "Reides de três estrelas; formas Brilhantes possíveis quando indicadas no anúncio."}
+        {
+          "name": "Charmander, Starly e Grookey",
+          "note": "Encontros na natureza; podem ser Brilhantes, sem garantia."
+        },
+        {
+          "name": "Absol e Gible",
+          "note": "Podem aparecer com sorte; formas Brilhantes possíveis, sem garantia."
+        },
+        {
+          "name": "Bagon, Litten e Frigibax",
+          "note": "Reides de uma estrela; formas Brilhantes possíveis."
+        },
+        {
+          "name": "Raichu, Garchomp e Rillaboom",
+          "note": "Reides de três estrelas; formas Brilhantes possíveis quando indicadas no anúncio."
+        }
       ],
       "bonuses": [
         "Maior chance de encontrar Kecleon em Poképaradas.",
@@ -18020,7 +18160,10 @@
         "O Passe GO gratuito é recebido automaticamente. Deluxe: US$ 4,99; Deluxe + 6 Ranques: US$ 6,99, ou preço regional equivalente; disponibilidade varia por região.",
         "O Passe anuncia encontros temáticos, Frutas Frambo Douradas, Frutas Caxí Prateadas e Passe de Batalha Premium. O Deluxe acrescenta mais encontros, Passes de Batalha Premium, MT Elite de Ataque Carregado e Doce Raro GG, sem listar tarefas individuais."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "updated_at": "2026-11-25T22:00:00Z",
@@ -18038,19 +18181,51 @@
       "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
       "summary": "De 9 a 15/12, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago terão aparições programadas na rotação sazonal; o anúncio não informa a distribuição individual.",
       "category": "raid_rotation",
-      "tags": ["Pokémon GO oficial", "Pokémon Champions", "Reides 5★", "Global"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026", "confidence": "official"},
-      "schedule": {"precision": "date", "local_timezone": "America/Sao_Paulo", "start_date": "2026-12-09", "end_date": "2026-12-15", "brazil_timezone": "America/Sao_Paulo"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "tags": [
+        "Pokémon GO oficial",
+        "Pokémon Champions",
+        "Reides 5★",
+        "Global"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "precision": "date",
+        "local_timezone": "America/Sao_Paulo",
+        "start_date": "2026-12-09",
+        "end_date": "2026-12-15",
+        "brazil_timezone": "America/Sao_Paulo"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Rotação global; nenhuma coordenada específica foi anunciada."},
-      "pokemon": [{"name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago", "note": "Aparições programadas ao longo de 9–15/12; não são prometidos simultaneamente. Brilhante possível, sem garantia."}],
+      "gpx": {
+        "enabled": false,
+        "reason": "Rotação global; nenhuma coordenada específica foi anunciada."
+      },
+      "pokemon": [
+        {
+          "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago",
+          "note": "Aparições programadas ao longo de 9–15/12; não são prometidos simultaneamente. Brilhante possível, sem garantia."
+        }
+      ],
       "notes": [
         "O Fundo Especial só estará disponível durante o evento principal, de 8/12 às 10h a 14/12 às 20h locais, e não é garantido.",
         "O anúncio não fornece dias ou horários individuais para cada chefe; nenhuma divisão foi inferida."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "related_news_id": "official-news-pokemon-champions-celebration-2026"
@@ -18061,8 +18236,16 @@
       "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
       "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
       "category": "go_pass_deadline",
-      "tags": ["Pokémon GO oficial", "Pokémon Champions", "Global"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026", "confidence": "official"},
+      "tags": [
+        "Pokémon GO oficial",
+        "Pokémon Champions",
+        "Global"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+        "confidence": "official"
+      },
       "schedule": {
         "local_timezone": "America/Sao_Paulo",
         "start_local": "2026-12-14T20:00:00-03:00",
@@ -18071,12 +18254,26 @@
         "start_brazil": "2026-12-14T20:00:00-03:00",
         "end_brazil": "2026-12-16T20:00:00-03:00"
       },
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Prazo global de resgate; nenhuma coordenada específica foi anunciada."},
-      "notes": ["Somente recompensas já desbloqueadas; não é uma extensão do evento nem do período para ganhar Pontos GO."],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "gpx": {
+        "enabled": false,
+        "reason": "Prazo global de resgate; nenhuma coordenada específica foi anunciada."
+      },
+      "notes": [
+        "Somente recompensas já desbloqueadas; não é uma extensão do evento nem do período para ganhar Pontos GO."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "related_news_id": "official-news-pokemon-champions-celebration-2026"
@@ -18087,8 +18284,17 @@
       "title": "Pokémon GO → HOME → Champions — campanha vinculada",
       "summary": "De 08/12 às 01:00 UTC a 18/12 às 14:59 UTC, Pokémon capturados no GO podem visitar o Pokémon Champions pelo HOME para liberar recompensas no Champions.",
       "category": "crossover_campaign",
-      "tags": ["Pokémon HOME oficial", "Pokémon Champions", "Pokémon GO", "Global"],
-      "source": {"name": "Pokémon HOME • anúncio oficial", "url": "https://news.pokemon-home.com/en/page/879.html", "confidence": "official"},
+      "tags": [
+        "Pokémon HOME oficial",
+        "Pokémon Champions",
+        "Pokémon GO",
+        "Global"
+      ],
+      "source": {
+        "name": "Pokémon HOME • anúncio oficial",
+        "url": "https://news.pokemon-home.com/en/page/879.html",
+        "confidence": "official"
+      },
       "schedule": {
         "local_timezone": "UTC",
         "start_local": "2026-12-08T01:00:00Z",
@@ -18097,10 +18303,19 @@
         "start_brazil": "2026-12-07T22:00:00-03:00",
         "end_brazil": "2026-12-18T11:59:00-03:00"
       },
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
       "locations": [],
-      "gpx": {"enabled": false, "reason": "Campanha digital global; não envolve coordenadas ou rota."},
+      "gpx": {
+        "enabled": false,
+        "reason": "Campanha digital global; não envolve coordenadas ou rota."
+      },
       "bonuses": [
         "Um conjunto de roupa do Professor Willow no Pokémon Champions, resgatável uma vez.",
         "Até 10 Bilhetes de Treino no Pokémon Champions: um pela primeira visita de um Pokémon do GO descoberto em cada uma das dez regiões listadas no anúncio."
@@ -18110,7 +18325,10 @@
         "As recompensas chegam à caixa de mensagens do Pokémon Champions; não são itens do Pokémon GO.",
         "Pokémon obtidos fora do Pokémon GO não liberam essas recompensas."
       ],
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."},
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
       "status": "published",
       "verified_at": "2026-11-25",
       "related_news_id": "official-news-pokemon-champions-celebration-2026"
@@ -18210,6 +18428,55 @@
         "Nenhum Pokémon, bônus, Brilhante, tarefa ou horário foi inferido do título."
       ],
       "related_news_id": "official-news-auto-51ffde89c630"
+    },
+    {
+      "id": "official-news-auto-d2bd472f9bd5",
+      "slug": "official-news-auto-d2bd472f9bd5",
+      "content_type": "news",
+      "title": "Os Pokémon Clones contra-atacam durante o Dia de Reides Especial: Clones!",
+      "summary": "Novo comunicado oficial do Pokémon GO. Confira os detalhes na fonte; horários, recompensas e participação só entram no Calendário depois de verificação.",
+      "category": "official_update",
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Atualização automática"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+        "confidence": "official"
+      },
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none"
+      },
+      "news": {
+        "title": "Os Pokémon Clones contra-atacam durante o Dia de Reides Especial: Clones!",
+        "summary": "Novo comunicado oficial do Pokémon GO. Confira os detalhes na fonte; horários, recompensas e participação só entram no Calendário depois de verificação.",
+        "published_on": "2026-11-30",
+        "label": "OFICIAL • NOVO"
+      },
+      "notes": [
+        "Esta notícia foi identificada automaticamente na página de notícias do Pokémon GO.",
+        "A fonte é oficial, mas o Spidey ainda não verificou individualmente o cronograma, os Pokémon, as recompensas ou os bônus desta publicação.",
+        "Não confundir uma notícia detectada com evento confirmado no calendário; utilize o link do comunicado para consultar o texto completo."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "A notícia não tem horário de evento validado."
+      },
+      "status": "published",
+      "verified_at": "2026-11-30",
+      "updated_at": "2026-11-30T00:00:00+00:00",
+      "audit": {
+        "classification": "official_headline_only",
+        "editorial_detail_pending": true,
+        "automatic_index_discovery": true,
+        "not_a_calendar_event": true
+      }
     }
   ],
   "updated_at": "2026-11-26T04:05:00Z"
