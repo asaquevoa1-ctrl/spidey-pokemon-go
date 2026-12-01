@@ -253,37 +253,6 @@
         }
       },
       {
-        "id": "2026-11-go-pass-groudon",
-        "title": "Passe GO: Novembro — Groudon e até 1.400 PokéMoedas",
-        "summary": "Passe gratuito: encontro com Groudon (pode ser Brilhante) e até 400 PokéMoedas. Passe Deluxe pago: mais 1.000 PokéMoedas, total de 1.400.",
-        "category": "go_pass",
-        "tags": [
-          "Passe GO",
-          "Novembro 2026",
-          "Groudon",
-          "PokéMoedas",
-          "Deluxe",
-          "Global"
-        ],
-        "start_brazil": "2026-11-03T10:00:00-03:00",
-        "end_brazil": "2026-12-01T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO",
-          "url": "https://pokemongo.com/en/news/go-pass-november-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "assets/events/premium/groudon-go-pass-20261103-1201-cosmic-s-approved-v1.webp",
-          "width": 1024,
-          "height": 1536,
-          "sha256": "e62598c5fdef662d5afa2dc7b4cabb015585b411768e9cf10f5e09cb9444ee99",
-          "source_role": "canonical_master",
-          "kind": "approved_master",
-          "premium": true
-        }
-      },
-      {
         "id": "2026-12-04-laic-2027-timed-research-deadline",
         "title": "Prazo final — Pesquisa Temporária do LAIC 2027",
         "summary": "Somente para quem recebeu a pesquisa pelos Drops: concluir as tarefas e resgatar as recompensas até 4/12 às 12h no horário do Pacífico, 17h de Brasília.",
@@ -412,6 +381,34 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-04-tropical-paradise-additional-wild",
+        "title": "Paraíso Tropical — encontros adicionais",
+        "summary": "De 04/12 às 10h a 07/12 às 20h locais, Hoppip, Lotad, Shroomish e outros se juntam aos encontros do evento; Exeggutor de Alola também pode aparecer.",
+        "category": "event_window",
+        "tags": [
+          "Pokémon GO oficial",
+          "Paraíso Tropical",
+          "Global"
+        ],
+        "start_brazil": "2026-12-04T10:00:00-03:00",
+        "end_brazil": "2026-12-07T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
           "confidence": "official"
         },
         "art": {},
@@ -670,15 +667,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 16,
-    "events_with_weekly_art": 1,
-    "events_with_premium_weekly_art": 1,
+    "calendar_events_in_week": 15,
+    "events_with_weekly_art": 0,
+    "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 14,
+    "events_without_weekly_art": 15,
     "events_in_weekly": 15,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-11-30T23:52:15.250658-03:00",
-    "current_items_filtered_at": "2026-11-30T23:52:15.235444-03:00",
+    "generated_at": "2026-12-01T18:46:28.340984-03:00",
+    "current_items_filtered_at": "2026-12-01T18:46:28.322445-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
