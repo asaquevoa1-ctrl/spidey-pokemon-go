@@ -4,24 +4,6 @@
   "horizon_days": 45,
   "jobs": [
     {
-      "id": "2026-12-pokemon-center-bangkok-opening:start:60",
-      "event_id": "2026-12-pokemon-center-bangkok-opening",
-      "event_title": "Inauguração do Pokémon Center Bangkok",
-      "category": "regional_event",
-      "scheduled_for": "2026-11-30T19:00:00-03:00",
-      "event_start": "2026-11-30T20:00:00-03:00",
-      "lead_minutes": 60,
-      "title": "Spidey Pokémon GO",
-      "body": "Inauguração do Pokémon Center Bangkok começa em cerca de 1 hora(s).",
-      "url": "./?event=2026-12-pokemon-center-bangkok-opening",
-      "status": "pending",
-      "source": {
-        "name": "Pokémon GO • anúncio oficial",
-        "url": "https://pokemongo.com/en/news/pokemon-center-bangkok-opens-2026",
-        "confidence": "official"
-      }
-    },
-    {
       "id": "2026-12-minior-geminids:start:60",
       "event_id": "2026-12-minior-geminids",
       "event_title": "Minior: chuva de meteoros Geminidas",
@@ -41,7 +23,7 @@
     }
   ],
   "meta": {
-    "pending_count": 2,
+    "pending_count": 1,
     "delivery_backend": "web_push",
     "note": "Envio pelo dispatcher autenticado do app; adesão e permissões por aparelho."
   }
