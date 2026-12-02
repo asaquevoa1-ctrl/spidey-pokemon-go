@@ -1,0 +1,45 @@
+{
+  "schema_version": "spidey-editorial-audit-v1",
+  "audited_at": "2026-12-02T18:40:00-03:00",
+  "base_main_sha": "83d95fc620267ea2a3ce04d6f791aefcf8b13dbe",
+  "story_id": "official-news-winter-holiday-2026",
+  "canonical_event_id_preserved": "2026-12-22-winter-holiday",
+  "change": "A versão oficial pt-BR foi publicada depois da primeira conferência; URL canônica, título e terminologia foram reconciliados sem alterar fatos, IDs ou janelas.",
+  "sources": [
+    {
+      "kind": "official",
+      "language": "pt-BR",
+      "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+      "full_article_reviewed": true,
+      "canonical_for_app": true
+    },
+    {
+      "kind": "official",
+      "language": "en",
+      "url": "https://pokemongo.com/news/winter-holiday-2026",
+      "full_article_reviewed": true,
+      "canonical_for_app": false,
+      "purpose": "conferência oficial secundária"
+    },
+    {
+      "kind": "verified_community",
+      "name": "Leek Duck",
+      "url": "https://leekduck.com/events/winter-holiday-2026/",
+      "purpose": "conferência comunitária sem substituir a fonte oficial"
+    }
+  ],
+  "localization": {
+    "official_event_title": "Festas de fim de ano",
+    "official_attack_name": "Raio Congelante+",
+    "previous_editorial_title_archived_in_git": "Férias de Inverno",
+    "facts_changed": false,
+    "calendar_boundaries_changed": false
+  },
+  "collector_editorial_detail_pending_found": 0,
+  "publication_policy": {
+    "art": "nenhuma arte criada ou substituída",
+    "gpx": "nenhuma alteração",
+    "push": "não disparado",
+    "individual_tasks": "continuam não publicadas e não cadastradas"
+  }
+}

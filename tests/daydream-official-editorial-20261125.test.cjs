@@ -68,7 +68,7 @@ test('Winter Holiday placeholder was completed with exact official hours',()=>{
   assert.equal(event.schedule.start_local,'2026-12-22T10:00:00-03:00');
   assert.equal(event.schedule.end_local,'2026-12-28T20:00:00-03:00');
   assert.equal(event.audit.confirmed_from_date_only_record,true);
-  assert.equal(event.source.url,'https://pokemongo.com/news/winter-holiday-2026');
+  assert.equal(event.source.url,'https://pokemongo.com/pt-BR/news/winter-holiday-2026');
 });
 
 test('paid gifts remain news-only without a fabricated global date',()=>{
