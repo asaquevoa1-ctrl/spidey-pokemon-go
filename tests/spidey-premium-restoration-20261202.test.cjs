@@ -28,8 +28,11 @@ test('Galeria inicial prioriza Minior Geminidas em vez de pôsteres antigos de e
 });
 test('Novidades usa a arte original de Alola no próprio anúncio, sem emprestar a outro assunto',()=>{
   const w=setup();
-  const groups=w.SpideyNews.build(events,range,now);
+  const groups=w.SpideyNewsPremium.chooseGroups(events,now);
   const alola=groups.find(g=>g.event.id==='2027-02-go-tour-alola-save-the-date');
+  assert.ok(alola,'A versão publicada precisa incluir o anúncio no feed, não só no agrupador');
+  assert.equal(w.SpideyNewsPremium.chooseGroups(events,new Date('2027-03-01T22:24:00Z'))
+    .some(g=>g.event.id==='2027-02-go-tour-alola-save-the-date'),false);
   assert.match(w.SpideyNewsPremium.posterForGroup(alola),/go-tour-alola-2027-spidey-v1/);
   const ticket=groups.find(g=>g.event.id==='official-news-live-events-ticketing-improvements-2026');
   assert.equal(w.SpideyNewsPremium.posterForGroup(ticket),'');
