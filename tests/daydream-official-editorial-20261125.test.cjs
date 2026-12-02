@@ -2,7 +2,6 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const vm=require('node:vm');
 const events=JSON.parse(fs.readFileSync('spidey-app/data/events.json','utf8')).events;
 const byId=id=>events.find(event=>event.id===id);
 
@@ -63,14 +62,13 @@ test('GBL has thirteen non-overlapping official rotations',()=>{
   assert.equal(windows.at(-1).end_local,'2027-03-02T18:00:00-03:00');
 });
 
-test('date-only official placeholders expire after the final IANA day',()=>{
-  const window={};
-  vm.runInContext(fs.readFileSync('spidey-app/date-only.js','utf8'),vm.createContext({window,Date,Intl,Object}));
+test('Winter Holiday placeholder was completed with exact official hours',()=>{
   const event=byId('2026-12-22-winter-holiday');
-  assert.match(window.SpideyDateOnly.status(event,new Date('2026-12-29T02:59:59Z')),/Hoje|Em andamento/);
-  assert.equal(window.SpideyDateOnly.status(event,new Date('2026-12-29T03:00:00Z')),'Data encerrada');
-  assert.equal(event.pokemon,undefined);
-  assert.equal(event.bonuses,undefined);
+  assert.equal(event.schedule.precision,undefined);
+  assert.equal(event.schedule.start_local,'2026-12-22T10:00:00-03:00');
+  assert.equal(event.schedule.end_local,'2026-12-28T20:00:00-03:00');
+  assert.equal(event.audit.confirmed_from_date_only_record,true);
+  assert.equal(event.source.url,'https://pokemongo.com/news/winter-holiday-2026');
 });
 
 test('paid gifts remain news-only without a fabricated global date',()=>{

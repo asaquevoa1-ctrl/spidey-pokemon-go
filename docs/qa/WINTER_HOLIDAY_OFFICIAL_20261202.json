@@ -1,0 +1,57 @@
+{
+  "schema_version": "spidey-editorial-audit-v1",
+  "audited_at": "2026-12-02T15:55:00-03:00",
+  "base_main_sha": "ee8591bfb45378e2ea6880f5f4e4f4cfe686e976",
+  "story_id": "official-news-winter-holiday-2026",
+  "canonical_event_id_preserved": "2026-12-22-winter-holiday",
+  "sources": [
+    {
+      "kind": "official",
+      "language": "en",
+      "url": "https://pokemongo.com/news/winter-holiday-2026",
+      "full_article_reviewed": true
+    },
+    {
+      "kind": "official_calendar",
+      "language": "pt-BR",
+      "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+      "purpose": "preservar a confirmação anterior da data"
+    },
+    {
+      "kind": "verified_community",
+      "name": "Leek Duck",
+      "url": "https://leekduck.com/events/winter-holiday-2026/",
+      "observed_state": "exibia apenas a janela previamente anunciada"
+    }
+  ],
+  "official_pt_br_article_available_at_audit": false,
+  "calendar_windows": [
+    {
+      "id": "2026-12-22-winter-holiday",
+      "start_local": "2026-12-22T10:00:00-03:00",
+      "end_local": "2026-12-28T20:00:00-03:00"
+    },
+    {
+      "id": "2026-12-25-winter-holiday-additional-go-pass-tasks",
+      "start_local": "2026-12-25T10:00:00-03:00",
+      "end_local": "2026-12-28T20:00:00-03:00"
+    },
+    {
+      "id": "2026-12-26-winter-holiday-unlimited-go-points",
+      "start_local": "2026-12-26T00:00:00-03:00",
+      "end_local": "2026-12-28T20:00:00-03:00"
+    },
+    {
+      "id": "2026-12-28-winter-holiday-claim-window",
+      "start_local": "2026-12-28T20:00:00-03:00",
+      "end_local": "2026-12-30T20:00:00-03:00"
+    }
+  ],
+  "collector_editorial_detail_pending_found": 0,
+  "publication_policy": {
+    "art": "fallback de data autorizado; nenhuma arte criada ou substituída",
+    "gpx": "desativado; nenhuma coordenada publicada",
+    "push": "não disparado",
+    "individual_tasks": "não publicadas pela fonte oficial e não cadastradas"
+  }
+}
