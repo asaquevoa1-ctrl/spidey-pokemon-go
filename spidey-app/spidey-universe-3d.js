@@ -30,9 +30,21 @@
     // O evento regional em evidência abre a galeria enquanto sua janela
     // de pesquisa/festival estiver válida. Demais cards continuam navegáveis.
     const regional = window.SpideyFestivalLights?.featuredEvent?.(now);
-    const ordered = [regional, focus, ...(events || []).slice().filter(valid).sort((a, b) => {
-      try { return range(a).start - range(b).start; } catch (_) { return 0; }
-    })];
+    const horizon = now.getTime() + 14 * 86400000;
+    const priority = event => {
+      let start, end;
+      try { ({start, end} = range(event) || {}); } catch (_) { return 2; }
+      if (end > now && end.getTime() <= horizon && start <= now) return 0;
+      if (start > now && start.getTime() <= horizon) return 1;
+      return 2;
+    };
+    const sorted = (events || []).filter(valid).sort((a, b) => {
+      try { return priority(a) - priority(b) || range(a).start - range(b).start; } catch (_) { return 0; }
+    });
+    // Reserve the front for current and imminent campaigns, not evergreen
+    // entries whose start date happens to be older than all seasonal events.
+    const ordered = [regional, ...(valid(focus) && priority(focus) < 2 ? [focus] : []),
+      ...sorted.filter(e => priority(e) < 2), focus, ...sorted];
     const seen = new Set();
     const selected = [];
     for (const e of ordered) {
