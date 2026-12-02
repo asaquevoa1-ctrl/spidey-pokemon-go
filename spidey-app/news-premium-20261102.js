@@ -46,7 +46,17 @@
       const e=g.event;
       if(e.content_type==='news'){
         const age=now.getTime()-articleDate(e);
-        if(age>MAX_NEWS_AGE||age < -86400000)return false;
+        const revised=Date.parse(e.updated_at||'');
+        const revisedAge=now.getTime()-revised;
+        const revisedUpcomingCampaign=age>MAX_NEWS_AGE && isOfficial(e)
+          && revisedAge>=-86400000 && revisedAge<=MAX_NEWS_AGE
+          && g.events.some(event=>{
+            const entry=window.SPIDEY_APPROVED_ART_MASTER?.[event.id];
+            return event.content_type!=='news' && event.presentation?.hide_poster_until_corrected!==true
+              && entry?.status==='APPROVED' && entry.display==='full_poster' && entry.file
+              && !window.SPIDEY_UNAVAILABLE_ART?.[entry.file] && range(event).end>now;
+          });
+        if((age>MAX_NEWS_AGE&&!revisedUpcomingCampaign)||age < -86400000)return false;
         // O anúncio oficial confirmado não pode ser encoberto por teaser antigo.
         if(!isOfficial(e)&&/rumor|teaser|a confirmar/i.test(e.news?.label||'')
             &&/eternat/i.test(e.title+' '+(e.news?.title||''))&&officialTopics.has('eternatus'))return false;
