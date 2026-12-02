@@ -4,6 +4,15 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const data=JSON.parse(fs.readFileSync('spidey-app/data/events.json','utf8'));
 const byId=id=>data.events.find(event=>event.id===id);
+const collectorItem=JSON.parse(fs.readFileSync('queue/pending/2026-12-02/a-refreshed-ticketing-experience-is-here-just-in-time-for-pokemon-go-t-b205f1b9fbeb.json','utf8'));
+
+test('collector EN ticketing item is linked to the existing canonical story',()=>{
+  assert.equal(collectorItem.status,'duplicado');
+  assert.equal(collectorItem.etapa_editorial,'vinculado_ao_registro_canonico');
+  assert.equal(collectorItem.duplicate_of,'oficial-https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026');
+  assert.equal(collectorItem.related_event_id,'official-news-live-events-ticketing-improvements-2026');
+  assert.equal(collectorItem.editorial_detail_pending,false);
+});
 
 test('official ticketing story is fully reviewed and groups existing GO Tour ids',()=>{
   const news=byId('official-news-live-events-ticketing-improvements-2026');
