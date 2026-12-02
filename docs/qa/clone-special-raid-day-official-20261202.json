@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-02T05:05:00Z",
+  "main_sha_reviewed": "953c778170b9954d971f71c0887c1dced203d3cb",
+  "story_id": "official-news-auto-d2bd472f9bd5",
+  "preserved_event_id": "2026-12-19-raid-day-save-date",
+  "official_sources": [
+    "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+    "https://pokemongo.com/news/clone-special-raid-day-2026"
+  ],
+  "community_cross_checks": [
+    "https://leekduck.com/events/clone-special-raid-day-2026/",
+    "https://pokemongohub.net/post/event/clone-special-raid-day-2026/"
+  ],
+  "open_pull_requests_reviewed": [292,291,290,289,274,263,245,236,232,231,230,229,84,71,65,32,26,24,23],
+  "collector_files": [
+    "queue/pending/2026-11-30/oficial-noticia-fcce58ff888b.json",
+    "queue/pending/2026-11-30/clone-pokemon-strike-back-during-clone-special-raid-day-b2d6dd36801d.json"
+  ],
+  "calendar_windows": {
+    "remote_limit_brazil": "2026-12-18T07:00:00-03:00/2026-12-20T06:59:00-03:00",
+    "all_day_local_bonuses": "2026-12-19T00:00:00-03:00/2026-12-19T23:59:00-03:00",
+    "clone_raids_morning_approximate": "2026-12-19T06:00:00-03:00/2026-12-19T14:00:00-03:00",
+    "armored_mewtwo_local": "2026-12-19T14:00:00-03:00/2026-12-19T17:00:00-03:00",
+    "clone_raids_evening_approximate": "2026-12-19T17:00:00-03:00/2026-12-19T21:00:00-03:00"
+  },
+  "expiry_boundaries_tested": [
+    "all-day bonuses remain current at 2026-12-19T23:58:59-03:00",
+    "all-day bonuses are ended at 2026-12-20T00:00:00-03:00"
+  ],
+  "non_actions": [
+    "no push triggered",
+    "no new art created",
+    "no approved art replaced",
+    "no GPX or coordinates invented",
+    "no Samsung physical test claimed"
+  ]
+}

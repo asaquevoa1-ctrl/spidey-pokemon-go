@@ -423,38 +423,7 @@
         }
       }
     ],
-    "raids": [
-      {
-        "id": "2026-11-25-raids-deoxys-four-forms",
-        "title": "Reides 5★: Deoxys (quatro formas)",
-        "summary": "Deoxys retorna nas formas Normal, Ataque, Defesa e Velocidade.",
-        "category": "raid_rotation",
-        "tags": [
-          "Novembro 2026",
-          "Calendário",
-          "Pokémon GO"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-11-25",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      }
-    ],
+    "raids": [],
     "max_pvp": [
       {
         "id": "2026-11-30-max-cryogonal",
@@ -517,34 +486,6 @@
       }
     ],
     "also_happening": [
-      {
-        "id": "2026-11-25-mega-metagross-raids",
-        "title": "Megarreides: Mega Metagross",
-        "summary": "Mega Metagross entra nas Megarreides após o fim de Chamados do Crepúsculo, em 30 de novembro às 20h, e permanece até 1º de dezembro às 22h, no horário local.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Novembro 2026",
-          "Calendário",
-          "Pokémon GO"
-        ],
-        "start_brazil": "2026-11-30T20:00:00-03:00",
-        "end_brazil": "2026-12-01T22:00:00-03:00",
-        "source": {
-          "name": "Scopely Explore Support • esclarecimento oficial",
-          "url": "https://x.com/ScopelyExplore/status/2125742615702159632",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "2026-12-pokemon-center-bangkok-opening",
         "title": "Inauguração do Pokémon Center Bangkok",
@@ -667,15 +608,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 15,
+    "calendar_events_in_week": 13,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 15,
-    "events_in_weekly": 15,
+    "events_without_weekly_art": 13,
+    "events_in_weekly": 13,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-01T18:46:28.340984-03:00",
-    "current_items_filtered_at": "2026-12-01T18:46:28.322445-03:00",
+    "generated_at": "2026-12-02T02:00:28.858240-03:00",
+    "current_items_filtered_at": "2026-12-02T02:00:28.818858-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
