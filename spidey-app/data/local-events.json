@@ -2319,6 +2319,62 @@
       },
       "verified_at": "2026-10-29",
       "detail_title": "Área Selvagem GO Global 2026 — Brasil"
+    },
+    {
+      "id": "2026-12-pikachu-indonesia-journey-central-park",
+      "title": "Pikachu’s Indonesia Journey 2026 — Jacarta",
+      "place": "Central Park Mall 1 & 2 · Jacarta, Indonésia",
+      "dates": "10–20 dez 2026 • diariamente, 10:00–20:00 (WIB)",
+      "status": "official",
+      "locality": "local",
+      "artApproved": false,
+      "note": "Reides, Módulos Atrair e bônus presenciais oficiais. O evento físico do shopping continua até 03/01/2027, mas a jogabilidade especial anunciada termina em 20/12 às 20h WIB.",
+      "schedule": {
+        "start_date": "2026-12-10",
+        "start_time": "10:00",
+        "end_date": "2026-12-20",
+        "end_time": "20:00",
+        "timezone": "Asia/Jakarta",
+        "recurrence": "daily"
+      },
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "bonuses": [
+        "Módulos Atrair normais duram 2 horas no local.",
+        "Encontro surpresa ao tirar uma foto durante o evento.",
+        "Balão de suprimentos uma vez por hora.",
+        "Chance maior de Pokémon Brilhantes atraídos por Módulos Atrair; sem garantia.",
+        "Reides presenciais com Pikachu de camisa batik, Arcanine, Exeggutor e Gyarados; Pikachu pode vir com Fundo de Localização de Jacarta."
+      ],
+      "locations": [
+        {
+          "id": "central-park-mall-jakarta-1-2",
+          "name": "Central Park Mall 1 & 2",
+          "address": "Central Park Mall, Jacarta, Indonésia",
+          "access_note": "Local oficial anunciado. A publicação não fornece coordenadas nem identifica Poképaradas ou Ginásios específicos.",
+          "source_url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "coordinate_type": "official_venue_name_no_coordinates",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false,
+          "exact_power_spot_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio publica o shopping, mas não coordenadas verificadas de pontos do jogo."
+      },
+      "audit": {
+        "related_event_id": "official-news-pikachus-indonesia-journey-2026",
+        "distinct_daily_window_preserved": true,
+        "physical_exhibition_end_not_used_as_gameplay_end": true,
+        "no_coordinates_invented": true,
+        "checked_at": "2026-12-02"
+      },
+      "verified_at": "2026-12-02",
+      "detail_title": "Pikachu’s Indonesia Journey 2026 — Central Park Mall"
     }
   ]
 }
