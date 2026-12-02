@@ -48,7 +48,7 @@ test('save-the-date keeps unannounced records date-only and allows official conf
   '2027-02-13-raid-day-save-date'
  ];
  assert.deepEqual(byId('official-news-auto-8a38cf8f2093').related_event_ids,ids);
- for(const id of ids.filter(id=>!['2026-12-05-max-battle-day-save-date','2026-12-12-community-day-save-date'].includes(id))){
+ for(const id of ids.filter(id=>!['2026-12-05-max-battle-day-save-date','2026-12-12-community-day-save-date','2026-12-19-raid-day-save-date'].includes(id))){
   const event=byId(id);
   assert.equal(event.schedule.precision,'date',id);
   for(const field of ['start_local','end_local','start_brazil','end_brazil']) assert.equal(event.schedule[field],undefined,`${id} ${field}`);
@@ -66,6 +66,10 @@ test('save-the-date keeps unannounced records date-only and allows official conf
  assert.equal(inteleon.schedule.start_local,'2026-12-05T14:00:00-03:00');
  assert.equal(inteleon.schedule.end_local,'2026-12-05T17:00:00-03:00');
  assert.equal(inteleon.audit.confirmed_from_save_date,true);
+ const clones=byId('2026-12-19-raid-day-save-date');
+ assert.equal(clones.schedule.start_local,'2026-12-19T14:00:00-03:00');
+ assert.equal(clones.schedule.end_local,'2026-12-19T17:00:00-03:00');
+ assert.equal(clones.audit.confirmed_from_save_date,true);
 });
 
 test('date-only expiry uses the event IANA day through its last local second',()=>{
@@ -76,13 +80,14 @@ test('date-only expiry uses the event IANA day through its last local second',()
  assert.equal(window.SpideyDateOnly.status(event,new Date('2027-01-24T03:00:00Z')),'Data encerrada');
 });
 
-test('the Mewtwo clone rumor remains historical and does not gain unannounced species',()=>{
+test('the Mewtwo clone rumor remains historical after the later official confirmation',()=>{
  const rumor=byId('2026-11-03-clone-special-raid-day-rumor');
  assert.equal(rumor.status,'archived');
  assert.equal(rumor.superseded_by,'2026-12-19-raid-day-save-date');
  assert.equal(rumor.audit.official_date_confirmed,true);
- assert.equal(rumor.audit.species_still_unconfirmed,true);
- assert.equal(byId('2026-12-19-raid-day-save-date').pokemon,undefined);
+ assert.equal(rumor.audit.species_still_unconfirmed,false);
+ assert.equal(rumor.audit.confirmed_by_official_announcement,true);
+ assert.equal(byId('2026-12-19-raid-day-save-date').pokemon[0].name,'Mewtwo de Armadura');
 });
 
 test('Into the Wild keeps Pass, claim and Silver Bottle Cap deadlines distinct',()=>{
