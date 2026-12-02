@@ -8717,7 +8717,7 @@
       "id": "2027-02-go-tour-alola-save-the-date",
       "slug": "2027-02-go-tour-alola-save-the-date",
       "title": "Pokémon GO Tour 2027: Alola",
-      "summary": "As datas de Kaohsiung, Los Angeles e do evento global são oficiais. Uma atualização remota observada pela comunidade menciona Poipole Brilhante em uma Pesquisa Magistral, mas isso ainda não foi anunciado pelo Pokémon GO.",
+      "summary": "As datas de Kaohsiung, Los Angeles e do evento global são oficiais. As vendas dos presenciais começam em 02/12 às 16h PST; Poipole Brilhante continua sendo apenas uma descoberta comunitária não confirmada.",
       "category": "go_fest",
       "tags": [
         "GO Tour",
@@ -8745,6 +8745,11 @@
           "name": "TheSilphRoad • atualização remota observada pela comunidade",
           "url": "https://www.reddit.com/r/TheSilphRoad/comments/1y0bl9y/datamined_shiny_poipole_in_the_go_tour_2027/",
           "confidence": "community_unconfirmed"
+        },
+        {
+          "name": "Pokémon GO • novo sistema de ingressos e início oficial das vendas",
+          "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+          "confidence": "official"
         }
       ],
       "schedule": {
@@ -8770,9 +8775,10 @@
       "notes": [
         "Eventos presenciais: Kaohsiung e Los Angeles, de 19 a 21/02/2027.",
         "Evento global: 27 e 28/02/2027.",
-        "Ingressos, horários e detalhes de jogabilidade ainda serão divulgados.",
+        "As vendas dos ingressos presenciais começam em 02/12/2026 às 16h PST (21h em Brasília) em pokemongo.com/tickets.",
+        "O anúncio de 02/12 explica o novo fluxo de compra, mas não informa preços, estoque, endereço, horários diários, Pokémon, fundos especiais ou bônus do evento.",
         "DATAMINE DA COMUNIDADE • NÃO CONFIRMADO: em 19/11, uma atualização remota observada pela comunidade exibiu Poipole Brilhante associado ao GO Tour: Alola Global e foi descrita como Pesquisa Magistral.",
-        "O Pokémon GO ainda não anunciou Poipole Brilhante, a Pesquisa Magistral, preço, disponibilidade, tarefas ou recompensas. Nenhum desses elementos foi adicionado aos eventos datados.",
+        "O Pokémon GO ainda não anunciou Poipole Brilhante, a Pesquisa Magistral, tarefas ou recompensas. Nenhum desses elementos foi adicionado aos eventos datados.",
         "Este anúncio é o registro editorial único; as agendas regionais e global estão nos três eventos específicos do catálogo."
       ],
       "notifications": {
@@ -8786,8 +8792,8 @@
         "label": "OFICIAL + COMUNIDADE • POIPOLE NÃO CONFIRMADO"
       },
       "content_type": "news",
-      "verified_at": "2026-11-19",
-      "updated_at": "2026-11-19T15:25:00-03:00",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T02:35:00-03:00",
       "audit": {
         "classification": "official_save_the_date_with_unconfirmed_community_datamine",
         "official_articles_read_in_full": true,
@@ -8799,21 +8805,171 @@
         "community_claim": "A atualização remota mostra Poipole Brilhante associado ao GO Tour: Alola Global e foi relatada como Pesquisa Magistral.",
         "official_poipole_confirmation_found": false,
         "masterwork_tasks_or_rewards_announced": false,
-        "price_or_availability_announced": false,
+        "price_or_availability_announced": true,
         "calendar_changed_by_datamine": false,
-        "editorial_detail_pending": false
+        "editorial_detail_pending": false,
+        "ticket_sales_start_announced": true,
+        "ticket_price_announced": false,
+        "ticketing_experience_announced": true,
+        "ticketing_article_read_in_full": true,
+        "ticketing_canonical_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026"
       },
       "related_event_ids": [
+        "2026-12-02-go-tour-alola-ticket-sales-start",
         "2027-go-tour-alola-kaohsiung",
         "2027-go-tour-alola-los-angeles",
         "2027-go-tour-alola-global"
       ]
     },
     {
+      "id": "official-news-live-events-ticketing-improvements-2026",
+      "slug": "official-news-live-events-ticketing-improvements-2026",
+      "content_type": "news",
+      "title": "Novo sistema de ingressos do Pokémon GO estreia com o GO Tour: Alola",
+      "summary": "O portal de ingressos passou para pokemongo.com/tickets, com novos logins, status de participação, fluxo de compra mais claro, carrinho temporariamente reservado e início das vendas de Kaohsiung e Los Angeles em 02/12 às 16h PST.",
+      "category": "official_update",
+      "tags": [
+        "Oficial",
+        "Ingressos presenciais",
+        "GO Tour: Alola",
+        "Kaohsiung",
+        "Los Angeles"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+        "confidence": "official"
+      },
+      "verification_sources": [
+        {
+          "name": "Pokémon GO • versão oficial em inglês",
+          "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026",
+          "confidence": "official"
+        }
+      ],
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none"
+      },
+      "news": {
+        "title": "Ingressos presenciais agora ficam em pokemongo.com/tickets",
+        "summary": "As vendas do GO Tour: Alola começam em 02/12 às 16h PST. O novo portal reúne ingressos, presentes, complementos, códigos 2D e recibos, sem alterar as restrições de compra já existentes.",
+        "published_on": "2026-12-02",
+        "label": "OFICIAL • NOVO SISTEMA DE INGRESSOS"
+      },
+      "notes": [
+        "A publicação oficial integral foi revisada em português e inglês.",
+        "Novos logins disponíveis no portal: autenticação pelo aplicativo Pokémon GO sem digitar senha, Central de Treinadores de Pokémon e Apple.",
+        "Contas infantis podem entrar, mas a compra continua dependendo de pai, mãe ou responsável.",
+        "Ingressos para amigos continuam limitados a Grandes Amigos ou nível superior.",
+        "Na finalização, há quatro minutos para revisar o pedido e dez minutos para pagar; depois disso, os itens são liberados.",
+        "O anúncio não confirma preço, estoque, endereço, horários diários, jogabilidade, Pokémon, fundos especiais ou bônus do GO Tour."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Notícia editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T02:35:00-03:00",
+      "audit": {
+        "classification": "official_announcement_editorially_verified",
+        "editorial_detail_pending": false,
+        "not_a_calendar_event": true,
+        "full_article_reviewed": true,
+        "canonical_url_checked": true,
+        "canonical_fulltext_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+        "official_languages_checked": [
+          "pt-BR",
+          "en"
+        ],
+        "ticket_price_unannounced": true,
+        "no_personal_account_accessed": true
+      },
+      "related_event_ids": [
+        "2026-12-02-go-tour-alola-ticket-sales-start",
+        "2027-go-tour-alola-kaohsiung",
+        "2027-go-tour-alola-los-angeles",
+        "2027-go-tour-alola-global"
+      ]
+    },
+    {
+      "id": "2026-12-02-go-tour-alola-ticket-sales-start",
+      "slug": "2026-12-02-go-tour-alola-ticket-sales-start",
+      "title": "GO Tour Alola 2027 — início das vendas presenciais",
+      "summary": "Em 02/12 às 16h PST (21h em Brasília), começam as vendas dos ingressos dos eventos presenciais de Kaohsiung e Los Angeles no novo portal do Pokémon GO.",
+      "category": "ticket_sale",
+      "tags": [
+        "Pokémon GO oficial",
+        "GO Tour",
+        "Alola",
+        "Kaohsiung",
+        "Los Angeles",
+        "Ingressos"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+        "confidence": "official"
+      },
+      "verification_sources": [
+        {
+          "name": "Pokémon GO • versão oficial em inglês",
+          "url": "https://pokemongo.com/news/live-events-ticketing-improvements-2026",
+          "confidence": "official"
+        }
+      ],
+      "schedule": {
+        "local_timezone": "America/Los_Angeles",
+        "start_local": "2026-12-02T16:00:00-08:00",
+        "end_local": "2026-12-02T16:00:00-08:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-02T21:00:00-03:00",
+        "end_brazil": "2026-12-02T21:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "start"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [],
+      "gpx": {
+        "enabled": false,
+        "reason": "Marco de venda online; o anúncio não publicou endereço, Poképaradas, Ginásios, rotas ou coordenadas dos eventos."
+      },
+      "notes": [
+        "Este registro marca somente o início oficial das vendas; o anúncio não publicou data de encerramento, preço, estoque nem opções específicas de ingresso.",
+        "O novo portal público é pokemongo.com/tickets. Não é necessário acessar conta pessoal para registrar este anúncio.",
+        "As datas dos eventos permanecem nos IDs canônicos de Kaohsiung, Los Angeles e Global."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T02:35:00-03:00",
+      "related_news_id": "official-news-live-events-ticketing-improvements-2026",
+      "audit": {
+        "classification": "official_ticket_sales_milestone",
+        "calendar_event": true,
+        "point_in_time": true,
+        "no_end_date_announced": true,
+        "price_unannounced": true,
+        "full_article_reviewed": true
+      }
+    },
+    {
       "id": "2027-go-tour-alola-kaohsiung",
       "slug": "2027-go-tour-alola-kaohsiung",
       "title": "GO Tour Alola 2027 • Kaohsiung",
-      "summary": "Evento presencial confirmado em Kaohsiung, Taiwan, de 19 a 21 de fevereiro de 2027. Horários, local exato, ingressos e bônus serão divulgados.",
+      "summary": "Evento presencial confirmado em Kaohsiung, Taiwan, de 19 a 21 de fevereiro de 2027. As vendas começam em 02/12 às 16h PST; preço, horários, local exato e bônus ainda não foram divulgados.",
       "category": "regional_event",
       "tags": [
         "GO Tour",
@@ -8832,6 +8988,11 @@
         {
           "name": "Pokémon GO • anúncio original em inglês",
           "url": "https://pokemongo.com/news/save-the-date-go-tour-2027",
+          "confidence": "official"
+        },
+        {
+          "name": "Pokémon GO • novo sistema de ingressos e início oficial das vendas",
+          "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
           "confidence": "official"
         }
       ],
@@ -8864,20 +9025,24 @@
       "notes": [
         "Evento presencial oficial na cidade de Kaohsiung, Taiwan, de sexta 19/02 a domingo 21/02/2027.",
         "A Niantic ainda não divulgou endereço, parque, Ginásios ou Poképaradas do evento; não há coordenadas oficiais para copiar.",
-        "Os ingressos, horários diários, Pokémon, fundos especiais e bônus serão detalhados na próxima Temporada."
+        "As vendas começam em 02/12/2026 às 16h PST (21h em Brasília) pelo novo portal pokemongo.com/tickets.",
+        "O anúncio não informa preço, estoque, endereço, horários diários, Pokémon, fundos especiais ou bônus do evento."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Horários e detalhes ainda não foram anunciados; sem alerta de início inventado."
       },
       "status": "published",
-      "verified_at": "2026-11-16",
-      "updated_at": "2026-11-16T21:30:00-03:00",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T02:35:00-03:00",
       "audit": {
         "classification": "official_save_the_date",
         "date_confirmed_details_unannounced": true,
         "exact_venue_unannounced": true,
-        "coordinates_not_confirmed": true
+        "coordinates_not_confirmed": true,
+        "ticket_sales_start_announced": true,
+        "ticket_price_announced": false,
+        "ticketing_canonical_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026"
       },
       "visual_qa": {
         "status": "APPROVED",
@@ -8890,7 +9055,7 @@
       "id": "2027-go-tour-alola-los-angeles",
       "slug": "2027-go-tour-alola-los-angeles",
       "title": "GO Tour Alola 2027 • Los Angeles",
-      "summary": "Evento presencial confirmado em Los Angeles, Califórnia, de 19 a 21 de fevereiro de 2027. Horários, local exato, ingressos e bônus serão divulgados.",
+      "summary": "Evento presencial confirmado em Los Angeles, Califórnia, de 19 a 21 de fevereiro de 2027. As vendas começam em 02/12 às 16h PST; preço, horários, local exato e bônus ainda não foram divulgados.",
       "category": "regional_event",
       "tags": [
         "GO Tour",
@@ -8909,6 +9074,11 @@
         {
           "name": "Pokémon GO • anúncio original em inglês",
           "url": "https://pokemongo.com/news/save-the-date-go-tour-2027",
+          "confidence": "official"
+        },
+        {
+          "name": "Pokémon GO • novo sistema de ingressos e início oficial das vendas",
+          "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
           "confidence": "official"
         }
       ],
@@ -8941,20 +9111,24 @@
       "notes": [
         "Evento presencial oficial em Los Angeles, Califórnia, EUA, de sexta 19/02 a domingo 21/02/2027.",
         "A Niantic não divulgou ainda endereço, parque, Ginásios ou Poképaradas vinculados; não exibir coordenadas sem verificação.",
-        "Ingressos, horários, Pokémon, fundos especiais e bônus serão detalhados na próxima Temporada."
+        "As vendas começam em 02/12/2026 às 16h PST (21h em Brasília) pelo novo portal pokemongo.com/tickets.",
+        "O anúncio não informa preço, estoque, endereço, horários diários, Pokémon, fundos especiais ou bônus do evento."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Horários e detalhes ainda não foram anunciados; sem alerta de início inventado."
       },
       "status": "published",
-      "verified_at": "2026-11-16",
-      "updated_at": "2026-11-16T21:30:00-03:00",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T02:35:00-03:00",
       "audit": {
         "classification": "official_save_the_date",
         "date_confirmed_details_unannounced": true,
         "exact_venue_unannounced": true,
-        "coordinates_not_confirmed": true
+        "coordinates_not_confirmed": true,
+        "ticket_sales_start_announced": true,
+        "ticket_price_announced": false,
+        "ticketing_canonical_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026"
       },
       "visual_qa": {
         "status": "APPROVED",
@@ -18820,5 +18994,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T05:05:00Z"
+  "updated_at": "2026-12-02T05:35:00Z"
 }

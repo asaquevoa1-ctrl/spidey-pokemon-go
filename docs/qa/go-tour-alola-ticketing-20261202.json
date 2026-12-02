@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-02T05:35:00Z",
+  "main_sha_reviewed": "5e3698feb43f88070482db4e5ed9a36acc5ffc38",
+  "official_sources": [
+    "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+    "https://pokemongo.com/news/live-events-ticketing-improvements-2026"
+  ],
+  "full_articles_reviewed": true,
+  "canonical_story_id": "2027-02-go-tour-alola-save-the-date",
+  "new_news_id": "official-news-live-events-ticketing-improvements-2026",
+  "calendar_milestone_id": "2026-12-02-go-tour-alola-ticket-sales-start",
+  "related_event_ids": [
+    "2027-go-tour-alola-kaohsiung",
+    "2027-go-tour-alola-los-angeles",
+    "2027-go-tour-alola-global"
+  ],
+  "confirmed": {
+    "ticket_sales_start_pst": "2026-12-02T16:00:00-08:00",
+    "ticket_sales_start_brazil": "2026-12-02T21:00:00-03:00",
+    "ticket_portal": "https://pokemongo.com/tickets"
+  },
+  "not_announced": [
+    "ticket price",
+    "inventory",
+    "sale end",
+    "daily event hours",
+    "exact venues",
+    "gameplay bonuses",
+    "Poipole Shiny confirmation",
+    "Masterwork Research tasks or rewards"
+  ],
+  "preserved": [
+    "canonical event ids",
+    "approved GO Tour Alola art and hash",
+    "community datamine classification",
+    "GPX disabled",
+    "push disabled"
+  ],
+  "personal_data_accessed": false
+}
