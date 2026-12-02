@@ -2,6 +2,11 @@
 
 **Reconciliado em 22/10/2026.** Fonte de referência operacional para qualquer agente, chat, Work, CI ou colaboração neste repositório.
 
+## 02/12/2026 — Arte Premium obrigatória nos eventos
+
+O responsável constatou que os eventos atuais foram publicados sem as artes Premium exigidas. Não tratar data, logo, sprite, mídia oficial avulsa ou fallback como pôster. Em novas campanhas oficiais, registrar arte original conforme o padrão e o QA delegado antes da publicação. A lista congelada de campanhas já públicas sem pôster é uma dívida de arte para recuperar, não uma autorização para novas exceções; retirar IDs quando o pôster for integrado. Manter dados e janelas operacionais intactos. Preservar os arquivos aprovados e exibir as artes nas superfícies do aplicativo pertinentes ao mesmo evento, sem reaproveitar arte datada em outro evento.
+
+
 ## Como resolver divergências
 1. A **instrução mais recente do responsável** para o projeto prevalece sobre decisões históricas.
 2. Este documento registra essas decisões correntes. `AGENTS.md` obriga sua leitura na retomada e antes de qualquer alteração.

@@ -56,6 +56,19 @@ function validate({events,local,master,policy}){
       }
     }
   }
+  const campaignPolicy=policy?.premium_campaign_policy;
+  if(campaignPolicy){
+    const categories=new Set(campaignPolicy.categories);
+    const backlog=new Set(campaignPolicy.existing_art_backlog_event_ids);
+    for(const e of events||[]){
+      if(e.status!=='published'||e.content_type==='news'||e.source?.confidence!=='official'
+        ||!categories.has(e.category)||backlog.has(e.id))continue;
+      const entry=master?.[e.id];
+      if(entry?.status!=='APPROVED'||entry?.display!=='full_poster'||!entry.file
+        ||!entry.file.startsWith('assets/events/premium/')||e.presentation?.hide_poster_until_corrected===true)
+        issue('PREMIUM_ART_REQUIRED',e.id,'Campanha oficial precisa de pôster Premium aprovado; data e logotipo não substituem arte.');
+    }
+  }
   const internalCopy=/a arte premium existente permanece preservada|arte premium preservada|(?:nota|texto) de curadoria interna|(?:nota|aviso) interno de aprova[cç][aã]o/iu;
   for(const e of [...(events||[]),...(local||[])]){
     if(!e?.id)continue;

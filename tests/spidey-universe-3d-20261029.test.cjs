@@ -35,7 +35,9 @@ test('Markup e CSS tridimensional preservam artes, acessibilidade e mobile',()=>
 });
 test('Nova versão carrega galeria antes da Home, cache offline incluído',()=>{
   const index=read('index.html'),theme=read('theme.js'),sw=read('sw.js');
-  assert.ok(index.indexOf('spidey-universe-3d.js?v=20261101-indiafirst3')<index.indexOf('player-ui.js?v=20261101-indiafirst3'));
+  const universe=index.indexOf('spidey-universe-3d.js?v=');
+  const player=index.indexOf('player-ui.js?v=');
+  assert.ok(universe>=0 && player>universe);
   assert.ok(theme.indexOf("loadStyle('spidey-universe-3d.css'")>theme.indexOf("loadStyle('spidey-premium-unified-20261029.css'"));
   assert.match(sw,/\.\/spidey-universe-3d\.css/);
   assert.match(sw,/\.\/spidey-universe-3d\.js/);

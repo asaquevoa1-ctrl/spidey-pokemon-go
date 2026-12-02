@@ -63,8 +63,26 @@
     // Versões em avaliação (preview) não são pôsteres aprovados para Novidades.
     if(isProfileStory(event))return profileArtwork();
     if(!event||!window.SPIDEY_APPROVED_ART_MASTER?.[event.id]||!window.SpideyPlayer?.image)return '';
+    const entry=window.SPIDEY_APPROVED_ART_MASTER[event.id];
+    if(entry.status!=='APPROVED'||entry.display!=='full_poster'||window.SPIDEY_UNAVAILABLE_ART?.[entry.file])return '';
     const img=window.SpideyPlayer.image(event,true);
     return img?'<div class="spidey-news-media">'+img+'</div>':'';
+  }
+  function posterForGroup(group){
+    const direct=poster(group.event);
+    if(direct||group.event.content_type!=='news')return direct;
+    // The headline can be a news-only record, while its approved art is
+    // registered to the playable event in this same editorial group.
+    // Don't choose among different posters (e.g. separate dated editions).
+    const choices=new Map();
+    for(const event of group.events){
+      const entry=window.SPIDEY_APPROVED_ART_MASTER?.[event.id];
+      if(event.content_type==='news'||event.presentation?.hide_poster_until_corrected===true
+          ||entry?.status!=='APPROVED'||entry.display!=='full_poster'||!entry.file
+          ||window.SPIDEY_UNAVAILABLE_ART?.[entry.file])continue;
+      choices.set(entry.file,event);
+    }
+    return choices.size===1?poster(choices.values().next().value):'';
   }
   function openTab(view){
     const tab=document.querySelector('.app-tab[data-view="'+view+'"]');
@@ -89,7 +107,7 @@
     const summary=group.summary||e.summary||'Veja os detalhes na fonte.';
     const date=articleDate(e);
     // Só usar mídia real presente no master Premium. Não usar sprites ou poster gerado.
-    const media=poster(e);
+    const media=posterForGroup(group);
     const count=group.events.length;
     return '<article class="spidey-news-article'+(isProfileStory(e)?' is-profile-story':'')+'">'
       +media
@@ -186,7 +204,7 @@
     document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!view.hidden)refresh();});
     if(!view.hidden)refresh();
   }
-  window.SpideyNewsPremium=Object.freeze({chooseGroups,refresh,range});
+  window.SpideyNewsPremium=Object.freeze({chooseGroups,posterForGroup,refresh,range});
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
   else init();
 })();
