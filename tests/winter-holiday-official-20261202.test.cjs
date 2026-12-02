@@ -21,7 +21,8 @@ vm.runInContext(app.slice(
   app.indexOf('function isEventActive'),
 ), context);
 
-const officialUrl = 'https://pokemongo.com/news/winter-holiday-2026';
+const officialUrl = 'https://pokemongo.com/pt-BR/news/winter-holiday-2026';
+const officialEnglishUrl = 'https://pokemongo.com/news/winter-holiday-2026';
 
 test('Winter Holiday upgrades the existing date-only record without changing its id', () => {
   const event = byId('2026-12-22-winter-holiday');
@@ -45,7 +46,9 @@ test('one official story groups the event and all distinct GO Pass windows', () 
   assert.equal(news.calendar.mode, 'hidden');
   assert.equal(news.audit.full_article_reviewed, true);
   assert.equal(news.audit.editorial_detail_pending, false);
-  assert.equal(news.audit.portuguese_official_page_available, false);
+  assert.equal(news.audit.portuguese_official_page_available, true);
+  assert.deepEqual(news.audit.official_languages_checked, ['pt-BR', 'en']);
+  assert.equal(news.audit.localization_reconciled, true);
   assert.deepEqual(news.related_event_ids, [
     '2026-12-22-winter-holiday',
     '2026-12-25-winter-holiday-additional-go-pass-tasks',
@@ -59,12 +62,22 @@ test('costumes, shiny debut and Super Max details match the official article', (
   const pokemon = event.pokemon.map(item => `${item.name} ${item.note}`).join(' ');
   assert.match(pokemon, /Tangela.*Tangrowth.*Wooper de Paldea.*Clodsire/);
   assert.match(pokemon, /Rolycoly.*Brilhante/);
-  assert.match(event.notes.join(' '), /Mega Glalie.*Raio de Gelo\+.*80.*170/);
+  assert.match(event.notes.join(' '), /Mega Glalie.*Raio Congelante\+.*80.*170/);
   assert.match(event.bonuses.join(' '), /metade da distância/);
   assert.match(event.bonuses.join(' '), /1,5× PE em Reides/);
   assert.equal(event.field_research_tasks, undefined);
   assert.equal(event.go_pass_tasks, undefined);
   assert.equal(event.gpx.enabled, false);
+});
+
+test('official pt-BR localization is canonical and English remains an audit source', () => {
+  const news = byId('official-news-winter-holiday-2026');
+  const event = byId('2026-12-22-winter-holiday');
+  const related = news.related_event_ids.map(byId);
+  assert.equal(news.title, 'Encontre surpresas festivas durante as Festas de fim de ano do Pokémon GO');
+  assert.equal(event.title, 'Festas de fim de ano 2026');
+  assert.equal(event.verification_sources.some(source => source.url === officialEnglishUrl), true);
+  assert.equal(related.every(item => item.source.url === officialUrl), true);
 });
 
 test('additional tasks, unlimited points and claim deadline keep exact boundaries', () => {
