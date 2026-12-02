@@ -26,7 +26,11 @@ test('Poipole datamine stays in the existing GO Tour news story and is visibly u
 });
 
 test('official GO Tour windows remain distinct and contain no invented Poipole details', () => {
-  assert.deepEqual(story.related_event_ids, windowIds);
+  assert.deepEqual(story.related_event_ids, ['2026-12-02-go-tour-alola-ticket-sales-start', ...windowIds]);
+  const sale = events.find(event => event.id === '2026-12-02-go-tour-alola-ticket-sales-start');
+  assert.equal(sale.calendar.mode, 'start');
+  assert.equal(sale.audit.price_unannounced, true);
+  assert.doesNotMatch(JSON.stringify(sale), /Poipole/i);
   const windows = windowIds.map(id => events.find(event => event.id === id));
   assert.ok(windows.every(Boolean));
   assert.deepEqual(windows.map(event => event.schedule.start_date), ['2027-02-19', '2027-02-19', '2027-02-27']);
