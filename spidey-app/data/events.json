@@ -18818,27 +18818,99 @@
       "related_news_id": "official-news-pokemon-champions-celebration-2026"
     },
     {
+      "id": "official-news-winter-holiday-2026",
+      "slug": "official-news-winter-holiday-2026",
+      "content_type": "news",
+      "title": "Encontros festivos chegam nas Férias de Inverno do Pokémon GO",
+      "summary": "O anúncio oficial confirmou o evento de 22 a 28/12, quatro estreias com trajes festivos, Rolycoly Brilhante, Super Nível Máximo de Mega Glalie e um Passe GO próprio.",
+      "category": "official_update",
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Destinos dos Sonhos"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial em inglês",
+        "url": "https://pokemongo.com/news/winter-holiday-2026",
+        "confidence": "official"
+      },
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none",
+        "no_unverified_poster": true
+      },
+      "news": {
+        "title": "Férias de Inverno: trajes festivos, Rolycoly Brilhante e Mega Glalie",
+        "summary": "Tangela, Tangrowth, Wooper de Paldea e Clodsire com trajes festivos estreiam; Rolycoly Brilhante também estreia, e Mega Glalie poderá alcançar o Super Nível Máximo e usar Raio de Gelo+.",
+        "published_on": "2026-12-02",
+        "label": "OFICIAL • DETALHES CONFERIDOS"
+      },
+      "notes": [
+        "O artigo oficial em inglês foi lido integralmente; a página em português ainda não estava disponível na conferência de 02/12.",
+        "As tarefas individuais da Pesquisa de Campo e do Passe GO não foram publicadas; somente os grupos de recompensas anunciados foram registrados.",
+        "Leek Duck foi consultado como fonte comunitária e ainda exibia apenas a janela previamente anunciada; nenhum detalhe comunitário substituiu o comunicado oficial."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T15:55:00-03:00",
+      "audit": {
+        "classification": "official_announcement_editorially_verified",
+        "editorial_detail_pending": false,
+        "full_article_reviewed": true,
+        "canonical_url_checked": true,
+        "community_cross_check_only": true,
+        "portuguese_official_page_available": false
+      },
+      "related_event_ids": [
+        "2026-12-22-winter-holiday",
+        "2026-12-25-winter-holiday-additional-go-pass-tasks",
+        "2026-12-26-winter-holiday-unlimited-go-points",
+        "2026-12-28-winter-holiday-claim-window"
+      ]
+    },
+    {
       "id": "2026-12-22-winter-holiday",
       "slug": "2026-12-22-winter-holiday",
       "title": "Férias de Inverno 2026",
-      "summary": "Data confirmada no calendário oficial de dezembro; detalhes e horário ainda não foram publicados em texto.",
+      "summary": "De 22/12 às 10h a 28/12 às 20h locais: estreias com trajes festivos, Rolycoly Brilhante, Super Nível Máximo de Mega Glalie, encontros, reides, pesquisas e Passe GO.",
       "category": "event",
       "tags": [
         "Pokémon GO oficial",
         "Destinos dos Sonhos",
-        "Global"
+        "Global",
+        "Passe GO"
       ],
       "source": {
-        "name": "Pokémon GO • calendário oficial de dezembro",
-        "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+        "name": "Pokémon GO • comunicado oficial em inglês",
+        "url": "https://pokemongo.com/news/winter-holiday-2026",
         "confidence": "official"
       },
+      "verification_sources": [
+        {
+          "name": "Pokémon GO • calendário oficial de dezembro em português",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        {
+          "name": "Leek Duck • calendário comunitário",
+          "url": "https://leekduck.com/events/winter-holiday-2026/",
+          "confidence": "verified_community"
+        }
+      ],
       "schedule": {
-        "precision": "date",
         "local_timezone": "America/Sao_Paulo",
-        "start_date": "2026-12-22",
-        "end_date": "2026-12-28",
-        "brazil_timezone": "America/Sao_Paulo"
+        "start_local": "2026-12-22T10:00:00-03:00",
+        "end_local": "2026-12-28T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-22T10:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00"
       },
       "calendar": {
         "mode": "span"
@@ -18853,17 +18925,209 @@
         "enabled": false,
         "reason": "Programação global; nenhuma coordenada, Poképarada, Ginásio ou rota específica foi anunciada."
       },
+      "pokemon": [
+        {
+          "name": "Tangela, Tangrowth, Wooper de Paldea e Clodsire com trajes festivos",
+          "note": "Estreias do evento; podem ser Brilhantes, sem garantia."
+        },
+        {
+          "name": "Rolycoly",
+          "note": "Estreia de sua versão Brilhante; aparece em reides de uma estrela."
+        },
+        {
+          "name": "Delibird com laço festivo, Vanillite e Cryogonal",
+          "note": "Encontros na natureza; Tangela e Wooper de Paldea com trajes festivos também podem aparecer."
+        },
+        {
+          "name": "Dedenne e Wooloo com trajes festivos",
+          "note": "Reides de uma estrela; podem ser Brilhantes, sem garantia."
+        },
+        {
+          "name": "Sudowoodo, Tangrowth, Charjabug e Clodsire com trajes festivos",
+          "note": "Reides de três estrelas; podem ser Brilhantes, sem garantia."
+        },
+        {
+          "name": "Swinub, Delibird com laço festivo e Cetoddle",
+          "note": "Entre os encontros anunciados para recompensas de Pesquisa de Campo; as tarefas individuais não foram divulgadas."
+        }
+      ],
+      "bonuses": [
+        "Passe GO, Ranque 1: metade da distância para chocar Ovos colocados em incubadoras durante o evento.",
+        "Passe GO Deluxe, Ranque 1: 2× Poeira Estelar ao abrir Presentes.",
+        "Passe GO, Ranque 20: 1,5× PE em Reides.",
+        "Passe GO Deluxe, Ranque 20: um Passe de Reide gratuito adicional por dia ao girar o fotodisco de um Ginásio."
+      ],
+      "notes": [
+        "Mega Glalie poderá alcançar o Super Nível Máximo e, quando Megaevoluído, usar Raio de Gelo+: 80 de força em Batalhas de Treinador e 170 em Reides; a força aumenta com o Meganível.",
+        "Algumas Pesquisas de Campo também concederão Megaenergia de Glalie, mas o anúncio não publicou tarefas nem quantidades individuais.",
+        "O Passe GO gratuito será recebido automaticamente. Deluxe: US$ 4,99; Deluxe + 6 Ranques: US$ 6,99, ou preço regional equivalente; disponibilidade varia por região.",
+        "Suéter de Tangrowth e Cardigã de Stunfisk chegam à loja do jogo durante o evento e continuam disponíveis depois."
+      ],
       "notifications": {
         "enabled": false,
         "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "notes": [
-        "Registro date-only: permanece ativo até o fim do último dia no fuso IANA do evento.",
-        "Nenhum Pokémon, bônus, Brilhante, tarefa ou horário foi inferido do título."
+      "verified_at": "2026-12-02",
+      "updated_at": "2026-12-02T15:55:00-03:00",
+      "related_news_id": "official-news-winter-holiday-2026",
+      "audit": {
+        "classification": "official_announcement_editorially_verified",
+        "calendar_event": true,
+        "editorial_detail_pending": false,
+        "full_article_reviewed": true,
+        "canonical_url_checked": true,
+        "confirmed_from_date_only_record": true,
+        "previous_source": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+        "history_preserved": true
+      }
+    },
+    {
+      "id": "2026-12-25-winter-holiday-additional-go-pass-tasks",
+      "slug": "2026-12-25-winter-holiday-additional-go-pass-tasks",
+      "title": "Passe GO: Férias de Inverno — tarefas adicionais",
+      "summary": "De 25/12 às 10h até o fim do evento, tarefas adicionais do Passe GO ficam disponíveis; o anúncio não revelou as tarefas ou recompensas individuais.",
+      "category": "go_pass_window",
+      "tags": [
+        "Pokémon GO oficial",
+        "Férias de Inverno",
+        "Passe GO",
+        "Global"
       ],
-      "related_news_id": "official-news-auto-51ffde89c630"
+      "source": {
+        "name": "Pokémon GO • comunicado oficial em inglês",
+        "url": "https://pokemongo.com/news/winter-holiday-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-25T10:00:00-03:00",
+        "end_local": "2026-12-28T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-25T10:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [],
+      "gpx": {
+        "enabled": false,
+        "reason": "Janela global do Passe GO; nenhuma coordenada específica foi anunciada."
+      },
+      "notes": [
+        "Esta janela registra apenas a liberação das tarefas adicionais; não cria recompensas ou etapas não publicadas."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "related_news_id": "official-news-winter-holiday-2026"
+    },
+    {
+      "id": "2026-12-26-winter-holiday-unlimited-go-points",
+      "slug": "2026-12-26-winter-holiday-unlimited-go-points",
+      "title": "Passe GO: Férias de Inverno — Pontos GO sem limite diário",
+      "summary": "De 26/12 à 0h até 28/12 às 20h locais, não haverá limite diário para ganhar Pontos GO no Passe GO do evento.",
+      "category": "go_pass_window",
+      "tags": [
+        "Pokémon GO oficial",
+        "Férias de Inverno",
+        "Passe GO",
+        "Global"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial em inglês",
+        "url": "https://pokemongo.com/news/winter-holiday-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-26T00:00:00-03:00",
+        "end_local": "2026-12-28T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-26T00:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [],
+      "gpx": {
+        "enabled": false,
+        "reason": "Janela global do Passe GO; nenhuma coordenada específica foi anunciada."
+      },
+      "notes": [
+        "A ausência de limite diário vale somente para ganhar Pontos GO durante esta janela e não prolonga o evento."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "related_news_id": "official-news-winter-holiday-2026"
+    },
+    {
+      "id": "2026-12-28-winter-holiday-claim-window",
+      "slug": "2026-12-28-winter-holiday-claim-window",
+      "title": "Passe GO: Férias de Inverno — resgate final",
+      "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
+      "category": "go_pass_deadline",
+      "tags": [
+        "Pokémon GO oficial",
+        "Férias de Inverno",
+        "Passe GO",
+        "Global"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial em inglês",
+        "url": "https://pokemongo.com/news/winter-holiday-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-28T20:00:00-03:00",
+        "end_local": "2026-12-30T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-28T20:00:00-03:00",
+        "end_brazil": "2026-12-30T20:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [],
+      "gpx": {
+        "enabled": false,
+        "reason": "Prazo global de resgate; nenhuma coordenada específica foi anunciada."
+      },
+      "notes": [
+        "Somente recompensas já desbloqueadas; não é uma extensão do evento nem do período para ganhar Pontos GO."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "related_news_id": "official-news-winter-holiday-2026"
     },
     {
       "id": "2026-12-29-new-year-2027",
@@ -19224,5 +19488,5 @@
     {"id":"2026-12-19-pikachu-indonesia-journey","slug":"2026-12-19-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 19/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-19T10:00:00+07:00","end_local":"2026-12-19T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-19T00:00:00-03:00","end_brazil":"2026-12-19T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
     {"id":"2026-12-20-pikachu-indonesia-journey","slug":"2026-12-20-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 20/12","summary":"Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-20T10:00:00+07:00","end_local":"2026-12-20T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-20T00:00:00-03:00","end_brazil":"2026-12-20T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","A jogabilidade especial termina às 20h locais; a exposição física do shopping continuar depois não prolonga os bônus."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"}
   ],
-  "updated_at": "2026-12-02T15:35:00Z"
+  "updated_at": "2026-12-02T18:55:00Z"
 }
