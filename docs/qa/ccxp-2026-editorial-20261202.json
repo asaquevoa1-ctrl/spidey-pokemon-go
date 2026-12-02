@@ -1,0 +1,29 @@
+{
+  "reviewed_at": "2026-12-02T10:15:00Z",
+  "base_sha": "deec05e8a25e170795ad0c481e3541c57f12c25e",
+  "canonical_story_id": "official-news-auto-a000efc2f1ae",
+  "official_source": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+  "official_english_version_found": false,
+  "supporting_sources": [
+    {"classification": "official_event_organizer", "url": "https://ccxp.com.br/experiencias/"},
+    {"classification": "verified_community", "url": "https://www.itatiaia.com.br/games/pokemon-go-confirma-presenca-na-ccxp26-com-exposicao-e-atividades-com-brindes/"}
+  ],
+  "calendar_windows": [
+    "2026-12-03T12:00:00-03:00/2026-12-03T21:00:00-03:00",
+    "2026-12-04T12:00:00-03:00/2026-12-04T21:00:00-03:00",
+    "2026-12-05T11:00:00-03:00/2026-12-05T20:00:00-03:00",
+    "2026-12-06T11:00:00-03:00/2026-12-06T20:00:00-03:00"
+  ],
+  "source_conflicts_preserved": [
+    "O parágrafo introdutório do Pokémon GO diz 3–4/12, enquanto a seção formal informa 3–6/12.",
+    "A página geral da CCXP fecha o pavilhão às 21h no sábado; o comunicado específico do estande Pokémon GO informa 20h."
+  ],
+  "not_announced": [
+    "Pesquisa ou bônus dentro do jogo",
+    "Pokémon ou encontro adicional",
+    "Coordenada, Poképarada, Ginásio, rota ou GPX",
+    "Garantia ou quantidade de brindes"
+  ],
+  "art_policy": "fallback autorizado; nenhuma arte aprovada foi substituída ou rotulada como Premium",
+  "push_triggered": false
+}
