@@ -12,6 +12,8 @@ test('GitHub Pages serializes releases and verifies ACTUAL public deployment',()
  assert.match(yml,/cancel-in-progress: false/);
  assert.match(yml,/cron: '47 \* \* \* \*'/); // Scheduled release catches HEAD after catalog-only commits.
  assert.match(yml,/uses: actions\/deploy-pages@v5/);
+ assert.equal((yml.match(/github-pages-\$\{\{ github\.run_attempt \}\}/g)||[]).length,2,
+   'upload and deploy must share a unique artifact name on workflow reruns');
  // O pacote que sobe ao Pages precisa corresponder ao commit do build,
  // mesmo se outros fluxos atualizarem a branch principal enquanto ele roda.
  assert(yml.includes('source_sha: ${{ steps.capture_sha.outputs.sha }}'));
