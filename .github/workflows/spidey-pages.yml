@@ -135,6 +135,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:
+          # Reexecuções do build no mesmo workflow não podem deixar dois
+          # artefatos homônimos e tornar o deploy ambíguo.
+          name: github-pages-${{ github.run_attempt }}
           path: pages-public
           # Preservar artefatos por uma semana para investigar divergências de Pages
           # e comparar o pacote gerado com o catálogo entregue por HTTP.
@@ -248,6 +251,8 @@ jobs:
       - name: Publicar Spidey
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
       # Reconstroi deterministicamente os mesmos arquivos para validar o
       # sw.js e o index.html publicados, que diferem dos arquivos-fonte.
       - uses: actions/setup-python@v6
