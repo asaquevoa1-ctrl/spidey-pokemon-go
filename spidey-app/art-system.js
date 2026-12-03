@@ -98,6 +98,16 @@ function spideyArtUsable(asset, role) {
   if (!asset?.url) return false;
   const url = String(asset.url).trim();
   if (!url || /^data:/i.test(url) || /\.b64(?:$|\?)/i.test(url) || spideyArtIsLogo(url)) return false;
+  // The master already approved these exact bytes and dimensions. A resized,
+  // approved mobile poster must not be replaced by a generic placeholder.
+  // A legacy or preview asset cannot opt into this exception.
+  const approved = window.SPIDEY_APPROVED_ART_MASTER?.[asset.approvedEventId];
+  if (approved?.status === 'APPROVED' && approved.display === 'full_poster'
+      && approved.file === url && approved.sha256 === asset.sha256
+      && /^[a-f0-9]{64}$/.test(asset.sha256 || '')
+      && approved.width === asset.width && approved.height === asset.height
+      && asset.width > 0 && asset.height > asset.width
+      && !window.SPIDEY_UNAVAILABLE_ART?.[url]) return true;
   const limits = SPIDEY_ART_LIMITS[role] || SPIDEY_ART_LIMITS.card;
   // Integrated image generation currently returns a native 2:3 poster at
   // 768x1152.  The canonical master has already bound those exact bytes,

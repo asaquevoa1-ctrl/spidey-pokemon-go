@@ -5,11 +5,12 @@
 (() => {
   'use strict';
   const SOURCE='https://pokemongo.com/pt-BR/news/save-the-date-go-tour-2027';
+  const KAO_SOURCE='https://pokemongo.com/pt-BR/gotour/kaohsiung';
   const GLOBAL_SOURCE='https://pokemongo.com/pt-BR/gotour/global';
   const TYPE_NULL_MEDIA='assets/events/official/alola-2027/type-null-silvally.webp';
   const ART='assets/events/premium/go-tour-alola-2027-spidey-v1.avif';
   const EVENTS=Object.freeze([
-    {key:'kaohsiung',id:'2027-go-tour-alola-kaohsiung',flag:'🇹🇼',name:'Kaohsiung',location:'Taiwan',date:'19–21',kind:'Presencial',copy:'Taiwan recebe o GO Tour de 19 a 21 de fevereiro de 2027.'},
+    {key:'kaohsiung',id:'2027-go-tour-alola-kaohsiung',flag:'🇹🇼',name:'Kaohsiung',location:'Taiwan',date:'19–21',kind:'Presencial',copy:'19 a 21/02/2027, das 9h às 17h em Taiwan. Em Brasília: das 22h da véspera às 6h do dia do evento. Love River Bay e Pier-2 Art Center. Ingresso de um dia: NT$ 818.'},
     {key:'losangeles',id:'2027-go-tour-alola-los-angeles',flag:'🇺🇸',name:'Los Angeles',location:'Califórnia, EUA',date:'19–21',kind:'Presencial',copy:'Los Angeles recebe o GO Tour de 19 a 21 de fevereiro de 2027.'},
     {key:'global',id:'2027-go-tour-alola-global',flag:'🌎',name:'Global',location:'Mundo todo',date:'27–28',kind:'Mundial',copy:'27 e 28 de fevereiro de 2027, das 10h às 18h no horário de cada região.'}
   ]);
@@ -64,7 +65,7 @@
       '<strong>'+escape(item.date)+' <small>FEV</small></strong></div>'+
       '<p>'+escape(item.copy)+'</p>'+(item.key==='global'?globalGuide():'<p class="alola-tour-detail-confirm">Consulte o comunicado oficial para os detalhes do evento presencial.</p>')+
       '<div class="alola-tour-detail-actions"><button type="button" data-alola-open="'+escape(item.id)+'">Ver evento completo <span aria-hidden="true">↗</span></button>'+
-      '<a href="'+(item.key==='global'?GLOBAL_SOURCE:SOURCE)+'" rel="noopener noreferrer" target="_blank">Fonte oficial</a></div>'+
+      '<a href="'+(item.key==='global'?GLOBAL_SOURCE:item.key==='kaohsiung'?KAO_SOURCE:SOURCE)+'" rel="noopener noreferrer" target="_blank">Fonte oficial</a></div>'+
       '<p class="alola-tour-action-status" role="status" aria-live="polite"></p></div>';
   }
   function selection(root){

@@ -51,7 +51,7 @@ test('Kaohsiung and Los Angeles keep canonical ids and approved art unchanged',(
     assert.equal(event.art.web_sha256,'d85f36424bae2581447c52362494bfa4cb81fb2429de0834226ddc8b19e30242');
     assert.equal(event.visual_qa.status,'APPROVED');
     assert.equal(event.audit.ticket_sales_start_announced,true);
-    assert.equal(event.audit.ticket_price_announced,false);
+    assert.equal(event.audit.ticket_price_announced,id==='2027-go-tour-alola-kaohsiung');
     assert.match([event.summary,...event.notes].join(' '),/02\/12.*16h PST.*21h em Brasília/i);
   }
 });
