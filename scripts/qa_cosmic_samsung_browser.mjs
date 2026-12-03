@@ -258,3 +258,87 @@ try {
         'Manual theme selection failed to persist');
       await page.locator('#themeSelect').evaluate((el,value)=>{
         el.value=value;
+        el.dispatchEvent(new Event('change',{bubbles:true}));
+      },theme);
+      await page.waitForFunction(t=>document.documentElement.dataset.theme===t,theme,{timeout:3500});
+      await page.waitForTimeout(530);
+      checks.push({profile:'Premium motion Samsung',theme,sceneTransition:'real view',
+        themeReveal:'manual and reversible',splashBound:elapsed<6500});
+
+      checks.push({profile:'Samsung Galaxy Android 14 simulated',width:390,theme,images:loaded.length,splashMs:elapsed,share:'ok',background:'ok'});
+    }finally{await context.close();}
+  }
+
+  // Desktop version of the same cinematic experience: 3D LEFT, console RIGHT.
+  const desktopContext=await browser.newContext({
+    viewport:{width:1440,height:900},deviceScaleFactor:1,
+    serviceWorkers:'block',colorScheme:'dark'
+  });
+  try {
+    const desk=await desktopContext.newPage();
+    await desk.addInitScript(()=>localStorage.setItem('spidey-theme','dark'));
+    await desk.goto(base,{waitUntil:'domcontentloaded',timeout:25000});
+    const board=desk.locator('#playerHome .spidey-command-cockpit');
+    await board.waitFor({state:'visible',timeout:14000});
+    const layout=await board.evaluate(node=>{
+      const box=selector=>{
+        const r=node.querySelector(selector)?.getBoundingClientRect();
+        return r&&{x:r.x,right:r.right,y:r.y,bottom:r.bottom,width:r.width};
+      };
+      return {stage:box('#spideyUniverse3D'),aside:box('.spidey-command-aside'),
+        columns:getComputedStyle(node).gridTemplateColumns,
+        horizontalOverflow:document.documentElement.scrollWidth>innerWidth+3};
+    });
+    assert.ok(layout.stage&&layout.aside,'Desktop cockpit incomplete');
+    assert.ok(layout.aside.x>=layout.stage.right-3,'Desktop console must be to the RIGHT of the stage');
+    assert.equal(layout.horizontalOverflow,false,'Desktop horizontal overflow');
+    const cosmic=desk.locator('#playerHome .spidey-cockpit-emblem');
+    assert.ok(await cosmic.evaluate(e=>e.naturalWidth>0),'Desktop logo failed to render');
+    await desk.screenshot({path:output+'/desktop-1440-premium-cockpit.png',
+      animations:'disabled',timeout:16000});
+    await desk.locator('#playerHome .spidey-cockpit-week').click();
+    await desk.waitForFunction(()=>document.getElementById('weeklyView')&&!document.getElementById('weeklyView').hidden,
+      null,{timeout:8000});
+    checks.push({profile:'Premium cockpit desktop',width:1440,stageLeft:true,consoleRight:true,
+      navigation:'week ok',horizontalOverflow:false});
+  } finally { await desktopContext.close(); }
+
+  // A deliberately slow catalog must not keep a full-screen loading image on screen.
+  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+  const page=await context.newPage();
+  await page.route('**/data/events.json',async route=>{
+    await new Promise(resolve=>setTimeout(resolve,7000));
+    try {await route.continue();}catch {}
+  });
+  const slowStart=Date.now();
+  await page.goto(base,{waitUntil:'domcontentloaded',timeout:20000});
+  const domReadySlow=Date.now();
+  await page.waitForFunction(()=>{
+        const s=document.getElementById('spideySplash');
+        if(!s || s.hidden) return true;
+        const st=getComputedStyle(s);
+        // A CSS fail-safe may have made the overlay non-blocking before JS sets hidden.
+        return st.visibility==='hidden' || (st.opacity==='0' && st.pointerEvents==='none');
+      },null,{timeout:5500});
+  const slowSplashMs=Date.now()-slowStart;
+  assert.ok(Date.now()-domReadySlow<3500,'Slow catalog must not trap the Samsung behind splash '+(Date.now()-domReadySlow)+'ms after DOM ready');
+  assert.ok(slowSplashMs<6500,'Unexpected end-to-end delay with slow catalog '+slowSplashMs+'ms');
+  assert.ok(await page.locator('.topbar').isVisible(),'App must be visible before the slow catalog completes');
+  // Samsung físico mostrou apenas os dias da semana enquanto o catálogo atrasava.
+  // A grade e o S Premium devem ser independentes do fetch.
+  assert.equal(await page.locator('#calendar .calendar-day').count(),42,
+    'O calendário deve mostrar os 42 dias enquanto os eventos carregam');
+  await page.locator('#playerHome .spidey-cockpit-home-head').waitFor({state:'visible',timeout:2500});
+  assert.ok(await page.locator('#playerHome .spidey-home-awaiting').count(),
+    'Sem catálogo ainda é preciso haver uma Home Premium funcional');
+  assert.equal(await page.locator('#spideyHomeQuick').isVisible(),false,
+    'Não duplicar atalhos antigos na Home Premium');
+  await page.screenshot({path:output+'/galaxy-390-offline-premium-home-visible.png',animations:'disabled'});
+
+  checks.push({profile:'Samsung delayed catalog',splashMs:slowSplashMs,mainAppVisible:true});
+  await context.close();
+  console.log(JSON.stringify({passed:checks.length,checks}));
+}finally{
+  if(browser)await browser.close();
+  server.kill('SIGTERM');
+}
