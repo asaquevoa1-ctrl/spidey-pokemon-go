@@ -27,6 +27,10 @@ const collectorItem = JSON.parse(fs.readFileSync(
   'queue/pending/2026-12-03/oficial-noticia-22f8343aca4a.json',
   'utf8',
 ));
+const pokeMinersItem = JSON.parse(fs.readFileSync(
+  'queue/pending/2026-12-03/unwrap-festive-encounters-during-pokemon-go-s-winter-holiday-event-6063d6b5dd48.json',
+  'utf8',
+));
 
 test('recollected official URL is linked to the published canonical story', () => {
   assert.equal(collectorItem.url, officialUrl);
@@ -40,6 +44,17 @@ test('recollected official URL is linked to the published canonical story', () =
     '2026-12-28-winter-holiday-claim-window',
   ]);
   assert.equal(collectorItem.editorial_detail_pending, false);
+});
+
+test('later English collector copy is archived as the same canonical story', () => {
+  assert.equal(pokeMinersItem.url, officialEnglishUrl);
+  assert.equal(pokeMinersItem.status, 'duplicado');
+  assert.equal(pokeMinersItem.etapa_editorial, 'vinculado_ao_registro_canonico');
+  assert.equal(pokeMinersItem.duplicate_of, `oficial-${officialUrl}`);
+  assert.equal(pokeMinersItem.canonical_url, officialUrl);
+  assert.equal(pokeMinersItem.related_event_id, 'official-news-winter-holiday-2026');
+  assert.deepEqual(pokeMinersItem.related_event_ids, collectorItem.related_event_ids);
+  assert.equal(pokeMinersItem.editorial_detail_pending, false);
 });
 
 test('Winter Holiday upgrades the existing date-only record without changing its id', () => {
