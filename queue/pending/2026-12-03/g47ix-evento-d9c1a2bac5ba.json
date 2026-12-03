@@ -5,15 +5,25 @@
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "g47ix-2128283455746179413",
-  "status": "aguardando_curadoria_premium",
-  "etapa_editorial": "aguardando_curadoria_premium",
+  "status": "rumor",
+  "etapa_editorial": "vinculado_ao_registro_canonico",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
-  "arte_obrigatoria": true,
+  "arte_obrigatoria": false,
   "arte_padrao_spidey": true,
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-03T12:39:24.213837+00:00"
+  "created_at_utc": "2026-12-03T12:39:24.213837+00:00",
+  "related_event_id": "2027-02-go-tour-alola-save-the-date",
+  "related_event_ids": [
+    "2027-go-tour-alola-global"
+  ],
+  "source_classification": "community_speculation",
+  "official_confirmation_found": false,
+  "calendar_eligible": false,
+  "date_announced": false,
+  "editorial_reviewed_at": "2026-12-03T13:00:00Z",
+  "editorial_detail_pending": false
 }

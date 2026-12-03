@@ -618,6 +618,16 @@
           "name": "Pokémon • transmissão e camiseta",
           "url": "https://www.pokemon.com/br/noticias/veja-a-transmissao-ao-vivo-do-pokemon-curtir-a-noite-para-festejar-de-casa",
           "confidence": "official"
+        },
+        {
+          "name": "G47IX • recomendação sobre Pikachu com Fundo",
+          "url": "https://x.com/g47ix/status/2128436647591383161",
+          "confidence": "community_unconfirmed"
+        },
+        {
+          "name": "G47IX • especulação sobre Mimikyu Brilhante",
+          "url": "https://x.com/g47ix/status/2128283455746179413",
+          "confidence": "rumor"
         }
       ],
       "schedule": {
@@ -8767,7 +8777,9 @@
       "notes": [
         "Dias 27 e 28 de fevereiro, das 10h às 18h em cada região. Ingresso opcional: US$ 14,99 ou equivalente local.",
         "A Pesquisa Magistral de Poipole Brilhante é oficial e faz parte do ingresso. Os Tapus no Incenso são para todos; os Unown no Incenso são para quem tem ingresso.",
-        "Os eventos presenciais de Kaohsiung e Los Angeles continuam de 19 a 21/02 e têm registros separados."
+        "Os eventos presenciais de Kaohsiung e Los Angeles continuam de 19 a 21/02 e têm registros separados.",
+        "INFORMAÇÃO DA COMUNIDADE • NÃO CONFIRMADA: a G47IX recomenda guardar Pikachu com Fundo Especial ou de Localização para evoluí-los durante o GO Tour. O guia oficial confirma a evolução para Raichu de Alola, mas não confirma que o fundo será preservado.",
+        "RUMOR • ESTREIA A CONFIRMAR: a G47IX especula que Mimikyu Brilhante possa aparecer em um futuro evento Road to. Não há anúncio oficial, data ou janela de calendário."
       ],
       "notifications": {
         "enabled": false
@@ -8782,7 +8794,7 @@
       },
       "content_type": "news",
       "verified_at": "2026-12-02",
-      "updated_at": "2026-12-02T22:00:00-03:00",
+      "updated_at": "2026-12-03T10:00:00-03:00",
       "audit": {
         "classification": "official_global_guide",
         "official_articles_read_in_full": true,
@@ -8792,6 +8804,10 @@
         ],
         "community_publication_read_in_full": true,
         "community_claim": "A atualização remota mostra Poipole Brilhante associado ao GO Tour: Alola Global e foi relatada como Pesquisa Magistral.",
+        "community_background_evolution_claim": "A comunidade recomenda preservar Pikachu com Fundo Especial ou de Localização para evolução durante o GO Tour; a retenção do fundo não foi confirmada no guia oficial.",
+        "mimikyu_shiny_rumor": "Sem confirmação oficial ou data; não cria evento no calendário.",
+        "official_background_retention_confirmation_found": false,
+        "official_shiny_mimikyu_confirmation_found": false,
         "official_poipole_confirmation_found": true,
         "masterwork_tasks_or_rewards_announced": true,
         "price_or_availability_announced": true,
@@ -19686,5 +19702,5 @@
     {"id":"2026-12-19-pikachu-indonesia-journey","slug":"2026-12-19-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 19/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-19T10:00:00+07:00","end_local":"2026-12-19T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-19T00:00:00-03:00","end_brazil":"2026-12-19T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
     {"id":"2026-12-20-pikachu-indonesia-journey","slug":"2026-12-20-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 20/12","summary":"Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-20T10:00:00+07:00","end_local":"2026-12-20T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-20T00:00:00-03:00","end_brazil":"2026-12-20T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","A jogabilidade especial termina às 20h locais; a exposição física do shopping continuar depois não prolonga os bônus."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"}
   ],
-  "updated_at": "2026-12-02T21:40:00Z"
+  "updated_at": "2026-12-03T13:00:00Z"
 }
