@@ -20,39 +20,7 @@
     {
       "date": "2026-12-02",
       "weekday": "wednesday",
-      "items": [
-        {
-          "id": "2026-12-02-go-tour-alola-ticket-sales-start",
-          "title": "GO Tour Alola 2027 — início das vendas presenciais",
-          "summary": "Em 02/12 às 16h PST (21h em Brasília), começam as vendas dos ingressos dos eventos presenciais de Kaohsiung e Los Angeles no novo portal do Pokémon GO.",
-          "category": "ticket_sale",
-          "tags": [
-            "Pokémon GO oficial",
-            "GO Tour",
-            "Alola",
-            "Kaohsiung",
-            "Los Angeles",
-            "Ingressos"
-          ],
-          "start_brazil": "2026-12-02T21:00:00-03:00",
-          "end_brazil": "2026-12-02T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-03",
@@ -427,23 +395,20 @@
         }
       },
       {
-        "id": "2026-12-02-go-tour-alola-ticket-sales-start",
-        "title": "GO Tour Alola 2027 — início das vendas presenciais",
-        "summary": "Em 02/12 às 16h PST (21h em Brasília), começam as vendas dos ingressos dos eventos presenciais de Kaohsiung e Los Angeles no novo portal do Pokémon GO.",
-        "category": "ticket_sale",
+        "id": "2026-12-04-tropical-paradise-additional-wild",
+        "title": "Paraíso Tropical — encontros adicionais",
+        "summary": "De 04/12 às 10h a 07/12 às 20h locais, Hoppip, Lotad, Shroomish e outros se juntam aos encontros do evento; Exeggutor de Alola também pode aparecer.",
+        "category": "event_window",
         "tags": [
           "Pokémon GO oficial",
-          "GO Tour",
-          "Alola",
-          "Kaohsiung",
-          "Los Angeles",
-          "Ingressos"
+          "Paraíso Tropical",
+          "Global"
         ],
-        "start_brazil": "2026-12-02T21:00:00-03:00",
-        "end_brazil": "2026-12-02T21:00:00-03:00",
+        "start_brazil": "2026-12-04T10:00:00-03:00",
+        "end_brazil": "2026-12-07T20:00:00-03:00",
         "source": {
           "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
           "confidence": "official"
         },
         "art": {},
@@ -755,15 +720,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 18,
+    "calendar_events_in_week": 17,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
     "events_without_weekly_art": 17,
     "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-02T18:50:43.239400-03:00",
-    "current_items_filtered_at": "2026-12-02T18:50:43.220316-03:00",
+    "generated_at": "2026-12-02T22:07:16.707807-03:00",
+    "current_items_filtered_at": "2026-12-02T22:07:16.695937-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
