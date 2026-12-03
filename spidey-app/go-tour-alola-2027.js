@@ -4,14 +4,14 @@
  */
 (() => {
   'use strict';
-  const SOURCE='https://pokemongo.com/pt-BR/news/save-the-date-go-tour-2027';
+  const LA_SOURCE='https://pokemongo.com/gotour/losangeles';
   const KAO_SOURCE='https://pokemongo.com/pt-BR/gotour/kaohsiung';
   const GLOBAL_SOURCE='https://pokemongo.com/pt-BR/gotour/global';
   const TYPE_NULL_MEDIA='assets/events/official/alola-2027/type-null-silvally.webp';
   const ART='assets/events/premium/go-tour-alola-2027-spidey-v1.avif';
   const EVENTS=Object.freeze([
-    {key:'kaohsiung',id:'2027-go-tour-alola-kaohsiung',flag:'🇹🇼',name:'Kaohsiung',location:'Taiwan',date:'19–21',kind:'Presencial',copy:'19 a 21/02/2027, das 9h às 17h em Taiwan. Em Brasília: das 22h da véspera às 6h do dia do evento. Love River Bay e Pier-2 Art Center. Ingresso de um dia: NT$ 818.'},
-    {key:'losangeles',id:'2027-go-tour-alola-los-angeles',flag:'🇺🇸',name:'Los Angeles',location:'Califórnia, EUA',date:'19–21',kind:'Presencial',copy:'Los Angeles recebe o GO Tour de 19 a 21 de fevereiro de 2027.'},
+    {key:'kaohsiung',id:'2027-go-tour-alola-kaohsiung',flag:'🇹🇼',name:'Kaohsiung',location:'Taiwan',date:'19–21',kind:'Presencial',copy:'19 a 21/02/2027, das 9h às 17h em Taiwan. Em Brasília: das 22h da véspera às 6h do dia do evento. Love River Bay e Pier-2 Art Center. Ingresso de um dia: NT$ 818 (cerca de R$ 139).'},
+    {key:'losangeles',id:'2027-go-tour-alola-los-angeles',flag:'🇺🇸',name:'Los Angeles',location:'Califórnia, EUA',date:'19–21',kind:'Presencial',copy:'19 a 21/02/2027, das 9h às 17h em Los Angeles (das 14h às 22h em Brasília), no Rose Bowl Stadium e no Brookside Golf Course. Ingresso de um dia: US$ 30 (cerca de R$ 168).'},
     {key:'global',id:'2027-go-tour-alola-global',flag:'🌎',name:'Global',location:'Mundo todo',date:'27–28',kind:'Mundial',copy:'27 e 28 de fevereiro de 2027, das 10h às 18h no horário de cada região.'}
   ]);
   let selected=null;
@@ -40,7 +40,7 @@
     return '<div class="alola-guide" aria-label="Guia Global">'+
      '<div class="alola-guide-grid">'+
       '<section aria-label="Para todos"><h4>Para todos</h4><p>Acesso gratuito. Das 0h às 23h59: até seis trocas especiais por dia, metade da Poeira nas trocas e até três corações por atividade de companheiro selecionada.</p><p>Tapu Koko, Lele, Bulu e Fini podem aparecer no Incenso, inclusive no de Aventura Diária.</p></section>'+
-      '<section aria-label="Com ingresso"><h4>Com ingresso</h4><p>US$ 14,99 ou equivalente local. Nos horários do evento: chance maior de Brilhantes, Incenso em dobro e Unown A, L, M, N, O, S e U no Incenso.</p><p>O dia todo: até nove passes ao girar Ginásios e evoluções de Pikachu, Exeggcute e Cubone para as formas de Alola.</p></section>'+
+      '<section aria-label="Com ingresso"><h4>Com ingresso</h4><p>Ingresso opcional: US$ 14,99 (cerca de R$ 84). A loja brasileira pode cobrar um preço local diferente. Nos horários do evento: chance maior de Brilhantes, Incenso em dobro e Unown A, L, M, N, O, S e U no Incenso.</p><p>O dia todo: até nove passes ao girar Ginásios e evoluções de Pikachu, Exeggcute e Cubone para as formas de Alola.</p></section>'+
      '</div>'+
      '<details class="alola-guide-section"><summary>Reides e estreias</summary><div class="alola-guide-content">'+
       '<figure class="alola-guide-media"><img src="'+TYPE_NULL_MEDIA+'" alt="Tipo Nulo e Silvally na imagem oficial do GO Tour" width="750" height="427" loading="lazy" decoding="async"><figcaption>Imagem do anúncio oficial · Pokémon GO</figcaption></figure>'+
@@ -58,14 +58,18 @@
       '<p><b>Sol:</b> Solgaleo com Fundo Especial, 5 doces extras nas suas reides e duração dobrada de Solaraço. <b>Lua:</b> Lunala com Fundo Especial, 5 doces extras nas suas reides e duração dobrada de Feixe Espectral.</p>'+
      '</div></details></div>';
   }
+  function exchangeNote(key){
+    const pair=key==='kaohsiung'?'twd-to-brl-rate':'usd-to-brl-rate';
+    return '<p class="alola-tour-detail-confirm">Estimativa pela <a href="https://wise.com/br/currency-converter/'+pair+'" target="_blank" rel="noopener noreferrer">cotação da Wise</a> de 03/12/2026, sem taxas. O valor final pode variar.</p>';
+  }
   function detail(item){
     return '<div class="alola-tour-detail" id="alolaTourSelectedDetail" aria-live="polite">'+
       '<div class="alola-tour-detail-heading"><span class="alola-tour-detail-flag" aria-hidden="true">'+escape(item.flag)+'</span>'+
       '<div><small>'+escape(item.kind)+' · '+escape(item.location)+'</small><h3>'+escape(item.name)+'</h3></div>'+
       '<strong>'+escape(item.date)+' <small>FEV</small></strong></div>'+
-      '<p>'+escape(item.copy)+'</p>'+(item.key==='global'?globalGuide():'<p class="alola-tour-detail-confirm">Consulte o comunicado oficial para os detalhes do evento presencial.</p>')+
+      '<p>'+escape(item.copy)+'</p>'+(item.key==='global'?globalGuide():'')+exchangeNote(item.key)+
       '<div class="alola-tour-detail-actions"><button type="button" data-alola-open="'+escape(item.id)+'">Ver evento completo <span aria-hidden="true">↗</span></button>'+
-      '<a href="'+(item.key==='global'?GLOBAL_SOURCE:item.key==='kaohsiung'?KAO_SOURCE:SOURCE)+'" rel="noopener noreferrer" target="_blank">Fonte oficial</a></div>'+
+      '<a href="'+(item.key==='global'?GLOBAL_SOURCE:item.key==='kaohsiung'?KAO_SOURCE:LA_SOURCE)+'" rel="noopener noreferrer" target="_blank">Fonte oficial</a></div>'+
       '<p class="alola-tour-action-status" role="status" aria-live="polite"></p></div>';
   }
   function selection(root){
