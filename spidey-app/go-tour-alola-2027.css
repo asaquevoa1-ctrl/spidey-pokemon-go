@@ -67,3 +67,23 @@
 .alola-tour-lightbox img{display:block;max-width:100%;height:auto;max-height:calc(94dvh - 62px);margin:auto;object-fit:contain;border-radius:10px}
 .alola-tour-lightbox [data-alola-art-close]{position:sticky;top:0;z-index:3;display:block;margin:0 0 8px auto;padding:10px 14px;min-height:42px;border:0;border-radius:10px;background:#ffe1a0;color:#09233a;font-weight:900;cursor:pointer}
 @media(max-width:650px){.alola-tour-heading{gap:6px}.alola-tour-brand-logo{width:32px;height:32px}#spideyGoTourAlola2027 .alola-tour-poster{height:clamp(190px,53vw,280px)}}
+
+/* Global: leitura por assunto, sem ocultar a distinção entre acesso e ingresso. */
+.alola-guide{display:grid;gap:9px;margin:14px 0 2px}
+.alola-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.alola-guide-grid section,.alola-guide-section{min-width:0;border:1px solid #8cc8d552;border-radius:12px;background:#102f47}
+.alola-guide-grid section{padding:12px}
+.alola-guide-grid section+section{border-color:#ffdb9170;background:#2d344c}
+#spideyGoTourAlola2027 .alola-guide h4{margin:0;color:#ffdf96;font-size:.94rem}
+#spideyGoTourAlola2027 .alola-guide p{margin-top:8px}
+.alola-guide-section summary{font-weight:800;color:#fce3aa;padding:12px;cursor:pointer}
+.alola-guide-section summary:focus-visible{outline:2px solid #ffe19a;outline-offset:2px}
+.alola-guide-content{padding:0 12px 12px}
+.alola-guide-media{margin:0 0 9px}
+.alola-guide-media img{width:100%;height:auto;display:block;border-radius:8px}
+.alola-guide-media figcaption{font-size:.67rem;color:#b5cbd1;margin-top:4px}
+.alola-guide-habitats{font-size:.81rem;margin:8px 0;color:#e3eff3}
+.alola-guide-habitats dt{font-weight:800;margin-top:9px}
+.alola-guide-habitats dt span{display:block;color:#ffdf96}
+.alola-guide-habitats dd{margin:2px 0 0}
+@media(max-width:510px){.alola-guide-grid{grid-template-columns:minmax(0,1fr)}}

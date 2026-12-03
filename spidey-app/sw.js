@@ -1,7 +1,8 @@
-const CACHE = 'spidey-app-20261202-premium-restoration2';
+const CACHE = 'spidey-app-20261202-alola-global1';
 const CORE = [
   './go-tour-alola-2027.js',
   './go-tour-alola-2027.css',
+  './assets/events/official/alola-2027/type-null-silvally.webp',
   './assets/events/premium/go-tour-alola-2027-spidey-v1.avif',
   './wild-area-20261109.js',
   './wild-area-20261109.css',
