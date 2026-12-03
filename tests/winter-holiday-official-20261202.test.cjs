@@ -23,6 +23,24 @@ vm.runInContext(app.slice(
 
 const officialUrl = 'https://pokemongo.com/pt-BR/news/winter-holiday-2026';
 const officialEnglishUrl = 'https://pokemongo.com/news/winter-holiday-2026';
+const collectorItem = JSON.parse(fs.readFileSync(
+  'queue/pending/2026-12-03/oficial-noticia-22f8343aca4a.json',
+  'utf8',
+));
+
+test('recollected official URL is linked to the published canonical story', () => {
+  assert.equal(collectorItem.url, officialUrl);
+  assert.equal(collectorItem.status, 'duplicado');
+  assert.equal(collectorItem.etapa_editorial, 'vinculado_ao_registro_canonico');
+  assert.equal(collectorItem.related_event_id, 'official-news-winter-holiday-2026');
+  assert.deepEqual(collectorItem.related_event_ids, [
+    '2026-12-22-winter-holiday',
+    '2026-12-25-winter-holiday-additional-go-pass-tasks',
+    '2026-12-26-winter-holiday-unlimited-go-points',
+    '2026-12-28-winter-holiday-claim-window',
+  ]);
+  assert.equal(collectorItem.editorial_detail_pending, false);
+});
 
 test('Winter Holiday upgrades the existing date-only record without changing its id', () => {
   const event = byId('2026-12-22-winter-holiday');
