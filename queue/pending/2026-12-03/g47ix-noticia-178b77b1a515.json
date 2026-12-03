@@ -5,8 +5,8 @@
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "g47ix-2128283278062788789",
-  "status": "aguardando_curadoria_premium",
-  "etapa_editorial": "aguardando_curadoria_premium",
+  "status": "duplicado",
+  "etapa_editorial": "vinculado_ao_registro_canonico",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
@@ -15,5 +15,14 @@
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-03T12:39:21.600093+00:00"
+  "created_at_utc": "2026-12-03T12:39:21.600093+00:00",
+  "duplicate_of": "oficial-https://pokemongo.com/pt-BR/gotour/global",
+  "related_event_id": "2027-02-go-tour-alola-save-the-date",
+  "related_event_ids": [
+    "2027-go-tour-alola-global"
+  ],
+  "canonical_source_url": "https://pokemongo.com/pt-BR/gotour/global",
+  "source_classification": "community_summary_of_official_announcement",
+  "editorial_reviewed_at": "2026-12-03T13:00:00Z",
+  "editorial_detail_pending": false
 }

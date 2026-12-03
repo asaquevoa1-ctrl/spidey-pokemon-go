@@ -5,8 +5,8 @@
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "g47ix-2128127917037388014",
-  "status": "aguardando_curadoria_premium",
-  "etapa_editorial": "aguardando_curadoria_premium",
+  "status": "aguardando_arte_premium",
+  "etapa_editorial": "detalhes_confirmados_arte_pendente",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
@@ -15,5 +15,22 @@
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-03T12:39:17.366011+00:00"
+  "created_at_utc": "2026-12-03T12:39:17.366011+00:00",
+  "canonical_source_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+  "source_classification": "trusted_community_event_listing",
+  "verified_schedule": {
+    "local_timezone": "local",
+    "start_local": "2026-12-03T18:00:00",
+    "end_local": "2026-12-03T19:00:00"
+  },
+  "verified_details": {
+    "featured_pokemon": "Wimpod",
+    "bonus": "2× Doces por transferência",
+    "shiny_available": true,
+    "shiny_boost_announced": false
+  },
+  "publication_blocked_by": "premium_art_required",
+  "calendar_eligible_after_art_qa": true,
+  "editorial_reviewed_at": "2026-12-03T13:00:00Z",
+  "editorial_detail_pending": false
 }

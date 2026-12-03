@@ -5,15 +5,26 @@
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "g47ix-2128436647591383161",
-  "status": "aguardando_curadoria_premium",
-  "etapa_editorial": "aguardando_curadoria_premium",
+  "status": "informacao_comunitaria_nao_confirmada",
+  "etapa_editorial": "vinculado_ao_registro_canonico",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
-  "arte_obrigatoria": true,
+  "arte_obrigatoria": false,
   "arte_padrao_spidey": true,
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-03T12:39:25.494841+00:00"
+  "created_at_utc": "2026-12-03T12:39:25.494841+00:00",
+  "related_event_id": "2027-02-go-tour-alola-save-the-date",
+  "related_event_ids": [
+    "2027-go-tour-alola-global"
+  ],
+  "canonical_source_url": "https://pokemongo.com/pt-BR/gotour/global",
+  "source_classification": "community_gameplay_advice",
+  "officially_confirmed_scope": "Pikachu poderá evoluir para Raichu de Alola para titulares de ingresso durante as janelas oficiais.",
+  "unconfirmed_scope": "O guia oficial não confirma que Fundos Especiais ou de Localização serão preservados após a evolução.",
+  "calendar_eligible": false,
+  "editorial_reviewed_at": "2026-12-03T13:00:00Z",
+  "editorial_detail_pending": false
 }
