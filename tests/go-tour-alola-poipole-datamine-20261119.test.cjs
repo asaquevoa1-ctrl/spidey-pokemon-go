@@ -38,7 +38,7 @@ test('official GO Tour windows remain distinct and contain no invented Poipole d
   assert.deepEqual(windows.map(event => event.schedule.end_date), ['2027-02-21', '2027-02-21', '2027-02-28']);
   assert.deepEqual(windows.map(event => event.schedule.local_timezone), ['Asia/Taipei', 'America/Los_Angeles', 'America/Sao_Paulo']);
   for (const event of windows) {
-    if(event.id!=='2027-go-tour-alola-global')assert.doesNotMatch(JSON.stringify(event), /Poipole/i);
+    if(event.id==='2027-go-tour-alola-los-angeles')assert.doesNotMatch(JSON.stringify(event), /Poipole/i);
     assert.equal(event.notifications.enabled, false);
   }
 });

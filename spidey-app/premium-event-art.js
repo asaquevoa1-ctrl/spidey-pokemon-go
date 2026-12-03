@@ -38,6 +38,7 @@ window.SPIDEY_PREMIUM_EVENT_ART=Object.freeze(Object.fromEntries(Object.entries(
         height: Number(raw.height || 0),
         sha256: raw.sha256 || '',
         sourceRole: `premium_catalog:${candidateRole}`,
+        approvedEventId: event.id,
         standard: entry.standard || 'spidey-premium-v1'
       };
       if (spideyArtUsable(asset, role)) return asset;

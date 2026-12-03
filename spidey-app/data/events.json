@@ -9017,7 +9017,7 @@
       "id": "2027-go-tour-alola-kaohsiung",
       "slug": "2027-go-tour-alola-kaohsiung",
       "title": "GO Tour Alola 2027 • Kaohsiung",
-      "summary": "Evento presencial confirmado em Kaohsiung, Taiwan, de 19 a 21 de fevereiro de 2027. As vendas começam em 02/12 às 16h PST; preço, horários, local exato e bônus ainda não foram divulgados.",
+      "summary": "19 a 21/02/2027, das 9h às 17h em Taiwan, no Love River Bay e no Pier-2 Art Center. Em Brasília, das 22h da véspera às 6h do dia do evento. Ingresso de um dia: NT$ 818. As atividades do evento são exclusivas para quem tem ingresso.",
       "category": "regional_event",
       "tags": [
         "GO Tour",
@@ -9029,10 +9029,20 @@
       ],
       "source": {
         "name": "Pokémon GO • comunicado oficial",
-        "url": "https://pokemongo.com/pt-BR/news/save-the-date-go-tour-2027",
+        "url": "https://pokemongo.com/pt-BR/gotour/kaohsiung",
         "confidence": "official"
       },
       "verification_sources": [
+        {
+          "name": "Pokémon GO • jogabilidade",
+          "url": "https://pokemongo.com/pt-BR/gotour/kaohsiung/gameplay",
+          "confidence": "official"
+        },
+        {
+          "name": "Pokémon GO • ingressos e adicionais",
+          "url": "https://pokemongo.com/pt-BR/gotour/kaohsiung/tickets",
+          "confidence": "official"
+        },
         {
           "name": "Pokémon GO • anúncio original em inglês",
           "url": "https://pokemongo.com/news/save-the-date-go-tour-2027",
@@ -9045,11 +9055,29 @@
         }
       ],
       "schedule": {
-        "precision": "date",
         "local_timezone": "Asia/Taipei",
         "start_date": "2027-02-19",
         "end_date": "2027-02-21",
-        "brazil_timezone": "America/Sao_Paulo"
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_local": "2027-02-19T09:00:00+08:00",
+        "end_local": "2027-02-21T17:00:00+08:00",
+        "start_brazil": "2027-02-18T22:00:00-03:00",
+        "end_brazil": "2027-02-21T06:00:00-03:00",
+        "local_place": "Kaohsiung",
+        "sessions": [
+          {
+            "start": "2027-02-19T09:00:00+08:00",
+            "end": "2027-02-19T17:00:00+08:00"
+          },
+          {
+            "start": "2027-02-20T09:00:00+08:00",
+            "end": "2027-02-20T17:00:00+08:00"
+          },
+          {
+            "start": "2027-02-21T09:00:00+08:00",
+            "end": "2027-02-21T17:00:00+08:00"
+          }
+        ]
       },
       "calendar": {
         "mode": "span"
@@ -9064,40 +9092,67 @@
         "web_sha256": "d85f36424bae2581447c52362494bfa4cb81fb2429de0834226ddc8b19e30242",
         "alt": "Pôster Premium Spidey: Solgaleo e Lunala temáticos, cenário de Alola, três datas confirmadas"
       },
-      "location_label": "Kaohsiung, Taiwan",
+      "location_label": "Love River Bay e Pier-2 Art Center, Kaohsiung",
       "locations": [],
       "gpx": {
         "enabled": false,
-        "reason": "Não há coordenadas de Ginásios, Poképaradas ou local exato anunciados para este evento."
+        "reason": "Os locais foram anunciados, mas não há pontos exatos de jogo verificados nem rota GPX oficial."
       },
       "notes": [
-        "Evento presencial oficial na cidade de Kaohsiung, Taiwan, de sexta 19/02 a domingo 21/02/2027.",
-        "A Niantic ainda não divulgou endereço, parque, Ginásios ou Poképaradas do evento; não há coordenadas oficiais para copiar.",
-        "As vendas começam em 02/12/2026 às 16h PST (21h em Brasília) pelo novo portal pokemongo.com/tickets.",
-        "O anúncio não informa preço, estoque, endereço, horários diários, Pokémon, fundos especiais ou bônus do evento."
+        "As vendas começaram em 02/12/2026 às 16h PST (21h em Brasília). Confirme estoque e total com taxas no portal oficial.",
+        "A organização anunciou os locais do evento, mas não publicou pontos exatos de Ginásios/Poképaradas nem o mapa dos habitats."
       ],
       "notifications": {
         "enabled": false,
-        "reason": "Horários e detalhes ainda não foram anunciados; sem alerta de início inventado."
+        "reason": "Atualização editorial; nenhum alerta foi disparado."
       },
       "status": "published",
-      "verified_at": "2026-12-02",
-      "updated_at": "2026-12-02T02:35:00-03:00",
+      "verified_at": "2026-12-03",
+      "updated_at": "2026-12-03T07:10:00-03:00",
       "audit": {
-        "classification": "official_save_the_date",
-        "date_confirmed_details_unannounced": true,
-        "exact_venue_unannounced": true,
+        "classification": "official_in_person_event_guide",
+        "date_confirmed_details_unannounced": false,
+        "exact_venue_unannounced": false,
         "coordinates_not_confirmed": true,
         "ticket_sales_start_announced": true,
-        "ticket_price_announced": false,
-        "ticketing_canonical_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026"
+        "ticket_price_announced": true,
+        "ticketing_canonical_url": "https://pokemongo.com/pt-BR/news/live-events-ticketing-improvements-2026",
+        "ticket_price_twd": 818,
+        "editorial_detail_pending": false
       },
       "visual_qa": {
         "status": "APPROVED",
         "approval_basis": "USER_DELEGATED_VISUAL_QA",
         "approval_record": "docs/qa/GO_TOUR_ALOLA_PREMIUM_20261116.json",
-        "notes": "Arte conjunta; presença dos Pokémon não anunciada"
-      }
+        "notes": "Pôster conjunto aprovado; arquivo original preservado."
+      },
+      "pokemon": [
+        {
+          "name": "Tipo Nulo",
+          "note": "Estreia nas Reides de 5 estrelas, junto de Solgaleo e Lunala."
+        },
+        {
+          "name": "Silvally",
+          "note": "Evolução por 50 doces de Tipo Nulo após ganhar 20 corações com ele como companheiro."
+        },
+        {
+          "name": "Poipole Brilhante",
+          "note": "Pesquisa Magistral incluída no ingresso presencial. Quem também compra o Global não repete a pesquisa."
+        },
+        {
+          "name": "Comfey Brilhante",
+          "note": "Estreia nos Ovos de 10 km dos eventos presenciais."
+        },
+        {
+          "name": "Pyukumuku",
+          "note": "Reides de 3 estrelas."
+        }
+      ],
+      "bonuses": [
+        "O ingresso vale para o dia escolhido. A organização oferece complementos opcionais, como Jogatina na Cidade e Ultra Noite.",
+        "Até nove Passes de Reide por dia durante o evento; o adicional Fã de Reides pode elevar o total a 18.",
+        "Quatro habitats: Campo de Treinamento Magistral, Recife Rochoso Abundante, Mini Mercado Medonho e Quiosque de Surfe Paradisíaco. O titular escolhe o habitat inicial no ingresso e pode visitar todos."
+      ]
     },
     {
       "id": "2027-go-tour-alola-los-angeles",
