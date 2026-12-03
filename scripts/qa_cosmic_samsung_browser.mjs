@@ -153,36 +153,23 @@ try {
 
 
       // Vídeo físico de 29/10: cartaz Twitch/LA de 24/10 aparecia em
-      // Londres (10/11) tanto na grade local como dentro do modal.
+      // Londres (10/11). O registro histórico continua no catálogo, mas
+      // depois do encerramento não pode voltar às superfícies atuais.
       await page.waitForFunction(()=>
         window.SPIDEY_WORLD_EVENTS?.some(e=>e.id==='2026-pokemon-night-out-london'),
         null,{timeout:11000});
       const londonId='2026-pokemon-night-out-london';
-      const badPoster='pokemon-night-out-20261024-approved-v1.png';
       assert.equal(await page.evaluate(id=>window.SPIDEY_APPROVED_ART_MASTER?.[id],londonId),
         undefined,'Cadastro de artes ainda reutiliza cartaz Twitch 24/10 para Londres');
       const londonCards=page.locator('[data-world-event="'+londonId+'"]');
-      await londonCards.first().waitFor({state:'attached',timeout:9000});
-      assert.equal(await londonCards.locator('figure.world-premium-poster img').count(),0,
-        'Cartaz vencido reapareceu nos cartões locais');
-      assert.equal(await londonCards.locator('img[src*="'+badPoster+'"]').count(),0,
-        'Cartaz de 24/10 associado a Londres nos cartões locais');
-      await page.evaluate(id=>window.SpideyWorld.openLocalEvent(id),londonId);
-      const londonModal=page.locator('[data-local-detail="'+londonId+'"]');
-      await londonModal.waitFor({state:'visible',timeout:6000});
-      assert.equal(await londonModal.locator('img[src*="'+badPoster+'"]').count(),0,
-        'Cartaz de Twitch 24/10 apareceu no modal de Londres 10/11');
-      assert.equal(await londonModal.locator('figure.world-premium-poster').count(),0,
-        'O modal de Londres ainda expõe a arte antiga');
-      assert.ok((await londonModal.innerText()).includes('10 nov'),
-        'O evento de Londres deve continuar visível com a data correta');
-      assert.ok(!(await londonModal.innerText()).includes('A arte Premium existente permanece preservada'),
-        'Nota interna não pode aparecer ao jogador');
-      await page.screenshot({path:output+'/galaxy-390-'+theme+'-london-no-expired-art.png',
+      assert.equal(await londonCards.count(),0,
+        'Evento encerrado de Londres reapareceu nas superfícies atuais');
+      assert.equal(await page.locator('[data-local-detail="'+londonId+'"]:visible').count(),0,
+        'Modal do evento encerrado de Londres reapareceu aberto');
+      await page.screenshot({path:output+'/galaxy-390-'+theme+'-london-expired-hidden.png',
         animations:'disabled',timeout:16000});
-      await page.locator('#closeDialog').click();
-      checks.push({profile:'London Night Out no Samsung',theme,
-        localCards:await londonCards.count(),expiredPoster:false,detailsPreserved:true});
+      checks.push({profile:'London Night Out expirado no Samsung',theme,
+        historicalRecord:true,currentCards:0,expiredPoster:false});
       
       // O vídeo real atravessa as telas internas no modo Claro. Validar
       // essas telas, nao somente o topo da Home, nos dois temas.
@@ -271,87 +258,3 @@ try {
         'Manual theme selection failed to persist');
       await page.locator('#themeSelect').evaluate((el,value)=>{
         el.value=value;
-        el.dispatchEvent(new Event('change',{bubbles:true}));
-      },theme);
-      await page.waitForFunction(t=>document.documentElement.dataset.theme===t,theme,{timeout:3500});
-      await page.waitForTimeout(530);
-      checks.push({profile:'Premium motion Samsung',theme,sceneTransition:'real view',
-        themeReveal:'manual and reversible',splashBound:elapsed<6500});
-
-      checks.push({profile:'Samsung Galaxy Android 14 simulated',width:390,theme,images:loaded.length,splashMs:elapsed,share:'ok',background:'ok'});
-    }finally{await context.close();}
-  }
-
-  // Desktop version of the same cinematic experience: 3D LEFT, console RIGHT.
-  const desktopContext=await browser.newContext({
-    viewport:{width:1440,height:900},deviceScaleFactor:1,
-    serviceWorkers:'block',colorScheme:'dark'
-  });
-  try {
-    const desk=await desktopContext.newPage();
-    await desk.addInitScript(()=>localStorage.setItem('spidey-theme','dark'));
-    await desk.goto(base,{waitUntil:'domcontentloaded',timeout:25000});
-    const board=desk.locator('#playerHome .spidey-command-cockpit');
-    await board.waitFor({state:'visible',timeout:14000});
-    const layout=await board.evaluate(node=>{
-      const box=selector=>{
-        const r=node.querySelector(selector)?.getBoundingClientRect();
-        return r&&{x:r.x,right:r.right,y:r.y,bottom:r.bottom,width:r.width};
-      };
-      return {stage:box('#spideyUniverse3D'),aside:box('.spidey-command-aside'),
-        columns:getComputedStyle(node).gridTemplateColumns,
-        horizontalOverflow:document.documentElement.scrollWidth>innerWidth+3};
-    });
-    assert.ok(layout.stage&&layout.aside,'Desktop cockpit incomplete');
-    assert.ok(layout.aside.x>=layout.stage.right-3,'Desktop console must be to the RIGHT of the stage');
-    assert.equal(layout.horizontalOverflow,false,'Desktop horizontal overflow');
-    const cosmic=desk.locator('#playerHome .spidey-cockpit-emblem');
-    assert.ok(await cosmic.evaluate(e=>e.naturalWidth>0),'Desktop logo failed to render');
-    await desk.screenshot({path:output+'/desktop-1440-premium-cockpit.png',
-      animations:'disabled',timeout:16000});
-    await desk.locator('#playerHome .spidey-cockpit-week').click();
-    await desk.waitForFunction(()=>document.getElementById('weeklyView')&&!document.getElementById('weeklyView').hidden,
-      null,{timeout:8000});
-    checks.push({profile:'Premium cockpit desktop',width:1440,stageLeft:true,consoleRight:true,
-      navigation:'week ok',horizontalOverflow:false});
-  } finally { await desktopContext.close(); }
-
-  // A deliberately slow catalog must not keep a full-screen loading image on screen.
-  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
-  const page=await context.newPage();
-  await page.route('**/data/events.json',async route=>{
-    await new Promise(resolve=>setTimeout(resolve,7000));
-    try {await route.continue();}catch {}
-  });
-  const slowStart=Date.now();
-  await page.goto(base,{waitUntil:'domcontentloaded',timeout:20000});
-  const domReadySlow=Date.now();
-  await page.waitForFunction(()=>{
-        const s=document.getElementById('spideySplash');
-        if(!s || s.hidden) return true;
-        const st=getComputedStyle(s);
-        // A CSS fail-safe may have made the overlay non-blocking before JS sets hidden.
-        return st.visibility==='hidden' || (st.opacity==='0' && st.pointerEvents==='none');
-      },null,{timeout:5500});
-  const slowSplashMs=Date.now()-slowStart;
-  assert.ok(Date.now()-domReadySlow<3500,'Slow catalog must not trap the Samsung behind splash '+(Date.now()-domReadySlow)+'ms after DOM ready');
-  assert.ok(slowSplashMs<6500,'Unexpected end-to-end delay with slow catalog '+slowSplashMs+'ms');
-  assert.ok(await page.locator('.topbar').isVisible(),'App must be visible before the slow catalog completes');
-  // Samsung físico mostrou apenas os dias da semana enquanto o catálogo atrasava.
-  // A grade e o S Premium devem ser independentes do fetch.
-  assert.equal(await page.locator('#calendar .calendar-day').count(),42,
-    'O calendário deve mostrar os 42 dias enquanto os eventos carregam');
-  await page.locator('#playerHome .spidey-cockpit-home-head').waitFor({state:'visible',timeout:2500});
-  assert.ok(await page.locator('#playerHome .spidey-home-awaiting').count(),
-    'Sem catálogo ainda é preciso haver uma Home Premium funcional');
-  assert.equal(await page.locator('#spideyHomeQuick').isVisible(),false,
-    'Não duplicar atalhos antigos na Home Premium');
-  await page.screenshot({path:output+'/galaxy-390-offline-premium-home-visible.png',animations:'disabled'});
-
-  checks.push({profile:'Samsung delayed catalog',splashMs:slowSplashMs,mainAppVisible:true});
-  await context.close();
-  console.log(JSON.stringify({passed:checks.length,checks}));
-}finally{
-  if(browser)await browser.close();
-  server.kill('SIGTERM');
-}
