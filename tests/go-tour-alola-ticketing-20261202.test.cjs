@@ -57,7 +57,7 @@ test('Kaohsiung and Los Angeles keep canonical ids and approved art unchanged',(
 });
 
 test('the new announcement does not confirm Poipole, prices, stock or event gameplay',()=>{
-  const story=byId('2027-02-go-tour-alola-save-the-date');
+  const story=byId('2027-02-go-tour-alola-save-the-date').audit.previous_coverage;
   const news=byId('official-news-live-events-ticketing-improvements-2026');
   const publicText=[story.summary,...story.notes,news.summary,...news.notes].join(' ');
   assert.equal(story.audit.official_poipole_confirmation_found,false);
