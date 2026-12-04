@@ -1,0 +1,74 @@
+{
+  "titulo": "📰 OFICIAL • NOTÍCIA",
+  "mensagem": "Uma experiência incrível espera por vocês no Dia de chocar Chingling.\n\n📅 26 de dezembro de 2026, das 11h às 17h, horário local\n🥚 Chingling aparecerá com muito mais frequência em Ovos de 2 km\n✨ Chance aumentada de chocar Chingling Brilhante\n🍬 2× Doces por chocar Ovos\n📏 Metade da distância para chocar Ovos\n🎟️ Pesquisa temporária gratuita e opção paga\n\n📌 Fonte: Pokémon GO oficial",
+  "url": "https://pokemongo.com/pt-BR/news/chingling-hatch-day-2026",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "oficial-https://pokemongo.com/pt-BR/news/chingling-hatch-day-2026",
+  "status": "aguardando_arte_premium",
+  "etapa_editorial": "detalhes_confirmados_arte_pendente",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-04T03:23:00Z",
+  "canonical_source_url": "https://pokemongo.com/pt-BR/news/chingling-hatch-day-2026",
+  "alternate_source_url": "https://pokemongo.com/news/chingling-hatch-day-2026",
+  "source_classification": "official_announcement",
+  "related_event_id": "2026-12-26-chingling-hatch-day",
+  "verified_schedule": {
+    "local_timezone": "local",
+    "start_local": "2026-12-26T11:00:00",
+    "end_local": "2026-12-26T17:00:00"
+  },
+  "verified_details": {
+    "featured_pokemon": "Chingling",
+    "egg_distance_km": 2,
+    "shiny_hatch_chance_increased": true,
+    "bonuses": [
+      "2× Doces por chocar Ovos",
+      "Metade da distância para chocar Ovos",
+      "Mais chances de chocar Chingling Brilhante",
+      "Mais chances de receber Ovos de 2 km ao girar fotodiscos de Poképaradas"
+    ],
+    "bonus_stacking_note": "Os bônus indicados pela publicação oficial não são cumulativos com bônus de outros eventos do Pokémon GO ou Passes GO.",
+    "free_timed_research": {
+      "rewards_confirmed": [
+        "Incubadora de Ovo",
+        "PE"
+      ],
+      "claim_deadline_local": "2026-12-26T17:00:00"
+    },
+    "paid_timed_research": {
+      "price_usd": 1.99,
+      "event_bonus": "1/4 da distância para chocar Ovos",
+      "requirements_confirmed": [
+        "Ganhar Poeira Estelar",
+        "Explorar 1 km"
+      ],
+      "rewards_confirmed": [
+        "Um Pedaço de Estrela",
+        "Duas Superincubadoras",
+        "Outras recompensas não detalhadas"
+      ],
+      "claim_deadline_local": "2026-12-26T17:00:00"
+    },
+    "web_store_box": {
+      "price_usd": 1.99,
+      "contents_confirmed": [
+        "Ingresso do evento",
+        "Um Ovo da Sorte sem custo adicional"
+      ]
+    }
+  },
+  "publication_blocked_by": "premium_art_required",
+  "calendar_eligible_after_art_qa": true,
+  "collector_match_found": false,
+  "editorial_reviewed_at": "2026-12-04T03:23:00Z",
+  "editorial_detail_pending": false,
+  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. O anúncio não existia no catálogo nem nas filas do coletor na revisão; os dados foram preservados aqui sem criar cartão público até a integração de arte Premium válida."
+}
