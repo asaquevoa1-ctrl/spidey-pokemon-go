@@ -1,0 +1,35 @@
+{
+  "schema": "spidey-editorial-audit-v1",
+  "checked_at": "2026-12-04T18:49:00Z",
+  "base_sha": "4543cbc6492b02a52230a3d08093107e8a835770",
+  "canonical_news_id": "official-news-tropical-paradise-2026",
+  "canonical_event_id": "2026-12-01-tropical-paradise",
+  "official_sources_read_in_full": [
+    "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+    "https://pokemongo.com/news/tropical-paradise-2026"
+  ],
+  "community_sources_read_in_full": [
+    "https://leekduck.com/research/",
+    "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
+    "https://www.serebii.net/pokemongo/events/tropicalparadise.shtml"
+  ],
+  "decision": {
+    "official_task_to_reward_mapping_available": false,
+    "observed_tasks_recorded": 5,
+    "grass_task_observed_from_local": "2026-12-04T10:00:00",
+    "grass_task_observed_by": [
+      "Leek Duck"
+    ],
+    "new_calendar_event_created": false,
+    "new_poster_created": false
+  },
+  "preservation": {
+    "existing_ids_preserved": true,
+    "approved_art_changed": false,
+    "cosmic_s_changed": false,
+    "pokedex_pvp_rankings_gpx_changed": false,
+    "push_triggered": false,
+    "friends_chat_changed": false,
+    "hunter_reintroduced": false
+  }
+}
