@@ -1,0 +1,106 @@
+{
+  "titulo": "📰 OFICIAL • NOTÍCIA",
+  "mensagem": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!\n\n📅 De 7 de dezembro de 2026, às 10h, a 31 de janeiro de 2027, às 20h, horário local\n💧 Pesquisa temporária gratuita no Brasil e em outros oito países\n🔀 Caminhos com Psyduck e Marill e encontros com Squirtle com chapéu de festa\n🏖️ Pesquisa de exploração no Rio de Janeiro; pontos exatos serão divulgados futuramente\n🗓️ Novas etapas em 21/12, 04/01 e 18/01, sempre às 10h locais\n\n📌 Fonte: Pokémon GO oficial",
+  "url": "https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+  "status": "aguardando_arte_premium",
+  "etapa_editorial": "detalhes_confirmados_arte_pendente",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-04T15:25:00Z",
+  "canonical_source_url": "https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+  "alternate_source_url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+  "source_classification": "official_announcement",
+  "related_event_id": "2026-12-07-summer-splash",
+  "verified_schedule": {
+    "local_timezone": "local",
+    "start_local": "2026-12-07T10:00:00",
+    "end_local": "2027-01-31T20:00:00",
+    "stage_unlocks_local": [
+      {
+        "name": "Primeiro Tchibum",
+        "available_after": "2026-12-21T10:00:00"
+      },
+      {
+        "name": "Segundo Tchibum",
+        "available_after": "2027-01-04T10:00:00"
+      },
+      {
+        "name": "Terceiro Tchibum",
+        "available_after": "2027-01-18T10:00:00"
+      }
+    ],
+    "claim_deadline_local": "2027-01-31T20:00:00"
+  },
+  "verified_details": {
+    "localized_title": "Tchibum de Verão",
+    "research_type": "Pesquisa temporária gratuita com ramificação",
+    "featured_pokemon": [
+      "Psyduck",
+      "Marill",
+      "Squirtle com chapéu de festa"
+    ],
+    "regions": [
+      "Brasil",
+      "Argentina",
+      "Austrália",
+      "Bolívia",
+      "Chile",
+      "Nova Zelândia",
+      "Paraguai",
+      "Peru",
+      "Uruguai"
+    ],
+    "rewards_confirmed": [
+      "PE",
+      "Poeira Estelar",
+      "Encontros com Psyduck, Marill e outros Pokémon do tipo Água",
+      "Encontros com Squirtle com chapéu de festa",
+      "Outras recompensas não detalhadas"
+    ],
+    "scavenger_hunt": {
+      "localized_title": "Tchibum de Verão: Explorar Juntos",
+      "cities_confirmed_in_detailed_list": [
+        "Rio de Janeiro, Rio de Janeiro, Brasil",
+        "Melbourne, Victoria, Austrália",
+        "Buenos Aires, Buenos Aires, Argentina",
+        "Santiago, Santiago, Chile"
+      ],
+      "mechanic": "Girar fotodiscos de Ginásios e Poképaradas em áreas icônicas e marcos para receber uma Pesquisa temporária e itens no jogo.",
+      "exact_locations_status": "mapa_oficial_a_ser_divulgado",
+      "coordinates_confirmed": false,
+      "additional_reward_confirmed": "Encontro adicional com Squirtle com chapéu de festa"
+    }
+  },
+  "source_discrepancy": {
+    "english_intro": [
+      "Brisbane, Australia",
+      "Rio de Janeiro, Brazil",
+      "Buenos Aires, Argentina",
+      "Viña del Mar, Chile"
+    ],
+    "english_detailed_list": [
+      "Melbourne, Victoria, Australia",
+      "Buenos Aires, Buenos Aires, Argentina",
+      "Rio de Janeiro, Rio de Janeiro, Brazil",
+      "Santiago, Santiago, Chile"
+    ],
+    "pt_br_intro_and_detailed_list_agree": true,
+    "editorial_resolution": "Usar Rio de Janeiro, Melbourne, Buenos Aires e Santiago, confirmados pela localização oficial pt-BR e pela lista detalhada inglesa; preservar a divergência do parágrafo introdutório inglês apenas para auditoria."
+  },
+  "publication_blocked_by": "premium_art_required",
+  "calendar_eligible_after_art_qa": true,
+  "collector_match_found": false,
+  "collector_source_ids": [],
+  "editorial_reviewed_at": "2026-12-04T15:25:00Z",
+  "editorial_detail_pending": false,
+  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. Não existem tarefas individuais, coordenadas nem mapa oficial dos pontos; nada disso foi inferido. A campanha permanece na fila editorial e fora das superfícies públicas até a integração e o QA de uma arte Premium válida."
+}
