@@ -19524,7 +19524,9 @@
         "not_a_calendar_event": true,
         "full_article_reviewed": true,
         "canonical_url_checked": true,
-        "official_languages_checked": ["pt-BR"],
+        "official_languages_checked": [
+          "pt-BR"
+        ],
         "official_english_version_found": false,
         "intro_schedule_conflict_preserved": true,
         "venue_schedule_conflict_preserved": true,
@@ -19555,14 +19557,46 @@
       "title": "Pokémon GO na CCXP 2026 • quinta-feira",
       "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 12h às 21h.",
       "category": "local_event",
-      "tags": ["CCXP 2026", "São Paulo", "Evento local"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026", "confidence": "official"},
-      "schedule": {"local_timezone": "America/Sao_Paulo", "start_local": "2026-12-03T12:00:00-03:00", "end_local": "2026-12-03T21:00:00-03:00", "brazil_timezone": "America/Sao_Paulo", "start_brazil": "2026-12-03T12:00:00-03:00", "end_brazil": "2026-12-03T21:00:00-03:00"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
-      "locations": [{"name": "Expo São Paulo", "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"}],
-      "gpx": {"enabled": false, "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."},
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado."},
+      "tags": [
+        "CCXP 2026",
+        "São Paulo",
+        "Evento local"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-03T12:00:00-03:00",
+        "end_local": "2026-12-03T21:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-03T12:00:00-03:00",
+        "end_brazil": "2026-12-03T21:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Expo São Paulo",
+          "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado."
+      },
       "status": "published",
       "verified_at": "2026-12-02",
       "related_news_id": "official-news-auto-a000efc2f1ae"
@@ -19573,14 +19607,46 @@
       "title": "Pokémon GO na CCXP 2026 • sexta-feira",
       "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 12h às 21h.",
       "category": "local_event",
-      "tags": ["CCXP 2026", "São Paulo", "Evento local"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026", "confidence": "official"},
-      "schedule": {"local_timezone": "America/Sao_Paulo", "start_local": "2026-12-04T12:00:00-03:00", "end_local": "2026-12-04T21:00:00-03:00", "brazil_timezone": "America/Sao_Paulo", "start_brazil": "2026-12-04T12:00:00-03:00", "end_brazil": "2026-12-04T21:00:00-03:00"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
-      "locations": [{"name": "Expo São Paulo", "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"}],
-      "gpx": {"enabled": false, "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."},
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado."},
+      "tags": [
+        "CCXP 2026",
+        "São Paulo",
+        "Evento local"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-04T12:00:00-03:00",
+        "end_local": "2026-12-04T21:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-04T12:00:00-03:00",
+        "end_brazil": "2026-12-04T21:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Expo São Paulo",
+          "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado."
+      },
       "status": "published",
       "verified_at": "2026-12-02",
       "related_news_id": "official-news-auto-a000efc2f1ae"
@@ -19591,17 +19657,51 @@
       "title": "Pokémon GO na CCXP 2026 • sábado",
       "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 11h às 20h, conforme o comunicado específico do Pokémon GO.",
       "category": "local_event",
-      "tags": ["CCXP 2026", "São Paulo", "Evento local"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026", "confidence": "official"},
-      "schedule": {"local_timezone": "America/Sao_Paulo", "start_local": "2026-12-05T11:00:00-03:00", "end_local": "2026-12-05T20:00:00-03:00", "brazil_timezone": "America/Sao_Paulo", "start_brazil": "2026-12-05T11:00:00-03:00", "end_brazil": "2026-12-05T20:00:00-03:00"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
-      "locations": [{"name": "Expo São Paulo", "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"}],
-      "gpx": {"enabled": false, "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."},
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado."},
+      "tags": [
+        "CCXP 2026",
+        "São Paulo",
+        "Evento local"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-05T11:00:00-03:00",
+        "end_local": "2026-12-05T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-05T11:00:00-03:00",
+        "end_brazil": "2026-12-05T20:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Expo São Paulo",
+          "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado."
+      },
       "status": "published",
       "verified_at": "2026-12-02",
-      "notes": ["A página geral da CCXP mantém o pavilhão aberto até 21h no sábado; o horário específico publicado pelo Pokémon GO para o estande termina às 20h."],
+      "notes": [
+        "A página geral da CCXP mantém o pavilhão aberto até 21h no sábado; o horário específico publicado pelo Pokémon GO para o estande termina às 20h."
+      ],
       "related_news_id": "official-news-auto-a000efc2f1ae"
     },
     {
@@ -19610,14 +19710,46 @@
       "title": "Pokémon GO na CCXP 2026 • domingo",
       "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 11h às 20h.",
       "category": "local_event",
-      "tags": ["CCXP 2026", "São Paulo", "Evento local"],
-      "source": {"name": "Pokémon GO • comunicado oficial", "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026", "confidence": "official"},
-      "schedule": {"local_timezone": "America/Sao_Paulo", "start_local": "2026-12-06T11:00:00-03:00", "end_local": "2026-12-06T20:00:00-03:00", "brazil_timezone": "America/Sao_Paulo", "start_brazil": "2026-12-06T11:00:00-03:00", "end_brazil": "2026-12-06T20:00:00-03:00"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
-      "locations": [{"name": "Expo São Paulo", "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"}],
-      "gpx": {"enabled": false, "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."},
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado."},
+      "tags": [
+        "CCXP 2026",
+        "São Paulo",
+        "Evento local"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "America/Sao_Paulo",
+        "start_local": "2026-12-06T11:00:00-03:00",
+        "end_local": "2026-12-06T20:00:00-03:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-06T11:00:00-03:00",
+        "end_brazil": "2026-12-06T20:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Expo São Paulo",
+          "address": "Rodovia dos Imigrantes, km 1,5, São Paulo - SP"
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio informa o endereço do pavilhão, mas não publica coordenada, Poképarada, Ginásio ou rota confirmada."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado."
+      },
       "status": "published",
       "verified_at": "2026-12-02",
       "related_news_id": "official-news-auto-a000efc2f1ae"
@@ -19629,16 +19761,47 @@
       "title": "Pikachu’s Indonesia Journey 2026 chega à Indonésia e a Jacarta",
       "summary": "De 10 a 20/12, a Indonésia recebe Pikachu de camisa batik, Pokémon de Kanto, Pesquisa Temporária e 3× Doces ao capturar Pikachu ou Eevee; o Central Park Mall tem atividades presenciais adicionais.",
       "category": "regional_event",
-      "tags": ["Oficial", "Indonésia", "Jacarta", "Pikachu Batik", "Meltan", "Evento regional"],
-      "source": {"name": "Pokémon GO · anúncio oficial em inglês", "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026", "confidence": "official"},
-      "verification_sources": [
-        {"name": "Pokémon GO · versão oficial em indonésio", "url": "https://pokemongo.com/id/news/pikachus-indonesia-journey-2026", "confidence": "official"},
-        {"name": "Pokémon GO Hub · cobertura comunitária", "url": "https://pokemongohub.net/post/event/pikachus-indonesia-journey-2026/", "confidence": "verified_community"}
+      "tags": [
+        "Oficial",
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Meltan",
+        "Evento regional"
       ],
-      "calendar": {"mode": "hidden"},
-      "presentation": {"requires_art": false, "fallback_visual": "spidey-logo", "no_unverified_poster": true},
-      "gpx": {"enabled": false, "reason": "O anúncio identifica o Central Park Mall, mas não fornece coordenadas, Poképaradas ou Ginásios verificados."},
-      "notifications": {"enabled": false, "reason": "Publicação editorial sem disparo de push."},
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "verification_sources": [
+        {
+          "name": "Pokémon GO · versão oficial em indonésio",
+          "url": "https://pokemongo.com/id/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        {
+          "name": "Pokémon GO Hub · cobertura comunitária",
+          "url": "https://pokemongohub.net/post/event/pikachus-indonesia-journey-2026/",
+          "confidence": "verified_community"
+        }
+      ],
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "spidey-logo",
+        "no_unverified_poster": true
+      },
+      "gpx": {
+        "enabled": false,
+        "reason": "O anúncio identifica o Central Park Mall, mas não fornece coordenadas, Poképaradas ou Ginásios verificados."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Publicação editorial sem disparo de push."
+      },
       "status": "published",
       "published_on": "2026-11-30",
       "verified_at": "2026-12-02",
@@ -19652,11 +19815,16 @@
         "O evento físico Nintendo Switch e Nintendo Switch 2 Experience Jakarta continua no shopping até 03/01/2027; o anúncio não estende a jogabilidade especial do Pokémon GO além de 20/12.",
         "A cobertura comunitária do GO Hub divergiu ao listar Caterpie e Charizard. O catálogo conserva a lista integral do anúncio oficial: não inclui Caterpie e usa Exeggutor, não Charizard."
       ],
-      "bonuses": ["3× Doces ao capturar Pikachu ou Eevee em toda a Indonésia"],
+      "bonuses": [
+        "3× Doces ao capturar Pikachu ou Eevee em toda a Indonésia"
+      ],
       "audit": {
         "editorial_detail_pending": false,
         "full_article_reviewed": true,
-        "official_languages_checked": ["en", "id"],
+        "official_languages_checked": [
+          "en",
+          "id"
+        ],
         "official_pt_br_version_found": false,
         "community_conflict_preserved": true,
         "daily_windows_preserved": true,
@@ -19666,10 +19834,18 @@
         "reviewed_at": "2026-12-02T15:35:00Z"
       },
       "related_event_ids": [
-        "2026-12-10-pikachu-indonesia-journey", "2026-12-11-pikachu-indonesia-journey", "2026-12-12-pikachu-indonesia-journey",
-        "2026-12-13-pikachu-indonesia-journey", "2026-12-14-pikachu-indonesia-journey", "2026-12-15-pikachu-indonesia-journey",
-        "2026-12-16-pikachu-indonesia-journey", "2026-12-17-pikachu-indonesia-journey", "2026-12-18-pikachu-indonesia-journey",
-        "2026-12-19-pikachu-indonesia-journey", "2026-12-20-pikachu-indonesia-journey", "2026-12-10-pikachu-indonesia-journey-timed-research"
+        "2026-12-10-pikachu-indonesia-journey",
+        "2026-12-11-pikachu-indonesia-journey",
+        "2026-12-12-pikachu-indonesia-journey",
+        "2026-12-13-pikachu-indonesia-journey",
+        "2026-12-14-pikachu-indonesia-journey",
+        "2026-12-15-pikachu-indonesia-journey",
+        "2026-12-16-pikachu-indonesia-journey",
+        "2026-12-17-pikachu-indonesia-journey",
+        "2026-12-18-pikachu-indonesia-journey",
+        "2026-12-19-pikachu-indonesia-journey",
+        "2026-12-20-pikachu-indonesia-journey",
+        "2026-12-10-pikachu-indonesia-journey-timed-research"
       ]
     },
     {
@@ -19678,29 +19854,715 @@
       "title": "Pikachu’s Indonesia Journey • Pesquisa Temporária",
       "summary": "Pesquisa disponível na Indonésia até 03/01/2027 às 23h59 locais, com encontros de Kanto, Pikachu de camisa batik, Meltan, PE e Passe de Batalha Premium.",
       "category": "timed_research",
-      "tags": ["Indonésia", "Pesquisa Temporária", "Pikachu Batik", "Meltan", "Regional"],
-      "source": {"name": "Pokémon GO · anúncio oficial em inglês", "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026", "confidence": "official"},
-      "schedule": {"local_timezone": "Asia/Jakarta", "start_local": "2026-12-10T10:00:00+07:00", "end_local": "2027-01-03T23:59:00+07:00", "brazil_timezone": "America/Sao_Paulo", "start_brazil": "2026-12-10T00:00:00-03:00", "end_brazil": "2027-01-03T13:59:00-03:00"},
-      "calendar": {"mode": "span"},
-      "presentation": {"requires_art": false, "fallback_visual": "date", "no_unverified_poster": true},
-      "gpx": {"enabled": false, "reason": "Pesquisa regional sem ponto geográfico específico."},
-      "notifications": {"enabled": false, "reason": "Atualização editorial; nenhum push foi autorizado."},
+      "tags": [
+        "Indonésia",
+        "Pesquisa Temporária",
+        "Pikachu Batik",
+        "Meltan",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-10T10:00:00+07:00",
+        "end_local": "2027-01-03T23:59:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-10T00:00:00-03:00",
+        "end_brazil": "2027-01-03T13:59:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "gpx": {
+        "enabled": false,
+        "reason": "Pesquisa regional sem ponto geográfico específico."
+      },
+      "notifications": {
+        "enabled": false,
+        "reason": "Atualização editorial; nenhum push foi autorizado."
+      },
       "status": "published",
       "verified_at": "2026-12-02",
-      "notes": ["Horário local em toda a Indonésia. Referência de Brasília: WIB termina 13h59; WITA, 12h59; WIT, 11h59 em 03/01/2027.", "O anúncio não publicou tarefas, etapas ou quantidades individuais; nenhuma foi adicionada."],
+      "notes": [
+        "Horário local em toda a Indonésia. Referência de Brasília: WIB termina 13h59; WITA, 12h59; WIT, 11h59 em 03/01/2027.",
+        "O anúncio não publicou tarefas, etapas ou quantidades individuais; nenhuma foi adicionada."
+      ],
       "related_news_id": "official-news-pikachus-indonesia-journey-2026"
     },
-    {"id":"2026-12-10-pikachu-indonesia-journey","slug":"2026-12-10-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 10/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-10T10:00:00+07:00","end_local":"2026-12-10T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-10T00:00:00-03:00","end_brazil":"2026-12-10T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-11-pikachu-indonesia-journey","slug":"2026-12-11-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 11/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-11T10:00:00+07:00","end_local":"2026-12-11T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-11T00:00:00-03:00","end_brazil":"2026-12-11T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-12-pikachu-indonesia-journey","slug":"2026-12-12-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 12/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-12T10:00:00+07:00","end_local":"2026-12-12T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-12T00:00:00-03:00","end_brazil":"2026-12-12T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-13-pikachu-indonesia-journey","slug":"2026-12-13-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 13/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-13T10:00:00+07:00","end_local":"2026-12-13T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-13T00:00:00-03:00","end_brazil":"2026-12-13T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-14-pikachu-indonesia-journey","slug":"2026-12-14-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 14/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-14T10:00:00+07:00","end_local":"2026-12-14T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-14T00:00:00-03:00","end_brazil":"2026-12-14T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-15-pikachu-indonesia-journey","slug":"2026-12-15-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 15/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-15T10:00:00+07:00","end_local":"2026-12-15T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-15T00:00:00-03:00","end_brazil":"2026-12-15T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-16-pikachu-indonesia-journey","slug":"2026-12-16-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 16/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-16T10:00:00+07:00","end_local":"2026-12-16T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-16T00:00:00-03:00","end_brazil":"2026-12-16T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-17-pikachu-indonesia-journey","slug":"2026-12-17-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 17/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-17T10:00:00+07:00","end_local":"2026-12-17T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-17T00:00:00-03:00","end_brazil":"2026-12-17T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-18-pikachu-indonesia-journey","slug":"2026-12-18-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 18/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-18T10:00:00+07:00","end_local":"2026-12-18T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-18T00:00:00-03:00","end_brazil":"2026-12-18T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-19-pikachu-indonesia-journey","slug":"2026-12-19-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 19/12","summary":"Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-19T10:00:00+07:00","end_local":"2026-12-19T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-19T00:00:00-03:00","end_brazil":"2026-12-19T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","No shopping há bônus, Módulos Atrair e reides presenciais adicionais."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"},
-    {"id":"2026-12-20-pikachu-indonesia-journey","slug":"2026-12-20-pikachu-indonesia-journey","title":"Pikachu’s Indonesia Journey • 20/12","summary":"Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.","category":"regional_event","tags":["Indonésia","Jacarta","Pikachu Batik","Regional"],"source":{"name":"Pokémon GO · anúncio oficial em inglês","url":"https://pokemongo.com/news/pikachus-indonesia-journey-2026","confidence":"official"},"schedule":{"local_timezone":"Asia/Jakarta","start_local":"2026-12-20T10:00:00+07:00","end_local":"2026-12-20T20:00:00+07:00","brazil_timezone":"America/Sao_Paulo","start_brazil":"2026-12-20T00:00:00-03:00","end_brazil":"2026-12-20T10:00:00-03:00"},"calendar":{"mode":"span"},"presentation":{"requires_art":false,"fallback_visual":"date","no_unverified_poster":true},"locations":[{"name":"Central Park Mall 1 & 2","address":"Jacarta, Indonésia","exact_pokestop_verified":false,"exact_raid_gym_verified":false}],"gpx":{"enabled":false,"reason":"Sem coordenada ou ponto do jogo confirmado."},"notifications":{"enabled":false},"status":"published","verified_at":"2026-12-02","notes":["10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.","A jogabilidade especial termina às 20h locais; a exposição física do shopping continuar depois não prolonga os bônus."],"related_news_id":"official-news-pikachus-indonesia-journey-2026"}
+    {
+      "id": "2026-12-10-pikachu-indonesia-journey",
+      "slug": "2026-12-10-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 10/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-10T10:00:00+07:00",
+        "end_local": "2026-12-10T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-10T00:00:00-03:00",
+        "end_brazil": "2026-12-10T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-11-pikachu-indonesia-journey",
+      "slug": "2026-12-11-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 11/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-11T10:00:00+07:00",
+        "end_local": "2026-12-11T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-11T00:00:00-03:00",
+        "end_brazil": "2026-12-11T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-12-pikachu-indonesia-journey",
+      "slug": "2026-12-12-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 12/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-12T10:00:00+07:00",
+        "end_local": "2026-12-12T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-12T00:00:00-03:00",
+        "end_brazil": "2026-12-12T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-13-pikachu-indonesia-journey",
+      "slug": "2026-12-13-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 13/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-13T10:00:00+07:00",
+        "end_local": "2026-12-13T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-13T00:00:00-03:00",
+        "end_brazil": "2026-12-13T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-14-pikachu-indonesia-journey",
+      "slug": "2026-12-14-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 14/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-14T10:00:00+07:00",
+        "end_local": "2026-12-14T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-14T00:00:00-03:00",
+        "end_brazil": "2026-12-14T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-15-pikachu-indonesia-journey",
+      "slug": "2026-12-15-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 15/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-15T10:00:00+07:00",
+        "end_local": "2026-12-15T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-15T00:00:00-03:00",
+        "end_brazil": "2026-12-15T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-16-pikachu-indonesia-journey",
+      "slug": "2026-12-16-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 16/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-16T10:00:00+07:00",
+        "end_local": "2026-12-16T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-16T00:00:00-03:00",
+        "end_brazil": "2026-12-16T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-17-pikachu-indonesia-journey",
+      "slug": "2026-12-17-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 17/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-17T10:00:00+07:00",
+        "end_local": "2026-12-17T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-17T00:00:00-03:00",
+        "end_brazil": "2026-12-17T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-18-pikachu-indonesia-journey",
+      "slug": "2026-12-18-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 18/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-18T10:00:00+07:00",
+        "end_local": "2026-12-18T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-18T00:00:00-03:00",
+        "end_brazil": "2026-12-18T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-19-pikachu-indonesia-journey",
+      "slug": "2026-12-19-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 19/12",
+      "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-19T10:00:00+07:00",
+        "end_local": "2026-12-19T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-19T00:00:00-03:00",
+        "end_brazil": "2026-12-19T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "No shopping há bônus, Módulos Atrair e reides presenciais adicionais."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "2026-12-20-pikachu-indonesia-journey",
+      "slug": "2026-12-20-pikachu-indonesia-journey",
+      "title": "Pikachu’s Indonesia Journey • 20/12",
+      "summary": "Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+      "category": "regional_event",
+      "tags": [
+        "Indonésia",
+        "Jacarta",
+        "Pikachu Batik",
+        "Regional"
+      ],
+      "source": {
+        "name": "Pokémon GO · anúncio oficial em inglês",
+        "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+        "confidence": "official"
+      },
+      "schedule": {
+        "local_timezone": "Asia/Jakarta",
+        "start_local": "2026-12-20T10:00:00+07:00",
+        "end_local": "2026-12-20T20:00:00+07:00",
+        "brazil_timezone": "America/Sao_Paulo",
+        "start_brazil": "2026-12-20T00:00:00-03:00",
+        "end_brazil": "2026-12-20T10:00:00-03:00"
+      },
+      "calendar": {
+        "mode": "span"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "date",
+        "no_unverified_poster": true
+      },
+      "locations": [
+        {
+          "name": "Central Park Mall 1 & 2",
+          "address": "Jacarta, Indonésia",
+          "exact_pokestop_verified": false,
+          "exact_raid_gym_verified": false
+        }
+      ],
+      "gpx": {
+        "enabled": false,
+        "reason": "Sem coordenada ou ponto do jogo confirmado."
+      },
+      "notifications": {
+        "enabled": false
+      },
+      "status": "published",
+      "verified_at": "2026-12-02",
+      "notes": [
+        "10h–20h locais: em Brasília, WIB 00h–10h; WITA 23h do dia anterior–09h; WIT 22h do dia anterior–08h.",
+        "A jogabilidade especial termina às 20h locais; a exposição física do shopping continuar depois não prolonga os bônus."
+      ],
+      "related_news_id": "official-news-pikachus-indonesia-journey-2026"
+    },
+    {
+      "id": "official-news-auto-8911d6ff883d",
+      "slug": "official-news-auto-8911d6ff883d",
+      "content_type": "news",
+      "title": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
+      "summary": "Novo comunicado oficial do Pokémon GO. Confira os detalhes na fonte; horários, recompensas e participação só entram no Calendário depois de verificação.",
+      "category": "official_update",
+      "tags": [
+        "Novidade",
+        "Pokémon GO oficial",
+        "Atualização automática"
+      ],
+      "source": {
+        "name": "Pokémon GO • comunicado oficial",
+        "url": "https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+        "confidence": "official"
+      },
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none"
+      },
+      "news": {
+        "title": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
+        "summary": "Novo comunicado oficial do Pokémon GO. Confira os detalhes na fonte; horários, recompensas e participação só entram no Calendário depois de verificação.",
+        "published_on": "2026-12-04",
+        "label": "OFICIAL • NOVO"
+      },
+      "notes": [
+        "Esta notícia foi identificada automaticamente na página de notícias do Pokémon GO.",
+        "A fonte é oficial, mas o Spidey ainda não verificou individualmente o cronograma, os Pokémon, as recompensas ou os bônus desta publicação.",
+        "Não confundir uma notícia detectada com evento confirmado no calendário; utilize o link do comunicado para consultar o texto completo."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "A notícia não tem horário de evento validado."
+      },
+      "status": "published",
+      "verified_at": "2026-12-04",
+      "updated_at": "2026-12-04T00:00:00+00:00",
+      "audit": {
+        "classification": "official_headline_only",
+        "editorial_detail_pending": true,
+        "automatic_index_discovery": true,
+        "not_a_calendar_event": true
+      }
+    }
   ],
   "updated_at": "2026-12-03T13:00:00Z"
 }
