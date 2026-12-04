@@ -100,9 +100,10 @@
   "calendar_eligible_after_art_qa": true,
   "collector_match_found": true,
   "collector_source_ids": [
-    "oficial-noticia-2378f53b7ca0"
+    "oficial-noticia-2378f53b7ca0",
+    "pokeminers-1578421256351383633"
   ],
   "editorial_reviewed_at": "2026-12-04T15:25:00Z",
   "editorial_detail_pending": false,
-  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. A recoleta automática posterior foi vinculada a este registro canônico sem criar história ou evento duplicado. Não existem tarefas individuais, coordenadas nem mapa oficial dos pontos; nada disso foi inferido. A campanha permanece na fila editorial e fora das superfícies públicas até a integração e o QA de uma arte Premium válida."
+  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. As recoletas automáticas posteriores, inclusive a entrada inglesa do PokeMiners, foram vinculadas a este registro canônico sem criar história ou evento duplicado. Não existem tarefas individuais, coordenadas nem mapa oficial dos pontos; nada disso foi inferido. A campanha permanece na fila editorial e fora das superfícies públicas até a integração e o QA de uma arte Premium válida."
 }

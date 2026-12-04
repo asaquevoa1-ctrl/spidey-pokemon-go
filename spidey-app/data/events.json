@@ -20535,8 +20535,9 @@
         "mode": "hidden"
       },
       "presentation": {
-        "requires_art": false,
-        "fallback_visual": "none"
+        "requires_art": true,
+        "fallback_visual": "none",
+        "publication_blocked_by": "premium_art_required"
       },
       "news": {
         "title": "Aproveitem o verão deste lado do mundo com Pokémon tipo Água!",
@@ -20546,23 +20547,28 @@
       },
       "notes": [
         "Esta notícia foi identificada automaticamente na página de notícias do Pokémon GO.",
-        "A fonte é oficial, mas o Spidey ainda não verificou individualmente o cronograma, os Pokémon, as recompensas ou os bônus desta publicação.",
-        "Não confundir uma notícia detectada com evento confirmado no calendário; utilize o link do comunicado para consultar o texto completo."
+        "O texto completo em português e inglês foi revisado no registro editorial canônico oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026.",
+        "Esta manchete automática foi arquivada para não duplicar a história nem publicar uma nova campanha sem pôster Premium aprovado."
       ],
       "notifications": {
         "enabled": false,
         "reason": "A notícia não tem horário de evento validado."
       },
-      "status": "published",
+      "status": "archived",
+      "superseded_by": "oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
       "verified_at": "2026-12-04",
       "updated_at": "2026-12-04T00:00:00+00:00",
       "audit": {
-        "classification": "official_headline_only",
-        "editorial_detail_pending": true,
+        "classification": "official_headline_duplicate_archived",
+        "editorial_detail_pending": false,
         "automatic_index_discovery": true,
-        "not_a_calendar_event": true
+        "not_a_calendar_event": true,
+        "full_article_reviewed": true,
+        "canonical_record_linked": true,
+        "archived_at": "2026-12-04T17:50:00Z",
+        "archive_reason": "A curadoria completa já existia na fila editorial e a campanha exige arte Premium antes de entrar nas superfícies públicas."
       }
     }
   ],
-  "updated_at": "2026-12-03T13:00:00Z"
+  "updated_at": "2026-12-04T17:50:00Z"
 }
