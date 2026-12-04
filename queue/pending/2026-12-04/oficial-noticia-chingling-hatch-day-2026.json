@@ -65,13 +65,49 @@
       ]
     }
   },
+  "community_observations": {
+    "source_name": "Pokémon GO Hub",
+    "source_url": "https://pokemongohub.net/post/event/pokemon-go-chingling-hatch-day-december-2026/",
+    "source_classification": "verified_community",
+    "reviewed_at": "2026-12-04T17:50:00Z",
+    "free_timed_research_tasks": [
+      {
+        "task": "Chocar um Ovo",
+        "reward": "5.000 PE"
+      }
+    ],
+    "free_timed_research_completion_rewards": [
+      "1 Incubadora"
+    ],
+    "paid_timed_research_tasks": [
+      {
+        "task": "Explorar 1 km",
+        "reward": "1 Pedaço de Estrela"
+      },
+      {
+        "task": "Ganhar 2.000 de Poeira Estelar",
+        "reward": "1 Superincubadora"
+      },
+      {
+        "task": "Ganhar 4.000 de Poeira Estelar",
+        "reward": "5.000 PE"
+      }
+    ],
+    "paid_timed_research_completion_rewards": [
+      "1 Superincubadora",
+      "5.000 PE",
+      "5.000 de Poeira Estelar"
+    ],
+    "official_confirmation_status": "Tarefas e quantidades individuais observadas pela comunidade; a publicação oficial confirma apenas as categorias gerais de requisitos e recompensas."
+  },
   "publication_blocked_by": "premium_art_required",
   "calendar_eligible_after_art_qa": true,
   "collector_match_found": true,
   "collector_source_ids": [
-    "pokeminers-1578111664107159674"
+    "pokeminers-1578111664107159674",
+    "g47ix-2128552879480807514"
   ],
   "editorial_reviewed_at": "2026-12-04T03:23:00Z",
   "editorial_detail_pending": false,
-  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. A recoleta posterior do PokeMiners foi vinculada a este registro canônico sem criar história ou evento duplicado; os dados permanecem preservados aqui sem cartão público até a integração de arte Premium válida."
+  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. As recoletas posteriores do PokeMiners e G47IX foram vinculadas a este registro canônico sem criar história ou evento duplicado. As tarefas individuais do GO Hub permanecem identificadas como observação comunitária. Os dados seguem sem cartão público até a integração de arte Premium válida."
 }

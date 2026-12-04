@@ -22,7 +22,8 @@ test('canonical Summer Splash record preserves confirmed details and Premium-art
   assert.equal(canonical.status, 'aguardando_arte_premium');
   assert.equal(canonical.etapa_editorial, 'detalhes_confirmados_arte_pendente');
   assert.equal(canonical.collector_match_found, true);
-  assert.deepEqual(canonical.collector_source_ids, [collector.collector_record_id]);
+  assert.ok(canonical.collector_source_ids.includes(collector.collector_record_id));
+  assert.ok(canonical.collector_source_ids.includes('pokeminers-1578421256351383633'));
   assert.equal(canonical.editorial_detail_pending, false);
   assert.equal(canonical.arte_obrigatoria, true);
   assert.equal(canonical.proibir_fallback, true);
@@ -31,5 +32,6 @@ test('canonical Summer Splash record preserves confirmed details and Premium-art
 
 test('collector reconciliation does not create a public Summer Splash event without approved Premium art', () => {
   assert.equal(events.filter(event => event.id === canonical.related_event_id).length, 0);
-  assert.equal(events.filter(event => /pokemon-go-summer-splash-2026/.test(event.source?.url || '')).length, 0);
+  assert.equal(events.filter(event => event.status === 'published' && /pokemon-go-summer-splash-2026/.test(event.source?.url || '')).length, 0);
+  assert.equal(events.filter(event => event.status === 'archived' && /pokemon-go-summer-splash-2026/.test(event.source?.url || '')).length, 1);
 });

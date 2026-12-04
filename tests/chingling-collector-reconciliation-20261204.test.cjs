@@ -22,7 +22,8 @@ test('canonical Chingling record preserves confirmed details and Premium-art pub
   assert.equal(canonical.status, 'aguardando_arte_premium');
   assert.equal(canonical.etapa_editorial, 'detalhes_confirmados_arte_pendente');
   assert.equal(canonical.collector_match_found, true);
-  assert.deepEqual(canonical.collector_source_ids, [collector._source_id]);
+  assert.ok(canonical.collector_source_ids.includes(collector._source_id));
+  assert.ok(canonical.collector_source_ids.includes('g47ix-2128552879480807514'));
   assert.equal(canonical.editorial_detail_pending, false);
   assert.equal(canonical.arte_obrigatoria, true);
   assert.equal(canonical.proibir_fallback, true);
