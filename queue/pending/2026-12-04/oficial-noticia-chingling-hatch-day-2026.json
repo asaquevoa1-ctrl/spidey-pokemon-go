@@ -67,8 +67,11 @@
   },
   "publication_blocked_by": "premium_art_required",
   "calendar_eligible_after_art_qa": true,
-  "collector_match_found": false,
+  "collector_match_found": true,
+  "collector_source_ids": [
+    "pokeminers-1578111664107159674"
+  ],
   "editorial_reviewed_at": "2026-12-04T03:23:00Z",
   "editorial_detail_pending": false,
-  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. O anúncio não existia no catálogo nem nas filas do coletor na revisão; os dados foram preservados aqui sem criar cartão público até a integração de arte Premium válida."
+  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. A recoleta posterior do PokeMiners foi vinculada a este registro canônico sem criar história ou evento duplicado; os dados permanecem preservados aqui sem cartão público até a integração de arte Premium válida."
 }
