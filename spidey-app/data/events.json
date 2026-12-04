@@ -18346,28 +18346,30 @@
       },
       "news": {
         "title": "Paraíso Tropical: Pyukumuku e Super Nível Máximo de Mega Slowbro",
-        "summary": "O evento oficial confirma Pyukumuku e sua forma Brilhante, Encharcar, Água Gelada+ para Mega Slowbro, encontros, reides, Pesquisa de Campo e um Passe GO próprio.",
+        "summary": "O evento oficial confirma Pyukumuku e sua forma Brilhante, Encharcar, Água Gelada+ para Mega Slowbro, encontros, reides e Passe GO. A comunidade já observou cinco tarefas de Pesquisa de Campo; a tarefa de tipo Planta entrou em 4/12.",
         "published_on": "2026-11-25",
-        "label": "OFICIAL • DETALHES CONFERIDOS"
+        "label": "OFICIAL + COMUNIDADE • PESQUISAS OBSERVADAS"
       },
       "notes": [
         "O artigo oficial foi lido integralmente em português e inglês; as duas versões usam a mesma janela de 01/12 às 10h a 07/12 às 20h, horário local.",
-        "As tarefas individuais da Pesquisa de Campo e do Passe GO não foram publicadas; somente os grupos de recompensas anunciados estão resumidos.",
-        "Pokémon GO Hub e Serebii foram usados apenas para cruzamento comunitário, sem substituir o anúncio oficial."
+        "O anúncio oficial não associa tarefas individuais a recompensas. As cinco tarefas detalhadas no evento são observações comunitárias, e a tarefa de tipo Planta foi registrada pelo Leek Duck a partir de 04/12 às 10h locais.",
+        "Leek Duck, Pokémon GO Hub e Serebii foram usados para cruzamento comunitário, sem substituir o anúncio oficial."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "updated_at": "2026-11-25T20:30:00Z",
+      "verified_at": "2026-12-04",
+      "updated_at": "2026-12-04T18:49:00Z",
       "audit": {
-        "classification": "official_announcement_editorially_verified",
+        "classification": "official_announcement_with_verified_community_field_research",
         "editorial_detail_pending": false,
         "full_article_reviewed": true,
         "canonical_url_checked": true,
-        "community_cross_check_only": true
+        "community_cross_check_only": true,
+        "official_task_to_reward_mapping_available": false,
+        "community_field_research_reviewed_in_full": true
       },
       "related_event_ids": [
         "2026-12-01-tropical-paradise",
@@ -18406,6 +18408,11 @@
         {
           "name": "Serebii • catálogo comunitário",
           "url": "https://www.serebii.net/pokemongo/events/tropicalparadise.shtml",
+          "confidence": "verified_community"
+        },
+        {
+          "name": "Leek Duck • Pesquisas de Campo observadas",
+          "url": "https://leekduck.com/research/",
           "confidence": "verified_community"
         }
       ],
@@ -18456,16 +18463,88 @@
         "Pyukumuku poderá aprender o ataque ágil Encharcar a partir do evento: 6 pontos em Batalhas de Treinador e em Reides.",
         "Mega Slowbro poderá alcançar o Super Nível Máximo e usar Água Gelada+: 45 pontos com redução garantida de um estágio do Ataque adversário em Batalhas de Treinador e 160 pontos em Reides; o poder aumenta com o Meganível.",
         "O Passe GO gratuito é recebido automaticamente. Deluxe: US$ 4,99; Deluxe + 6 Ranques: US$ 6,99, ou preço regional equivalente; disponibilidade varia por região.",
-        "O Passe anuncia encontros temáticos, Ovo da Sorte, Doce Raro e Megaenergia de Slowbro; o Deluxe acrescenta Incenso, Passes de Batalha Premium e outras recompensas, sem listar tarefas individuais."
+        "O Passe anuncia encontros temáticos, Ovo da Sorte, Doce Raro e Megaenergia de Slowbro; o Deluxe acrescenta Incenso, Passes de Batalha Premium e outras recompensas, sem listar tarefas individuais.",
+        "COMUNIDADE • Pesquisas observadas: capture 10 Pokémon do tipo Água para Psyduck, Tentacool ou Shellder; capture 20 dos tipos Planta ou Água para Slowbro, Ludicolo ou Breloom; fortaleça Pokémon do tipo Água 10 vezes para 25 Megaenergias de Slowbro; vença uma Reide para Shellder, Cloyster, Staryu ou Starmie.",
+        "COMUNIDADE • Desde 04/12 às 10h locais, o Leek Duck também registra capture 10 Pokémon do tipo Planta para Tangela, Shroomish ou Bounsweet. A associação individual entre tarefas e recompensas não foi publicada oficialmente."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "updated_at": "2026-11-25T20:30:00Z",
-      "related_news_id": "official-news-tropical-paradise-2026"
+      "verified_at": "2026-12-04",
+      "updated_at": "2026-12-04T18:49:00Z",
+      "related_news_id": "official-news-tropical-paradise-2026",
+      "field_research_observations": {
+        "classification": "verified_community_observation",
+        "official_task_to_reward_mapping_available": false,
+        "reviewed_at": "2026-12-04T18:49:00Z",
+        "tasks": [
+          {
+            "task": "Capture 10 Pokémon do tipo Água",
+            "rewards": [
+              "Psyduck",
+              "Tentacool",
+              "Shellder"
+            ],
+            "observed_by": [
+              "Leek Duck",
+              "Pokémon GO Hub",
+              "Serebii"
+            ]
+          },
+          {
+            "task": "Capture 20 Pokémon do tipo Planta ou Água",
+            "rewards": [
+              "Slowbro",
+              "Ludicolo",
+              "Breloom"
+            ],
+            "observed_by": [
+              "Leek Duck"
+            ],
+            "cross_check_note": "Pokémon GO Hub confirma a tarefa com Breloom e Slowbro; Serebii registra Slowbro. Ludicolo aparece no levantamento do Leek Duck."
+          },
+          {
+            "task": "Fortaleça Pokémon do tipo Água 10 vezes",
+            "rewards": [
+              "25 Megaenergias de Slowbro"
+            ],
+            "observed_by": [
+              "Leek Duck",
+              "Pokémon GO Hub",
+              "Serebii"
+            ]
+          },
+          {
+            "task": "Vença uma Reide",
+            "rewards": [
+              "Shellder",
+              "Cloyster",
+              "Staryu",
+              "Starmie"
+            ],
+            "observed_by": [
+              "Leek Duck",
+              "Pokémon GO Hub",
+              "Serebii"
+            ]
+          },
+          {
+            "task": "Capture 10 Pokémon do tipo Planta",
+            "rewards": [
+              "Tangela",
+              "Shroomish",
+              "Bounsweet"
+            ],
+            "observed_by": [
+              "Leek Duck"
+            ],
+            "observed_from_local": "2026-12-04T10:00:00",
+            "note": "Inclusão operacional observada após o início da fase adicional; ainda não corroborada pela publicação oficial."
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-04-tropical-paradise-additional-wild",
