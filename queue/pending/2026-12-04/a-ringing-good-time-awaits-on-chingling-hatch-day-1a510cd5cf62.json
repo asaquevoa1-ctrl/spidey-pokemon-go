@@ -1,0 +1,21 @@
+{
+  "titulo": "📰 A ringing good time awaits on Chingling Hatch Day!",
+  "mensagem": "A ringing good time awaits on Chingling Hatch Day!\n\n🔗 https://pokemongo.com/news/chingling-hatch-day-2026\n\n🔎 Fonte operacional: PokeMiners #miner-bot",
+  "url": "https://pokemongo.com/news/chingling-hatch-day-2026",
+  "source_channel_url": "https://discord.com/channels/1139279003451150467/1550962794814373898/1578111664107159674",
+  "image_url": "https://lh3.googleusercontent.com/sZJXGjNoOv3jl5JryL0kTYFfESB9_OMRJ7EKIclRgWr1p5lBtA7vGXsj2Zh1L6wexO7wV43p9rzaQp0ynMCanCDfshlgN6G4GNr9i_WiQ4rZ",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "media_policy": "source_first",
+  "_source_id": "pokeminers-1578111664107159674",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-04T08:25:12.893571+00:00"
+}
