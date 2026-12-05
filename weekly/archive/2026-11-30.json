@@ -516,34 +516,6 @@
         }
       },
       {
-        "id": "2026-12-04-pokemon-go-ccxp",
-        "title": "Pokémon GO na CCXP 2026 • sexta-feira",
-        "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 12h às 21h.",
-        "category": "local_event",
-        "tags": [
-          "CCXP 2026",
-          "São Paulo",
-          "Evento local"
-        ],
-        "start_brazil": "2026-12-04T12:00:00-03:00",
-        "end_brazil": "2026-12-04T21:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-05-pokemon-go-ccxp",
         "title": "Pokémon GO na CCXP 2026 • sábado",
         "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 11h às 20h, conforme o comunicado específico do Pokémon GO.",
@@ -692,15 +664,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 15,
+    "calendar_events_in_week": 14,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 15,
-    "events_in_weekly": 15,
+    "events_without_weekly_art": 14,
+    "events_in_weekly": 14,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-04T20:02:28.878904-03:00",
-    "current_items_filtered_at": "2026-12-04T20:02:28.860863-03:00",
+    "generated_at": "2026-12-04T21:27:52.546184-03:00",
+    "current_items_filtered_at": "2026-12-04T21:27:52.531655-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
