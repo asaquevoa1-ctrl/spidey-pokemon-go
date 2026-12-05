@@ -94,64 +94,6 @@
             "kind": "missing",
             "premium": false
           }
-        },
-        {
-          "id": "2026-12-05-inteleon-exploration-bonuses",
-          "title": "Inteleon Gigamax — bônus de exploração",
-          "summary": "Em 05/12, da meia-noite às 17h locais, ficam ativos 2× Partículas Max ao explorar e 1/4 da distância para recebê-las.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Pokémon GO oficial",
-            "Global",
-            "Inteleon Gigamax",
-            "Partículas Max"
-          ],
-          "start_brazil": "2026-12-05T00:00:00-03:00",
-          "end_brazil": "2026-12-05T17:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-12-05-max-battle-day-save-date",
-          "title": "Dia de Batalhas Max: Inteleon Gigamax",
-          "summary": "Em 05/12, das 14h às 17h locais, Inteleon Gigamax estará em Batalhas Max de seis estrelas, com possibilidade de Brilhante e bônus de Partículas Max.",
-          "category": "max_battle_day",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Inteleon Gigamax",
-            "Batalhas Max"
-          ],
-          "start_brazil": "2026-12-05T14:00:00-03:00",
-          "end_brazil": "2026-12-05T17:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
         }
       ]
     },
@@ -454,35 +396,6 @@
           "kind": "missing",
           "premium": false
         }
-      },
-      {
-        "id": "2026-12-05-max-battle-day-save-date",
-        "title": "Dia de Batalhas Max: Inteleon Gigamax",
-        "summary": "Em 05/12, das 14h às 17h locais, Inteleon Gigamax estará em Batalhas Max de seis estrelas, com possibilidade de Brilhante e bônus de Partículas Max.",
-        "category": "max_battle_day",
-        "tags": [
-          "Global",
-          "Pokémon GO oficial",
-          "Inteleon Gigamax",
-          "Batalhas Max"
-        ],
-        "start_brazil": "2026-12-05T14:00:00-03:00",
-        "end_brazil": "2026-12-05T17:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
       }
     ],
     "also_happening": [
@@ -664,15 +577,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 14,
+    "calendar_events_in_week": 12,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 14,
-    "events_in_weekly": 14,
+    "events_without_weekly_art": 12,
+    "events_in_weekly": 12,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-05T16:26:28.391648-03:00",
-    "current_items_filtered_at": "2026-12-05T16:26:28.379139-03:00",
+    "generated_at": "2026-12-05T18:39:35.746884-03:00",
+    "current_items_filtered_at": "2026-12-05T18:39:35.707815-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
