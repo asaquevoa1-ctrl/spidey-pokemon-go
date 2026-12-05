@@ -39,6 +39,11 @@
     ],
     "final_reward": "25.000 PE"
   },
+  "public_surface": {
+    "field": "bonuses",
+    "reason": "O detalhe público renderiza bonuses; notes permanece metadado de apoio. A lista comunitária precisa estar no campo visível para ser útil durante o evento.",
+    "community_label_visible": true
+  },
   "publication_constraints": {
     "new_art_created": false,
     "approved_art_replaced": false,
