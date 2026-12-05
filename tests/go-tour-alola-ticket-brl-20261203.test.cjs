@@ -46,5 +46,5 @@ test('Alola: selecionar cada cartão na Home mostra preço e cotação correspon
   }
   const html=read('index.html'),sw=read('sw.js');
   assert.match(html,/go-tour-alola-2027\.js\?v=20261203-alola-ingressos-brl1/);
-  assert.match(sw,/spidey-app-20261203-alola-ingressos-brl1/);
+  assert.match(sw,/spidey-app-20261205-news-single-view1/);
 });
