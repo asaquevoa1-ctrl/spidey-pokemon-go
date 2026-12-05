@@ -15303,6 +15303,11 @@
           "name": "Pokémon GO Hub • guia comunitário",
           "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
           "confidence": "verified_community"
+        },
+        {
+          "name": "Serebii • Pesquisa Temporária observada",
+          "url": "https://www.serebii.net/pokemongo/todaysviewresearch/gigantamaxinteleonmaxbattledaypremiumtimedresearch.shtml",
+          "confidence": "verified_community"
         }
       ],
       "schedule": {
@@ -15342,17 +15347,18 @@
       ],
       "notes": [
         "Ingresso por US$ 4,99 ou faixa regional equivalente: Pesquisa Temporária ativa das 14h às 17h locais, com 1 Cogumelo Max, 25.000 PE, 6.400 Partículas Max e 2× PE de Batalhas Max.",
+        "COMUNIDADE • tarefas observadas e coincidentes no Pokémon GO Hub e no Serebii: capture um Pokémon para obter 1 Cogumelo Max; capture um Pokémon para obter 800 Partículas Max; vença 1, 2, 3, 4, 5, 6 e 7 Batalhas Max para obter 800 Partículas Max em cada tarefa. A recompensa final é 25.000 PE.",
         "O ingresso pode ser presenteado a Grandes Amigos ou nível superior, não pode ser comprado com Pokémoedas e fica na loja do jogo até 05/12 às 17h locais.",
         "O Ultracombo da loja online custa US$ 4,99 ou faixa regional equivalente e inclui o ingresso e 800 Partículas Max adicionais.",
-        "As tarefas individuais da Pesquisa Temporária e coordenadas de Pontos de Energia não foram publicadas."
+        "A Niantic publicou as recompensas totais, mas não a associação entre cada tarefa e recompensa; as tarefas individuais acima são observações comunitárias verificadas, não detalhes oficiais. Coordenadas de Pontos de Energia não foram publicadas."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Registro editorial; nenhum push foi autorizado nesta atualização."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "updated_at": "2026-11-25T21:30:00-03:00",
+      "verified_at": "2026-12-05",
+      "updated_at": "2026-12-05T14:49:00-03:00",
       "related_news_id": "official-news-gigantamax-inteleon-max-battle-day-2026",
       "audit": {
         "classification": "official_announcement_editorially_verified",
@@ -15362,6 +15368,31 @@
         "full_article_reviewed": true,
         "canonical_url_checked": true,
         "confirmed_from_save_date": true,
+        "research": {
+          "classification": "community_observed_corroborated",
+          "observed_on": "2026-12-05",
+          "official_scope": "O anúncio oficial confirma 1 Cogumelo Max, 25.000 PE e 6.400 Partículas Max como recompensas totais, mas não publica a associação individual entre tarefas e recompensas.",
+          "sources": [
+            "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+            "https://www.serebii.net/pokemongo/todaysviewresearch/gigantamaxinteleonmaxbattledaypremiumtimedresearch.shtml"
+          ],
+          "tasks": [
+            {
+              "task": "Capturar 1 Pokémon",
+              "reward": "1 Cogumelo Max"
+            },
+            {
+              "task": "Capturar 1 Pokémon",
+              "reward": "800 Partículas Max"
+            },
+            {
+              "task": "Vencer 1, 2, 3, 4, 5, 6 e 7 Batalhas Max",
+              "reward": "800 Partículas Max por tarefa"
+            }
+          ],
+          "final_reward": "25.000 PE",
+          "official_individual_task_details_available": false
+        },
         "previous_sources": [
           "https://pokemongo.com/pt-BR/news/save-the-date-s25",
           "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026"
@@ -18739,22 +18770,22 @@
       },
       "news": {
         "title": "Inteleon Gigamax: Dia de Batalhas Max confirmado para 5 de dezembro",
-        "summary": "Além das Batalhas Max das 14h às 17h, há bônus de exploração desde a meia-noite e aumento do limite de Reides a Distância em uma janela absoluta separada.",
+        "summary": "Além das Batalhas Max das 14h às 17h, há bônus de exploração desde a meia-noite, uma janela separada de Reides a Distância e tarefas da Pesquisa paga observadas por duas fontes comunitárias.",
         "published_on": "2026-11-25",
-        "label": "OFICIAL • DETALHES CONFERIDOS"
+        "label": "OFICIAL + COMUNIDADE • PESQUISA OBSERVADA"
       },
       "notes": [
         "As publicações oficiais em português e inglês foram lidas integralmente; a data técnica da página é 26/11 às 00:00 UTC, equivalente a 25/11 às 21h em Brasília.",
-        "O guia comunitário do Pokémon GO Hub foi usado apenas para cruzamento e não acrescentou tarefas, coordenadas ou recompensas ao anúncio oficial.",
-        "As tarefas individuais da Pesquisa Temporária não foram publicadas."
+        "Pokémon GO Hub e Serebii registraram a mesma lista de tarefas da Pesquisa Temporária paga em 05/12: duas tarefas de captura, seguidas por tarefas para vencer de 1 a 7 Batalhas Max.",
+        "A Niantic confirma as recompensas totais, mas não a associação individual entre tarefa e recompensa; a lista detalhada permanece rotulada como observação comunitária."
       ],
       "notifications": {
         "enabled": false,
         "reason": "Atualização editorial; nenhum push foi autorizado nesta manutenção."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "updated_at": "2026-11-25T21:30:00-03:00",
+      "verified_at": "2026-12-05",
+      "updated_at": "2026-12-05T14:49:00-03:00",
       "audit": {
         "classification": "official_announcement_editorially_verified",
         "editorial_detail_pending": false,
@@ -18762,7 +18793,9 @@
         "canonical_url_checked": true,
         "source_date_published_utc": "2026-11-26T00:00:00.000Z",
         "collector_status_at_review": "not_yet_discovered",
-        "supersedes_date_only_preview": "2026-12-05-max-battle-day-save-date"
+        "supersedes_date_only_preview": "2026-12-05-max-battle-day-save-date",
+        "community_timed_research_reviewed_in_full": true,
+        "official_individual_task_details_available": false
       },
       "verification_sources": [
         {
@@ -18773,6 +18806,11 @@
         {
           "name": "Pokémon GO Hub • guia comunitário",
           "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+          "confidence": "verified_community"
+        },
+        {
+          "name": "Serebii • Pesquisa Temporária observada",
+          "url": "https://www.serebii.net/pokemongo/todaysviewresearch/gigantamaxinteleonmaxbattledaypremiumtimedresearch.shtml",
           "confidence": "verified_community"
         }
       ],
