@@ -56,6 +56,9 @@ test('ticket details separate official totals from corroborated community tasks'
  assert.equal(event.audit.research.tasks.length,3);
  assert.equal(event.audit.research.final_reward,'25.000 PE');
  assert.equal(event.verification_sources.filter(source=>source.confidence==='verified_community').length,2);
+ const visibleCommunityDetail=event.bonuses.find(item=>item.startsWith('COMUNIDADE • Pesquisa paga observada'));
+ assert(visibleCommunityDetail);
+ assert.match(visibleCommunityDetail,/capture um Pokémon.*vença 1, 2, 3, 4, 5, 6 e 7 Batalhas Max.*25\.000 PE/i);
  assert.doesNotMatch(text,/R\$|Poképarada confirmada|coordenada confirmada/i);
 });
 
