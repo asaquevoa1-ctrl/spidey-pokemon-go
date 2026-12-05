@@ -46,6 +46,24 @@ class WeeklyCurrentExpiryTest(unittest.TestCase):
             current_ids(datetime.fromisoformat("2026-12-04T17:00:01-03:00")),
         )
 
+    def test_ccxp_friday_leaves_week_at_its_sao_paulo_closing_boundary(self):
+        friday_id = "2026-12-04-pokemon-go-ccxp"
+        saturday_id = "2026-12-05-pokemon-go-ccxp"
+
+        def current_ids(reference):
+            payload = build(date(2026, 12, 4), reference=reference)
+            return {
+                item["id"]
+                for section in payload["sections"].values()
+                for item in section
+            }
+
+        before_close = current_ids(datetime.fromisoformat("2026-12-04T20:59:59-03:00"))
+        after_close = current_ids(datetime.fromisoformat("2026-12-04T21:00:01-03:00"))
+        self.assertIn(friday_id, before_close)
+        self.assertNotIn(friday_id, after_close)
+        self.assertIn(saturday_id, after_close)
+
     def test_tcg_research_deadline_preserves_the_last_us_local_window(self):
         event_id = "2026-11-20-tcg-30th-timed-research-deadline"
 
