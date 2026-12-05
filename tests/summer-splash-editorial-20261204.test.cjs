@@ -47,6 +47,14 @@ test('English introductory city discrepancy is audited without duplicating locat
     'Buenos Aires, Argentina',
     'Viña del Mar, Chile'
   ]);
+  assert.deepEqual(queue.source_discrepancy.english_intro_current, [
+    'Brisbane, Australia',
+    'Rio de Janeiro, Brazil',
+    'Buenos Aires, Argentina',
+    'Santiago, Chile'
+  ]);
+  assert.match(queue.source_discrepancy.official_change_history, /Viña del Mar.*Santiago/);
+  assert.match(queue.source_discrepancy.current_discrepancy, /Brisbane.*Melbourne/);
   assert.equal(queue.source_discrepancy.pt_br_intro_and_detailed_list_agree, true);
   assert.match(queue.source_discrepancy.editorial_resolution, /Rio de Janeiro, Melbourne, Buenos Aires e Santiago/);
 });

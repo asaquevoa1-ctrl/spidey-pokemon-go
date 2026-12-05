@@ -87,6 +87,14 @@
       "Buenos Aires, Argentina",
       "Viña del Mar, Chile"
     ],
+    "english_intro_initially_observed_at": "2026-12-04T15:25:00Z",
+    "english_intro_current": [
+      "Brisbane, Australia",
+      "Rio de Janeiro, Brazil",
+      "Buenos Aires, Argentina",
+      "Santiago, Chile"
+    ],
+    "english_intro_current_observed_at": "2026-12-05T06:18:36Z",
     "english_detailed_list": [
       "Melbourne, Victoria, Australia",
       "Buenos Aires, Buenos Aires, Argentina",
@@ -94,7 +102,9 @@
       "Santiago, Santiago, Chile"
     ],
     "pt_br_intro_and_detailed_list_agree": true,
-    "editorial_resolution": "Usar Rio de Janeiro, Melbourne, Buenos Aires e Santiago, confirmados pela localização oficial pt-BR e pela lista detalhada inglesa; preservar a divergência do parágrafo introdutório inglês apenas para auditoria."
+    "official_change_history": "A primeira leitura da introdução inglesa citava Viña del Mar. Na releitura de 05/12, a mesma URL oficial passou a citar Santiago; o valor anterior foi preservado para auditoria.",
+    "current_discrepancy": "A introdução inglesa ainda cita Brisbane, enquanto a lista detalhada inglesa e toda a publicação pt-BR citam Melbourne.",
+    "editorial_resolution": "Usar Rio de Janeiro, Melbourne, Buenos Aires e Santiago, confirmados pela publicação oficial pt-BR e pela lista detalhada inglesa. Não inferir pontos exatos nem usar Brisbane sem nova confirmação oficial consistente."
   },
   "publication_blocked_by": "premium_art_required",
   "calendar_eligible_after_art_qa": true,
@@ -103,7 +113,7 @@
     "oficial-noticia-2378f53b7ca0",
     "pokeminers-1578421256351383633"
   ],
-  "editorial_reviewed_at": "2026-12-04T15:25:00Z",
+  "editorial_reviewed_at": "2026-12-05T06:18:36Z",
   "editorial_detail_pending": false,
-  "editorial_note": "As publicações oficiais completas em português e inglês foram lidas. As recoletas automáticas posteriores, inclusive a entrada inglesa do PokeMiners, foram vinculadas a este registro canônico sem criar história ou evento duplicado. Não existem tarefas individuais, coordenadas nem mapa oficial dos pontos; nada disso foi inferido. A campanha permanece na fila editorial e fora das superfícies públicas até a integração e o QA de uma arte Premium válida."
+  "editorial_note": "As publicações oficiais completas em português e inglês foram relidas. A correção posterior de Viña del Mar para Santiago na introdução inglesa foi registrada sem apagar o texto observado anteriormente; permanece apenas a divergência Brisbane/Melbourne, resolvida em favor da publicação pt-BR e da lista detalhada inglesa. As recoletas automáticas, inclusive a entrada inglesa do PokeMiners, continuam vinculadas a este registro canônico sem criar história ou evento duplicado. Não existem tarefas individuais, coordenadas nem mapa oficial dos pontos; nada disso foi inferido. A campanha permanece na fila editorial e fora das superfícies públicas até a integração e o QA de uma arte Premium válida."
 }
