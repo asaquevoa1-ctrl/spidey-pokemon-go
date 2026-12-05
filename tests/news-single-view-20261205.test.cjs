@@ -10,6 +10,7 @@ const sw = fs.readFileSync('spidey-app/sw.js', 'utf8');
 test('the production shell owns one News view and one News tab', () => {
   assert.equal((html.match(/id="newsView"/g) || []).length, 1);
   assert.equal((html.match(/class="app-tab" data-view="newsView"/g) || []).length, 1);
+  assert.match(html, /class="spidey-news-hero hero hero-compact"/);
   assert.match(commandCenter, /let news=document\.getElementById\('newsView'\)/);
   assert.match(commandCenter, /if\(!news\)\{/);
   assert.match(commandCenter, /nav\.querySelector\('\.app-tab\[data-view="newsView"\]'\)/);
