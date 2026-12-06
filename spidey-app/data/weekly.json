@@ -30,107 +30,17 @@
     {
       "date": "2026-12-04",
       "weekday": "friday",
-      "items": [
-        {
-          "id": "2026-12-04-inteleon-remote-raid-limit",
-          "title": "Inteleon Gigamax — limite de Reides a Distância",
-          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Pokémon GO oficial",
-            "Global",
-            "Inteleon Gigamax",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-04T21:00:00-03:00",
-          "end_brazil": "2026-12-06T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-05",
       "weekday": "saturday",
-      "items": [
-        {
-          "id": "2026-12-04-inteleon-remote-raid-limit",
-          "title": "Inteleon Gigamax — limite de Reides a Distância",
-          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Pokémon GO oficial",
-            "Global",
-            "Inteleon Gigamax",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-04T21:00:00-03:00",
-          "end_brazil": "2026-12-06T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-06",
       "weekday": "sunday",
-      "items": [
-        {
-          "id": "2026-12-04-inteleon-remote-raid-limit",
-          "title": "Inteleon Gigamax — limite de Reides a Distância",
-          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Pokémon GO oficial",
-            "Global",
-            "Inteleon Gigamax",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-04T21:00:00-03:00",
-          "end_brazil": "2026-12-06T01:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     }
   ],
   "sections": {
@@ -334,24 +244,88 @@
           "kind": "missing",
           "premium": false
         }
+      }
+    ],
+    "raids": [
+      {
+        "id": "2026-12-02-raids-regidrago",
+        "title": "Reides 5★: Regidrago",
+        "summary": "De 2 a 8/12, Regidrago aparece na rotação de Reides de cinco estrelas.",
+        "category": "raid_rotation",
+        "tags": [
+          "Reides 5★",
+          "Regidrago",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-02",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
       },
       {
-        "id": "2026-12-04-inteleon-remote-raid-limit",
-        "title": "Inteleon Gigamax — limite de Reides a Distância",
-        "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
-        "category": "event_bonus_window",
+        "id": "2026-12-02-mega-slowbro-raids",
+        "title": "Megarreides: Mega Slowbro",
+        "summary": "De 2 a 8/12, Mega Slowbro aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
         "tags": [
-          "Pokémon GO oficial",
-          "Global",
-          "Inteleon Gigamax",
-          "Reides a Distância"
+          "Megarreides",
+          "Mega Slowbro",
+          "Global"
         ],
-        "start_brazil": "2026-12-04T21:00:00-03:00",
-        "end_brazil": "2026-12-06T01:00:00-03:00",
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-02",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
           "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-shadow-dialga-raids",
+        "title": "Reides Sombrosas: Dialga Sombroso",
+        "summary": "De 2/12 a 5/1, Dialga Sombroso aparece nas Reides Sombrosas de fim de semana, segundo calendários comunitários; a presença na temporada é oficial.",
+        "category": "shadow_raids",
+        "tags": [
+          "Reides Sombrosas",
+          "Dialga Sombroso",
+          "Comunidade",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-02",
+        "source": {
+          "name": "Pokémon GO Hub • calendário comunitário de dezembro",
+          "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
+          "confidence": "verified_community"
         },
         "art": {},
         "weekly_art": {
@@ -365,7 +339,6 @@
         }
       }
     ],
-    "raids": [],
     "max_pvp": [
       {
         "id": "2026-11-30-max-cryogonal",
@@ -549,15 +522,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 11,
+    "calendar_events_in_week": 13,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 11,
-    "events_in_weekly": 11,
+    "events_without_weekly_art": 13,
+    "events_in_weekly": 13,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-05T22:07:19.871566-03:00",
-    "current_items_filtered_at": "2026-12-05T22:07:19.855414-03:00",
+    "generated_at": "2026-12-06T05:04:10.205635-03:00",
+    "current_items_filtered_at": "2026-12-06T05:04:10.169688-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
