@@ -8,7 +8,7 @@ const core=read('spidey-app/fly-v1.js');
 const html=read('spidey-app/index.html');
 const sw=read('spidey-app/sw.js');
 
-test('FLY usa aba dinâmica existente sem modificar eventos, coordenadas nem rota IANA',()=>{
+test('FLY usa aba dinâmica existente e o Atlas apenas lê os pontos oficiais',()=>{
  assert.match(core,/id='flyView'/);
  assert.match(core,/flyRouteList/);
  assert.match(core,/flyNow/);
@@ -16,7 +16,10 @@ test('FLY usa aba dinâmica existente sem modificar eventos, coordenadas nem rot
  assert.match(core,/SpideyFlyCore/);
  assert.match(core,/loadPoints\(/);
  assert.match(js,/getElementById\('flyView'\)/);
- assert.doesNotMatch(js,/fetch\(|SpideyFlyCore|loadPoints\(|coords|longitude|latitude/);
+ assert.doesNotMatch(js,/fetch\(/);
+ assert.match(js,/SpideyFlyCore\.loadPoints\(\)/);
+ assert.match(js,/points=\[localCity,\.\.\.list\.filter\(/);
+ assert.doesNotMatch(js,/SpideyFlyCore\s*=|world-event-points\.json|\.push\(|\.splice\(/);
 });
 test('Aparência Premium tem cartões legíveis, controles grandes e preserva mapa',()=>{
  assert.match(css,/#flyView \.fly-point-actions/);
@@ -58,7 +61,8 @@ test('Botoes de salto fazem scroll real, focam destino e nao se duplicam',()=>{
  const document={readyState:'complete',getElementById:id=>id==='flyView'?root:null,createElement:make,addEventListener(){}};
  const events=[];
  const window={addEventListener:(name,fn)=>events.push([name,fn]),matchMedia:()=>({matches:true})};
- vm.runInNewContext(js,{window,document});
+ const quickNavSource=js.split('/* World Atlas:')[0];
+ vm.runInNewContext(quickNavSource,{window,document});
  const nav=elements.navigation;
  assert.ok(nav,'controls inserted after hero');
  assert.equal(nav.children.length,2);
@@ -76,7 +80,7 @@ test('Botoes de salto fazem scroll real, focam destino e nao se duplicam',()=>{
 });
 test('HTML e PWA carregam estilo e JS novos sem mudar shell de FLY',()=>{
  assert.match(html,/fly-premium-20261102\.css\?v=20261102-flypremium1/);
- assert.match(html,/fly-premium-20261102\.js\?v=20261102-flypremium1/);
+ assert.match(html,/fly-premium-20261102\.js\?v=20261206-world-atlas1/);
  assert.match(html,/fly-v1\.js\?v=/);
  assert.ok(html.indexOf('fly-v1.js?v=')<html.indexOf('fly-premium-20261102.js?v='));
  assert.match(sw,/const CACHE = 'spidey-app-[0-9]{8}-[^']+'/);

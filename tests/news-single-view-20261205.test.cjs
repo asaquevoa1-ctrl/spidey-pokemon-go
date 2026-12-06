@@ -18,6 +18,6 @@ test('the production shell owns one News view and one News tab', () => {
 
 test('the duplicate-view fix invalidates browser and PWA caches', () => {
   assert.match(html, /command-center\.js\?v=20261205-news-single-view1/);
-  assert.match(sw, /spidey-app-20261205-news-single-view1/);
+  assert.match(sw, /const CACHE = 'spidey-app-[0-9]{8}-[^']+'/);
   assert.match(sw, /'\.\/command-center\.js'/);
 });
