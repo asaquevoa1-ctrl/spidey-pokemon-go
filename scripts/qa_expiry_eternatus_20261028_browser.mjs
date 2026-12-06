@@ -12,7 +12,7 @@ if(!ready){server.kill();throw Error('Pages preview unavailable');}
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome'});
 const ids=['2026-11-16-dynamax-trails','2026-11-19-spotlight-galar-starters','2026-11-21-eternamax-eternatus-max-battles'];
 const la='2026-pokemon-night-out-la',london='2026-pokemon-night-out-london';
-const key='official:/news/dynamax-trails-eternamax-eternatus-2026';
+const primaryNewsId='2026-11-16-dynamax-trails';
 const checks=[];let page,activeCase;const errors=[];
 async function open(width,theme,fixed,weekly){
  const context=await browser.newContext({viewport:{width,height:900},timezoneId:'America/Sao_Paulo',serviceWorkers:'block'});
@@ -50,14 +50,17 @@ try{
    check(await page.locator(`#flyView [data-world-event="${london}"]`).count()===0,'Regional London card returned to FLY');
    checks.push({...activeCase,view:'fly',expired_la_visible:false,regional_cards_visible:false});
    await page.evaluate(()=>setView('newsView'));
-   const story=page.locator(`[data-news-story="${key}"]`);await story.waitFor({state:'visible'});
-   check(await story.count()===1,'Official article duplicated');
-   check(await page.locator('[data-news-event="2026-10-26-eternatus-teaser-unconfirmed"]').count()===0,'Old teaser still offered');
+   const primaryAction=page.locator(`#spideyNewsCards [data-news-detail="${primaryNewsId}"]`);
+   await primaryAction.waitFor({state:'visible'});
+   check(await primaryAction.count()===1,'Official article duplicated');
+   const story=primaryAction.locator('xpath=ancestor::article[1]');
+   check(await page.locator('[data-news-detail="2026-10-26-eternatus-teaser-unconfirmed"]').count()===0,'Old teaser still offered');
    check((await story.innerText()).includes('100 Doces'),'Confirmed encounter restriction missing');
    await page.screenshot({path:`${out}/${width}-${theme}-official-news.png`,fullPage:false});
    checks.push({...activeCase,view:'news',official_story_count:1,old_teaser_visible:false});
    for(const id of ids){
-     await story.locator(`[data-news-event="${id}"]`).click();
+     if(id===primaryNewsId)await primaryAction.click();
+     else check(await page.evaluate(eventId=>window.SpideyOpenSharedEvent?.(eventId)===true,id),'Related event did not open from the public catalog');
      await page.locator('#eventDialog').waitFor({state:'visible'});
      check(await page.locator('#eventDetail').getAttribute('data-event-id')===id,'Wrong detail from News');
      const text=await page.locator('#eventDetail').innerText();
@@ -74,7 +77,7 @@ try{
        check(audit.includes('não inclui melhorar os movimentos Max')&&audit.includes('Bulbapedia (comunidade)'),'Power-up exclusions or community attribution missing');
        checks.push({...activeCase,view:'eternatus_guide',id,free_encounter:true,power_up_from_level:15,power_up_to_level:50,community_cost_labeled:true,max_moves_excluded:true});
      }
-     checks.push({...activeCase,view:'news_to_detail',id});await closeDetail();
+     checks.push({...activeCase,view:id===primaryNewsId?'news_to_detail':'catalog_to_detail',id});await closeDetail();
    }
    await context.close();page=null;
    activeCase={phase:'future_week',width,theme};const futureContext=await open(width,theme,'2026-11-16T12:00:00-03:00',future);
