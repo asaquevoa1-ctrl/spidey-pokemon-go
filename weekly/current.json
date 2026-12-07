@@ -1,50 +1,398 @@
 {
   "schema_version": "spidey-weekly-v1",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
   "timezone": "America/Sao_Paulo",
-  "title": "Spidey Weekly • 30/11 a 06/12",
+  "title": "Spidey Weekly • 07/12 a 13/12",
   "visual_standard": "spidey-weekly-premium-v1",
   "status": "ready_for_art",
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "weekday": "monday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-07-max-monday-deino",
+          "title": "Segunda Max: Deino Dinamax",
+          "summary": "07/12, das 6h às 21h locais: Deino Dinamax em destaque nos Pontos de Energia.",
+          "category": "max_monday",
+          "tags": [
+            "Segunda Max",
+            "Deino Dinamax",
+            "Global"
+          ],
+          "start_brazil": "2026-12-07T06:00:00-03:00",
+          "end_brazil": "2026-12-07T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-07-tropical-paradise-claim-window",
+          "title": "Passe GO: Paraíso Tropical — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Paraíso Tropical",
+            "Global"
+          ],
+          "start_brazil": "2026-12-07T20:00:00-03:00",
+          "end_brazil": "2026-12-09T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "weekday": "tuesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-07-tropical-paradise-claim-window",
+          "title": "Passe GO: Paraíso Tropical — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Paraíso Tropical",
+            "Global"
+          ],
+          "start_brazil": "2026-12-07T20:00:00-03:00",
+          "end_brazil": "2026-12-09T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "weekday": "wednesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-07-tropical-paradise-claim-window",
+          "title": "Passe GO: Paraíso Tropical — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Paraíso Tropical",
+            "Global"
+          ],
+          "start_brazil": "2026-12-07T20:00:00-03:00",
+          "end_brazil": "2026-12-09T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-09-raid-hour-champions",
+          "title": "Hora de Reides: Celebração de Pokémon Champions",
+          "summary": "09/12, das 18h às 19h locais: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago em destaque.",
+          "category": "raid_hour",
+          "tags": [
+            "Hora de Reides",
+            "Pokémon Champions",
+            "Global"
+          ],
+          "start_brazil": "2026-12-09T18:00:00-03:00",
+          "end_brazil": "2026-12-09T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "weekday": "thursday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-10-spotlight-starly",
+          "title": "Hora do Holofote: Starly",
+          "summary": "10/12, das 18h às 19h locais: Starly em destaque, com 2× Poeira Estelar por captura.",
+          "category": "spotlight_hour",
+          "tags": [
+            "Hora do Holofote",
+            "Starly",
+            "Global"
+          ],
+          "start_brazil": "2026-12-10T18:00:00-03:00",
+          "end_brazil": "2026-12-10T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "weekday": "friday",
       "items": []
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-12",
       "weekday": "saturday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-12-community-day-extended-bonuses",
+          "title": "Dia Comunitário de dezembro — janela estendida",
+          "summary": "De 12/12 às 9h a 13/12 às 21h locais: aparições do elenco fora das janelas principais, ataques de evolução e bônus estendidos de Módulos Atrair e trocas.",
+          "category": "community_day_bonus",
+          "tags": [
+            "Dia Comunitário",
+            "Dezembro 2026",
+            "Global",
+            "Anúncio oficial"
+          ],
+          "start_brazil": "2026-12-12T09:00:00-03:00",
+          "end_brazil": "2026-12-13T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • anúncio oficial",
+            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-12-community-day-save-date",
+          "title": "Dia Comunitário de dezembro — sábado",
+          "summary": "12/12, das 14h às 17h locais: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink, com possibilidade de Piplup, Brilhantes e Fundos Especiais.",
+          "category": "community_day",
+          "tags": [
+            "Dia Comunitário",
+            "Dezembro 2026",
+            "Global",
+            "Anúncio oficial"
+          ],
+          "start_brazil": "2026-12-12T14:00:00-03:00",
+          "end_brazil": "2026-12-12T17:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • anúncio oficial",
+            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "weekday": "sunday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-12-community-day-extended-bonuses",
+          "title": "Dia Comunitário de dezembro — janela estendida",
+          "summary": "De 12/12 às 9h a 13/12 às 21h locais: aparições do elenco fora das janelas principais, ataques de evolução e bônus estendidos de Módulos Atrair e trocas.",
+          "category": "community_day_bonus",
+          "tags": [
+            "Dia Comunitário",
+            "Dezembro 2026",
+            "Global",
+            "Anúncio oficial"
+          ],
+          "start_brazil": "2026-12-12T09:00:00-03:00",
+          "end_brazil": "2026-12-13T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • anúncio oficial",
+            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-13-community-day-sunday",
+          "title": "Dia Comunitário de dezembro — domingo",
+          "summary": "13/12, das 14h às 17h locais: Zorua, Pawniard, Sobble, Nickit e Frigibax, com possibilidade de Gible e Deino, Brilhantes e Fundos Especiais.",
+          "category": "community_day",
+          "tags": [
+            "Dia Comunitário",
+            "Dezembro 2026",
+            "Global",
+            "Anúncio oficial"
+          ],
+          "start_brazil": "2026-12-13T14:00:00-03:00",
+          "end_brazil": "2026-12-13T17:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • anúncio oficial",
+            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     }
   ],
   "sections": {
     "featured": [
+      {
+        "id": "2026-12-12-community-day-save-date",
+        "title": "Dia Comunitário de dezembro — sábado",
+        "summary": "12/12, das 14h às 17h locais: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink, com possibilidade de Piplup, Brilhantes e Fundos Especiais.",
+        "category": "community_day",
+        "tags": [
+          "Dia Comunitário",
+          "Dezembro 2026",
+          "Global",
+          "Anúncio oficial"
+        ],
+        "start_brazil": "2026-12-12T14:00:00-03:00",
+        "end_brazil": "2026-12-12T17:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-13-community-day-sunday",
+        "title": "Dia Comunitário de dezembro — domingo",
+        "summary": "13/12, das 14h às 17h locais: Zorua, Pawniard, Sobble, Nickit e Frigibax, com possibilidade de Gible e Deino, Brilhantes e Fundos Especiais.",
+        "category": "community_day",
+        "tags": [
+          "Dia Comunitário",
+          "Dezembro 2026",
+          "Global",
+          "Anúncio oficial"
+        ],
+        "start_brazil": "2026-12-13T14:00:00-03:00",
+        "end_brazil": "2026-12-13T17:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
       {
         "id": "2026-11-30-clefable-global-rewards",
         "title": "Bônus globais de Mega Clefable",
@@ -71,6 +419,34 @@
           "source_role": "missing",
           "kind": "missing",
           "premium": false
+        }
+      },
+      {
+        "id": "2026-12-minior-geminids",
+        "title": "Minior: chuva de meteoros Geminidas",
+        "summary": "Minior na Forma Meteoro aparece na natureza durante as Geminidas.",
+        "category": "evento_especial",
+        "tags": [
+          "Minior",
+          "Geminidas",
+          "Global"
+        ],
+        "start_brazil": "2026-12-11T17:00:00-03:00",
+        "end_brazil": "2026-12-16T23:59:59-03:00",
+        "source": {
+          "name": "Pokémon GO",
+          "url": "https://pokemongo.com/news/minior-meteor-showers-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "assets/events/premium/minior-geminids-20261211-16-spidey-reference-approved-v1.webp",
+          "width": 1056,
+          "height": 1320,
+          "sha256": "184849e1cb34325f91fcc8b5f37cd378fc4e67548ba795d1935071f2a201fe49",
+          "source_role": "canonical_master",
+          "kind": "approved_master",
+          "premium": true
         }
       },
       {
@@ -188,65 +564,37 @@
           "kind": "missing",
           "premium": false
         }
-      },
-      {
-        "id": "2026-12-01-gbl-mega-leagues",
-        "title": "Liga de Batalha GO: Grande, Ultra e Mestra: Megaedição",
-        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
-        "category": "pvp",
-        "tags": [
-          "PvP",
-          "Liga de Batalha GO",
-          "Destinos dos Sonhos"
-        ],
-        "start_brazil": "2026-12-01T18:00:00-03:00",
-        "end_brazil": "2026-12-08T18:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-04-tropical-paradise-additional-wild",
-        "title": "Paraíso Tropical — encontros adicionais",
-        "summary": "De 04/12 às 10h a 07/12 às 20h locais, Hoppip, Lotad, Shroomish e outros se juntam aos encontros do evento; Exeggutor de Alola também pode aparecer.",
-        "category": "event_window",
-        "tags": [
-          "Pokémon GO oficial",
-          "Paraíso Tropical",
-          "Global"
-        ],
-        "start_brazil": "2026-12-04T10:00:00-03:00",
-        "end_brazil": "2026-12-07T20:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
       }
     ],
     "raids": [
+      {
+        "id": "2026-12-09-raid-hour-champions",
+        "title": "Hora de Reides: Celebração de Pokémon Champions",
+        "summary": "09/12, das 18h às 19h locais: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago em destaque.",
+        "category": "raid_hour",
+        "tags": [
+          "Hora de Reides",
+          "Pokémon Champions",
+          "Global"
+        ],
+        "start_brazil": "2026-12-09T18:00:00-03:00",
+        "end_brazil": "2026-12-09T19:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
       {
         "id": "2026-12-02-raids-regidrago",
         "title": "Reides 5★: Regidrago",
@@ -278,6 +626,37 @@
         }
       },
       {
+        "id": "2026-12-09-pokemon-champions-five-star-raids",
+        "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
+        "summary": "De 9 a 15/12, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago terão aparições programadas na rotação sazonal; o anúncio não informa a distribuição individual.",
+        "category": "raid_rotation",
+        "tags": [
+          "Pokémon GO oficial",
+          "Pokémon Champions",
+          "Reides 5★",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-09",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
         "id": "2026-12-02-mega-slowbro-raids",
         "title": "Megarreides: Mega Slowbro",
         "summary": "De 2 a 8/12, Mega Slowbro aparece na rotação de Megarreides.",
@@ -291,6 +670,36 @@
         "end_brazil": null,
         "schedule_precision": "date",
         "calendar_date": "2026-12-02",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-09-mega-gengar-raids",
+        "title": "Megarreides: Mega Gengar",
+        "summary": "De 9 a 15/12, Mega Gengar aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
+        "tags": [
+          "Megarreides",
+          "Mega Gengar",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-09",
         "source": {
           "name": "Pokémon GO • calendário oficial de dezembro",
           "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
@@ -341,23 +750,21 @@
     ],
     "max_pvp": [
       {
-        "id": "2026-11-30-max-cryogonal",
-        "title": "Batalhas Max: Cryogonal Dinamax",
-        "summary": "Cryogonal Dinamax em destaque nos Pontos de Energia.",
+        "id": "2026-12-07-max-monday-deino",
+        "title": "Segunda Max: Deino Dinamax",
+        "summary": "07/12, das 6h às 21h locais: Deino Dinamax em destaque nos Pontos de Energia.",
         "category": "max_monday",
         "tags": [
-          "Novembro 2026",
-          "Calendário",
-          "Pokémon GO"
+          "Segunda Max",
+          "Deino Dinamax",
+          "Global"
         ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-11-30",
+        "start_brazil": "2026-12-07T06:00:00-03:00",
+        "end_brazil": "2026-12-07T21:00:00-03:00",
         "source": {
-          "name": "Pokémon GO Hub • calendário de novembro (comunidade)",
-          "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
-          "confidence": "verified_community"
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
         },
         "art": {},
         "weekly_art": {
@@ -372,6 +779,36 @@
       }
     ],
     "also_happening": [
+      {
+        "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
+        "title": "Pikachu’s Indonesia Journey • Pesquisa Temporária",
+        "summary": "Pesquisa disponível na Indonésia até 03/01/2027 às 23h59 locais, com encontros de Kanto, Pikachu de camisa batik, Meltan, PE e Passe de Batalha Premium.",
+        "category": "timed_research",
+        "tags": [
+          "Indonésia",
+          "Pesquisa Temporária",
+          "Pikachu Batik",
+          "Meltan",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-10T00:00:00-03:00",
+        "end_brazil": "2027-01-03T13:59:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
       {
         "id": "2026-12-pokemon-center-bangkok-opening",
         "title": "Inauguração do Pokémon Center Bangkok",
@@ -388,6 +825,154 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/en/news/pokemon-center-bangkok-opens-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-10-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 10/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-10T00:00:00-03:00",
+        "end_brazil": "2026-12-10T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-11-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 11/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-11T00:00:00-03:00",
+        "end_brazil": "2026-12-11T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-ana-pokemon-jet-blue",
+        "title": "ANA × Pokémon GO: Pokémon Jet Azul",
+        "summary": "Squirtle aparece em Reides especiais de sete aeroportos japoneses com Fundo de Localização do Pokémon Jet Azul; a terceira fase também oferece uma Pesquisa Temporária válida por três dias após o recebimento.",
+        "category": "regional_event",
+        "tags": [
+          "ANA",
+          "Pokémon Jet",
+          "Azul",
+          "Japão",
+          "Squirtle",
+          "Reides especiais",
+          "Fundo de Localização"
+        ],
+        "start_brazil": "2026-12-11T01:00:00-03:00",
+        "end_brazil": "2027-08-31T08:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/2026_ana_blue",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-12-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 12/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-12T00:00:00-03:00",
+        "end_brazil": "2026-12-12T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-13-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 13/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-13T00:00:00-03:00",
+        "end_brazil": "2026-12-13T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
           "confidence": "official"
         },
         "art": {},
@@ -494,15 +1079,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 12,
-    "events_with_weekly_art": 0,
-    "events_with_premium_weekly_art": 0,
+    "calendar_events_in_week": 30,
+    "events_with_weekly_art": 1,
+    "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 12,
-    "events_in_weekly": 12,
+    "events_without_weekly_art": 24,
+    "events_in_weekly": 25,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-06T21:29:21.633604-03:00",
-    "current_items_filtered_at": "2026-12-06T21:29:21.614479-03:00",
+    "generated_at": "2026-12-07T01:12:46.879952-03:00",
+    "current_items_filtered_at": "2026-12-07T01:12:46.847292-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
