@@ -537,21 +537,20 @@
         }
       },
       {
-        "id": "2026-12-01-tropical-paradise",
-        "title": "Paraíso Tropical",
-        "summary": "De 01/12 às 10h a 07/12 às 20h locais: estreia de Pyukumuku em reides e no Passe GO, Super Nível Máximo de Mega Slowbro, encontros, reides e Pesquisa de Campo temáticos.",
-        "category": "event",
+        "id": "2026-12-01-gbl-mega-leagues",
+        "title": "Liga de Batalha GO: Grande, Ultra e Mestra: Megaedição",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
         "tags": [
-          "Pokémon GO oficial",
-          "Destinos dos Sonhos",
-          "Global",
-          "Passe GO"
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
         ],
-        "start_brazil": "2026-12-01T10:00:00-03:00",
-        "end_brazil": "2026-12-07T20:00:00-03:00",
+        "start_brazil": "2026-12-01T18:00:00-03:00",
+        "end_brazil": "2026-12-08T18:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
           "confidence": "official"
         },
         "art": {},
@@ -1079,15 +1078,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 30,
+    "calendar_events_in_week": 28,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
     "events_without_weekly_art": 24,
     "events_in_weekly": 25,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-07T07:13:06.129337-03:00",
-    "current_items_filtered_at": "2026-12-07T07:13:06.109475-03:00",
+    "generated_at": "2026-12-07T20:56:13.658084-03:00",
+    "current_items_filtered_at": "2026-12-07T20:56:13.638558-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
