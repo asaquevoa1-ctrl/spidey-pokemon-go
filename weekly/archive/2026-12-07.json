@@ -509,20 +509,20 @@
         }
       },
       {
-        "id": "2026-12-01-gbl-mega-leagues",
-        "title": "Liga de Batalha GO: Grande, Ultra e Mestra: Megaedição",
-        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
-        "category": "pvp",
+        "id": "2026-12-07-tropical-paradise-claim-window",
+        "title": "Passe GO: Paraíso Tropical — resgate final",
+        "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
+        "category": "go_pass_deadline",
         "tags": [
-          "PvP",
-          "Liga de Batalha GO",
-          "Destinos dos Sonhos"
+          "Pokémon GO oficial",
+          "Paraíso Tropical",
+          "Global"
         ],
-        "start_brazil": "2026-12-01T18:00:00-03:00",
-        "end_brazil": "2026-12-08T18:00:00-03:00",
+        "start_brazil": "2026-12-07T20:00:00-03:00",
+        "end_brazil": "2026-12-09T20:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
           "confidence": "official"
         },
         "art": {},
@@ -1021,15 +1021,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 27,
+    "calendar_events_in_week": 26,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 23,
-    "events_in_weekly": 24,
+    "events_without_weekly_art": 22,
+    "events_in_weekly": 23,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-08T08:06:48.291061-03:00",
-    "current_items_filtered_at": "2026-12-08T08:06:48.274905-03:00",
+    "generated_at": "2026-12-08T19:31:12.609177-03:00",
+    "current_items_filtered_at": "2026-12-08T19:31:12.593350-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
