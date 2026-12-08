@@ -12,34 +12,6 @@
       "weekday": "monday",
       "items": [
         {
-          "id": "2026-12-07-max-monday-deino",
-          "title": "Segunda Max: Deino Dinamax",
-          "summary": "07/12, das 6h às 21h locais: Deino Dinamax em destaque nos Pontos de Energia.",
-          "category": "max_monday",
-          "tags": [
-            "Segunda Max",
-            "Deino Dinamax",
-            "Global"
-          ],
-          "start_brazil": "2026-12-07T06:00:00-03:00",
-          "end_brazil": "2026-12-07T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
           "id": "2026-12-07-tropical-paradise-claim-window",
           "title": "Passe GO: Paraíso Tropical — resgate final",
           "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
@@ -747,36 +719,7 @@
         }
       }
     ],
-    "max_pvp": [
-      {
-        "id": "2026-12-07-max-monday-deino",
-        "title": "Segunda Max: Deino Dinamax",
-        "summary": "07/12, das 6h às 21h locais: Deino Dinamax em destaque nos Pontos de Energia.",
-        "category": "max_monday",
-        "tags": [
-          "Segunda Max",
-          "Deino Dinamax",
-          "Global"
-        ],
-        "start_brazil": "2026-12-07T06:00:00-03:00",
-        "end_brazil": "2026-12-07T21:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      }
-    ],
+    "max_pvp": [],
     "also_happening": [
       {
         "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
@@ -1078,15 +1021,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 28,
+    "calendar_events_in_week": 27,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 24,
-    "events_in_weekly": 25,
+    "events_without_weekly_art": 23,
+    "events_in_weekly": 24,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-07T20:56:13.658084-03:00",
-    "current_items_filtered_at": "2026-12-07T20:56:13.638558-03:00",
+    "generated_at": "2026-12-08T08:06:48.291061-03:00",
+    "current_items_filtered_at": "2026-12-08T08:06:48.274905-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
