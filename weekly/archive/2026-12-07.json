@@ -10,132 +10,17 @@
     {
       "date": "2026-12-07",
       "weekday": "monday",
-      "items": [
-        {
-          "id": "2026-12-07-tropical-paradise-claim-window",
-          "title": "Passe GO: Paraíso Tropical — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Paraíso Tropical",
-            "Global"
-          ],
-          "start_brazil": "2026-12-07T20:00:00-03:00",
-          "end_brazil": "2026-12-09T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-08",
       "weekday": "tuesday",
-      "items": [
-        {
-          "id": "2026-12-07-tropical-paradise-claim-window",
-          "title": "Passe GO: Paraíso Tropical — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Paraíso Tropical",
-            "Global"
-          ],
-          "start_brazil": "2026-12-07T20:00:00-03:00",
-          "end_brazil": "2026-12-09T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-09",
       "weekday": "wednesday",
-      "items": [
-        {
-          "id": "2026-12-07-tropical-paradise-claim-window",
-          "title": "Passe GO: Paraíso Tropical — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Paraíso Tropical",
-            "Global"
-          ],
-          "start_brazil": "2026-12-07T20:00:00-03:00",
-          "end_brazil": "2026-12-09T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-12-09-raid-hour-champions",
-          "title": "Hora de Reides: Celebração de Pokémon Champions",
-          "summary": "09/12, das 18h às 19h locais: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago em destaque.",
-          "category": "raid_hour",
-          "tags": [
-            "Hora de Reides",
-            "Pokémon Champions",
-            "Global"
-          ],
-          "start_brazil": "2026-12-09T18:00:00-03:00",
-          "end_brazil": "2026-12-09T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-10",
@@ -509,20 +394,21 @@
         }
       },
       {
-        "id": "2026-12-07-tropical-paradise-claim-window",
-        "title": "Passe GO: Paraíso Tropical — resgate final",
-        "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 09/12 às 20h locais.",
-        "category": "go_pass_deadline",
+        "id": "2026-12-08-pokemon-home-champions-campaign",
+        "title": "Pokémon GO → HOME → Champions — campanha vinculada",
+        "summary": "De 08/12 às 01:00 UTC a 18/12 às 14:59 UTC, Pokémon capturados no GO podem visitar o Pokémon Champions pelo HOME para liberar recompensas no Champions.",
+        "category": "crossover_campaign",
         "tags": [
-          "Pokémon GO oficial",
-          "Paraíso Tropical",
+          "Pokémon HOME oficial",
+          "Pokémon Champions",
+          "Pokémon GO",
           "Global"
         ],
-        "start_brazil": "2026-12-07T20:00:00-03:00",
-        "end_brazil": "2026-12-09T20:00:00-03:00",
+        "start_brazil": "2026-12-07T22:00:00-03:00",
+        "end_brazil": "2026-12-18T11:59:00-03:00",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+          "name": "Pokémon HOME • anúncio oficial",
+          "url": "https://news.pokemon-home.com/en/page/879.html",
           "confidence": "official"
         },
         "art": {},
@@ -538,34 +424,6 @@
       }
     ],
     "raids": [
-      {
-        "id": "2026-12-09-raid-hour-champions",
-        "title": "Hora de Reides: Celebração de Pokémon Champions",
-        "summary": "09/12, das 18h às 19h locais: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago em destaque.",
-        "category": "raid_hour",
-        "tags": [
-          "Hora de Reides",
-          "Pokémon Champions",
-          "Global"
-        ],
-        "start_brazil": "2026-12-09T18:00:00-03:00",
-        "end_brazil": "2026-12-09T19:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "2026-12-09-pokemon-champions-five-star-raids",
         "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
@@ -961,15 +819,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 24,
+    "calendar_events_in_week": 22,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 20,
-    "events_in_weekly": 21,
+    "events_without_weekly_art": 19,
+    "events_in_weekly": 20,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-09T04:48:00.468131-03:00",
-    "current_items_filtered_at": "2026-12-09T04:48:00.452626-03:00",
+    "generated_at": "2026-12-09T20:36:20.162895-03:00",
+    "current_items_filtered_at": "2026-12-09T20:36:20.146736-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
