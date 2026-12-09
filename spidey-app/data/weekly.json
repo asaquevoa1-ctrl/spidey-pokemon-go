@@ -567,36 +567,6 @@
         }
       },
       {
-        "id": "2026-12-02-raids-regidrago",
-        "title": "Reides 5★: Regidrago",
-        "summary": "De 2 a 8/12, Regidrago aparece na rotação de Reides de cinco estrelas.",
-        "category": "raid_rotation",
-        "tags": [
-          "Reides 5★",
-          "Regidrago",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-02",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-09-pokemon-champions-five-star-raids",
         "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
         "summary": "De 9 a 15/12, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago terão aparições programadas na rotação sazonal; o anúncio não informa a distribuição individual.",
@@ -614,36 +584,6 @@
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-02-mega-slowbro-raids",
-        "title": "Megarreides: Mega Slowbro",
-        "summary": "De 2 a 8/12, Mega Slowbro aparece na rotação de Megarreides.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Megarreides",
-          "Mega Slowbro",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-02",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
           "confidence": "official"
         },
         "art": {},
@@ -1021,15 +961,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 26,
+    "calendar_events_in_week": 24,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 22,
-    "events_in_weekly": 23,
+    "events_without_weekly_art": 20,
+    "events_in_weekly": 21,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-08T19:31:12.609177-03:00",
-    "current_items_filtered_at": "2026-12-08T19:31:12.593350-03:00",
+    "generated_at": "2026-12-09T04:48:00.468131-03:00",
+    "current_items_filtered_at": "2026-12-09T04:48:00.452626-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
