@@ -25,36 +25,7 @@
     {
       "date": "2026-12-10",
       "weekday": "thursday",
-      "items": [
-        {
-          "id": "2026-12-10-spotlight-starly",
-          "title": "Hora do Holofote: Starly",
-          "summary": "10/12, das 18h às 19h locais: Starly em destaque, com 2× Poeira Estelar por captura.",
-          "category": "spotlight_hour",
-          "tags": [
-            "Hora do Holofote",
-            "Starly",
-            "Global"
-          ],
-          "start_brazil": "2026-12-10T18:00:00-03:00",
-          "end_brazil": "2026-12-10T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-11",
@@ -550,35 +521,6 @@
         }
       },
       {
-        "id": "2026-12-pokemon-center-bangkok-opening",
-        "title": "Inauguração do Pokémon Center Bangkok",
-        "summary": "De 1º/12 às 6h a 10/12 às 23h59, no horário da Tailândia: evento nacional com Pesquisa Temporária, Poeira Estelar e adesivos comemorativos.",
-        "category": "regional_event",
-        "tags": [
-          "Pokémon Center Bangkok",
-          "Tailândia",
-          "Pesquisa Temporária",
-          "Adesivos"
-        ],
-        "start_brazil": "2026-11-30T20:00:00-03:00",
-        "end_brazil": "2026-12-10T13:59:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/en/news/pokemon-center-bangkok-opens-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-11-pikachu-indonesia-journey",
         "title": "Pikachu’s Indonesia Journey • 11/12",
         "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
@@ -790,15 +732,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 21,
+    "calendar_events_in_week": 19,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 18,
-    "events_in_weekly": 19,
+    "events_without_weekly_art": 16,
+    "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-10T11:42:40.294800-03:00",
-    "current_items_filtered_at": "2026-12-10T11:42:40.275762-03:00",
+    "generated_at": "2026-12-11T04:43:45.310993-03:00",
+    "current_items_filtered_at": "2026-12-11T04:43:45.291908-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
