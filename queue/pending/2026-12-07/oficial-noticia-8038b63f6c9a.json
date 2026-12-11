@@ -1,12 +1,12 @@
 {
   "titulo": "📰 OFICIAL • NOTÍCIA",
-  "mensagem": "Celebre o início de 2027 com o evento Ano Novo do Pokémon GO!\n\n📌 Fonte: Pokémon GO oficial",
+  "mensagem": "Celebre o início de 2027 com o evento Ano Novo do Pokémon GO!\n\n📅 De 29/12/2026 às 10h a 04/01/2027 às 20h, horário local\n🔀 Três caminhos de Pesquisa Temporária\n🥚 Ovos de 2 km, Reides de uma estrela e Pesquisa de Campo\n🍀 Limite de trocas sortudas garantidas aumenta de 45 para 55 em 29/12 às 10h PST\n\n📌 Fonte: Pokémon GO oficial",
   "url": "https://pokemongo.com/pt-BR/news/new-years-2027",
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "oficial-https://pokemongo.com/pt-BR/news/new-years-2027",
-  "status": "aguardando_arte_chatgpt",
-  "etapa_editorial": "aguardando_arte_premium_original",
+  "status": "aguardando_arte_premium",
+  "etapa_editorial": "detalhes_confirmados_arte_pendente",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
@@ -15,5 +15,54 @@
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-07T23:44:21.364594+00:00"
+  "created_at_utc": "2026-12-07T23:44:21.364594+00:00",
+  "canonical_source_url": "https://pokemongo.com/pt-BR/news/new-years-2027",
+  "alternate_source_url": "https://pokemongo.com/en/news/new-years-2027",
+  "source_classification": "official_announcement",
+  "related_event_id": "official-news-auto-d532bbdd7523",
+  "verified_schedule": {
+    "local_timezone": "local",
+    "start_local": "2026-12-29T10:00:00",
+    "end_local": "2027-01-04T20:00:00",
+    "timed_research_claim_deadline_local": "2027-01-04T20:00:00",
+    "lucky_trade_change_start_pst": "2026-12-29T10:00:00-08:00",
+    "lucky_trade_change_start_brazil": "2026-12-29T15:00:00-03:00"
+  },
+  "verified_details": {
+    "timed_research_paths": [
+      "Bolas curvas: Abra e Mr. Mime de Galar",
+      "Poképaradas: Aipom e Gardevoir",
+      "Frutas: Mamoswine e Popplio"
+    ],
+    "other_timed_research_rewards": [
+      "PE",
+      "Poeira Estelar",
+      "Doce Raro",
+      "Doce Raro GG"
+    ],
+    "one_star_raids": [
+      "Pikachu com cartola de festa",
+      "Jigglypuff com laço",
+      "Hoothoot com traje de Ano Novo"
+    ],
+    "egg_distance_km": 2,
+    "egg_pool_count": 18,
+    "field_research": "2.027 Poeira Estelar ou encontros com Abra, Aipom ou Popplio",
+    "lucky_trade_limit": {
+      "previous": 45,
+      "new": 55,
+      "eligible_storage_year": 2021
+    }
+  },
+  "individual_tasks_status": "not_published_by_official_source",
+  "publication_blocked_by": "premium_art_required",
+  "calendar_eligible_after_art_qa": true,
+  "collector_match_found": true,
+  "collector_source_ids": [
+    "oficial-https://pokemongo.com/pt-BR/news/new-years-2027",
+    "pokeminers-1579560155039924371"
+  ],
+  "editorial_reviewed_at": "2026-12-11T20:40:00-03:00",
+  "editorial_detail_pending": false,
+  "editorial_note": "As publicações oficiais completas em português e inglês foram relidas e os detalhes foram registrados sem inventar tarefas individuais. O guia comunitário do Pokémon GO Hub apenas corroborou o anúncio e não foi promovido a fonte oficial. A notícia informativa existente foi atualizada; a janela permanece fora do Calendário até existir pôster Premium válido e aprovado pelo QA. Nenhum push foi disparado."
 }

@@ -521,35 +521,6 @@
         }
       },
       {
-        "id": "2026-12-11-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 11/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
-        "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
-        ],
-        "start_brazil": "2026-12-11T00:00:00-03:00",
-        "end_brazil": "2026-12-11T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-ana-pokemon-jet-blue",
         "title": "ANA × Pokémon GO: Pokémon Jet Azul",
         "summary": "Squirtle aparece em Reides especiais de sete aeroportos japoneses com Fundo de Localização do Pokémon Jet Azul; a terceira fase também oferece uma Pesquisa Temporária válida por três dias após o recebimento.",
@@ -732,15 +703,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 19,
+    "calendar_events_in_week": 18,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 16,
-    "events_in_weekly": 17,
+    "events_without_weekly_art": 15,
+    "events_in_weekly": 16,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-11T04:43:45.310993-03:00",
-    "current_items_filtered_at": "2026-12-11T04:43:45.291908-03:00",
+    "generated_at": "2026-12-11T20:41:58.750697-03:00",
+    "current_items_filtered_at": "2026-12-11T20:41:58.724751-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }

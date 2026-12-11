@@ -27,9 +27,6 @@ test('current weekly package covers 7–13 December and all published copies mat
 test('current weekly package includes confirmed highlights without reviving ended windows', () => {
   const ids = itemIds(weekly);
   for (const id of [
-    '2026-12-07-max-monday-deino',
-    '2026-12-09-raid-hour-champions',
-    '2026-12-10-spotlight-starly',
     '2026-12-12-community-day-save-date',
     '2026-12-13-community-day-sunday',
   ]) assert.ok(ids.has(id), id);
@@ -38,5 +35,8 @@ test('current weekly package includes confirmed highlights without reviving ende
     '2026-11-30-max-monday-duraludon',
     '2026-12-01-spotlight-pikachu-cap',
     '2026-12-02-raid-hour-regidrago',
+    '2026-12-07-max-monday-deino',
+    '2026-12-09-raid-hour-champions',
+    '2026-12-10-spotlight-starly',
   ]) assert.equal(ids.has(id), false, id);
 });
