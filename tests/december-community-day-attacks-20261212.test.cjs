@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.resolve(__dirname, '..');
+const appSource = fs.readFileSync(path.join(root, 'spidey-app/app.js'), 'utf8');
 const catalog = JSON.parse(
   fs.readFileSync(path.join(root, 'spidey-app/data/events.json'), 'utf8'),
 ).events;
@@ -45,12 +46,14 @@ test('mantém uma única história e as três janelas oficiais existentes', () =
 
 test('mostra os 14 ataques oficiais em Novidades e nos detalhes operacionais', () => {
   const newsText = news.notes.join(' ');
+  const publicDetails = news.news.details.join(' ');
   const detailText = [saturday, sunday, extended]
     .flatMap((event) => event.notes)
     .join(' ');
 
   for (const [pokemon, attack] of attacks) {
     assert.match(newsText, new RegExp(`${pokemon}[^;]+— ${attack}`));
+    assert.match(publicDetails, new RegExp(`${pokemon}[^;]+— ${attack}`));
     assert.match(detailText, new RegExp(`${pokemon}[^;]+— ${attack}`));
   }
 
@@ -59,10 +62,18 @@ test('mostra os 14 ataques oficiais em Novidades e nos detalhes operacionais', (
 });
 
 test('explica o check-in oficial sem inventar tarefas comunitárias', () => {
-  const officialText = [...news.notes, ...saturday.notes, ...sunday.notes].join(' ');
+  const officialText = [...news.news.details, ...news.notes, ...saturday.notes, ...sunday.notes].join(' ');
   assert.match(officialText, /Embaixadores da Comunidade/);
   assert.match(officialText, /Fundo Especial/);
   assert.match(officialText, /[Tt]arefas individuais não (?:foram divulgadas|foram publicadas)/);
   assert.doesNotMatch(officialText, /50 Ultra Bolas|15 Doces Raros GG|Caminhe 1 km em grupo/);
   assert.match(saturday.bonuses.join(' '), /não vale para o Incenso de Aventura Diário/);
+});
+
+test('renderiza somente os detalhes editoriais públicos no modal de Novidades', () => {
+  assert.match(appSource, /event\.news\?\.details/);
+  assert.match(appSource, /news-public-details/);
+  assert.match(appSource, /Detalhes confirmados/);
+  assert.match(news.news.summary, /aparições adicionais ocorrem das 9h às 21h de cada dia/);
+  assert.doesNotMatch(news.news.details.join(' '), /50 Ultra Bolas|15 Doces Raros GG|Caminhe 1 km em grupo/);
 });

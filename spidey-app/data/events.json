@@ -16884,9 +16884,16 @@
       },
       "news": {
         "title": "Celebre o ano com todos os Pokémon dos Dias Comunitários de 2026!",
-        "summary": "Dias 12 e 13/12 têm elencos diferentes das 14h às 17h, com aparições e bônus estendidos das 9h de sábado às 21h de domingo. Evoluções recuperam os ataques de destaque de 2026.",
+        "summary": "Dias 12 e 13/12 têm elencos diferentes das 14h às 17h. Ataques e bônus ficam estendidos de sábado às 9h a domingo às 21h; aparições adicionais ocorrem das 9h às 21h de cada dia.",
         "published_on": "2026-11-20",
-        "label": "OFICIAL • DETALHES CONFERIDOS"
+        "label": "OFICIAL • DETALHES CONFERIDOS",
+        "details": [
+          "SÁBADO: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico.",
+          "DOMINGO: Zoroark — Soco Enganador; Garchomp — Poder da Terra; Hydreigon — Balanço Violento; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive.",
+          "Os 14 ataques ficam disponíveis ao evoluir de 12/12 às 9h a 13/12 às 21h, no horário local.",
+          "O check-in em um evento de Embaixadores da Comunidade libera uma Pesquisa Temporária com encontros de Pokémon de 2026 com Fundo Especial e outros itens premium. As tarefas individuais não foram publicadas oficialmente.",
+          "As aparições adicionais ocorrem das 9h às 21h em cada dia; a chance aumentada de Brilhante vale nas janelas principais das 14h às 17h."
+        ]
       },
       "notes": [
         "Sábado: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink; Piplup também pode aparecer.",
