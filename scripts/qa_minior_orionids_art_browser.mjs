@@ -52,14 +52,14 @@ try{
     const calendar=await calendarImg.evaluate((img,expected)=>({src:img.getAttribute('src'),natural:[img.naturalWidth,img.naturalHeight],overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth,expected}),expected);
     if(!calendar.src.includes(expected)||calendar.natural[0]!==1056||calendar.natural[1]!==1320||calendar.overflow)throw new Error(`calendar failed ${JSON.stringify(calendar)}`);
     checks.push({width,theme,view:'calendar',...calendar});
-    await page.screenshot({path:`${output}/${width}-${theme}-calendar.png`,fullPage:true});
+    await page.screenshot({path:`${output}/${width}-${theme}-calendar.png`,fullPage:false});
     await dayEvent.click();
     const hero=page.locator('#eventDialog img').first();await hero.waitFor();await hero.evaluate(img=>img.decode());
     const detail=await hero.evaluate((img,expected)=>({src:img.getAttribute('src'),natural:[img.naturalWidth,img.naturalHeight],overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth,expected}),expected);
     if(!detail.src.includes(expected)||detail.natural[0]!==1056||detail.natural[1]!==1320||detail.overflow)throw new Error(`detail failed ${JSON.stringify(detail)}`);
     checks.push({width,theme,view:'detail',...detail});
-    await page.screenshot({path:`${output}/${width}-${theme}-detail.png`,fullPage:true});
-    await page.evaluate(()=>{document.querySelector('#eventDialog')?.close();setView('weeklyView');renderWeeklyView();});
+    await page.screenshot({path:`${output}/${width}-${theme}-detail.png`,fullPage:false});
+    await page.evaluate((fixture)=>{document.querySelector('#eventDialog')?.close();spideyWeeklyData=fixture;setView('weeklyView');renderWeeklyView();},futureWeekly);
     const weekly=page.locator(`[data-weekly-event="${eventId}"]`).first();await weekly.waitFor({state:'attached'});
     await weekly.evaluate(el=>{
       for(let node=el;node;node=node.parentElement){
@@ -74,7 +74,7 @@ try{
     const week=await weeklyImg.evaluate((img,expected)=>({src:img.getAttribute('src'),natural:[img.naturalWidth,img.naturalHeight],overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth,expected}),expected);
     if(!week.src.includes(expected)||week.natural[0]!==1056||week.natural[1]!==1320||week.overflow)throw new Error(`weekly failed ${JSON.stringify(week)}`);
     checks.push({width,theme,view:'weekly',...week});
-    await page.screenshot({path:`${output}/${width}-${theme}-weekly.png`,fullPage:true});
+    await page.screenshot({path:`${output}/${width}-${theme}-weekly.png`,fullPage:false});
     await page.close();
   }
   fs.writeFileSync(`${output}/result.json`,JSON.stringify({status:'PASSED_PREVIEW',event_id:eventId,week:'2026-10-19..2026-10-25',checks,physical_android_tested:false},null,2)+'\n');
