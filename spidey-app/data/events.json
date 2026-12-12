@@ -15673,12 +15673,14 @@
         "2× PE, 2× Poeira Estelar e 2× Doces por captura.",
         "Metade da distância para chocar Ovos colocados em Incubadoras durante a janela principal.",
         "2× chance de Doces GG por captura para nível 31 ou superior.",
-        "Incenso por três horas durante a janela principal."
+        "Incenso por três horas durante a janela principal; o bônus não vale para o Incenso de Aventura Diário."
       ],
       "notes": [
         "Os Pokémon da janela principal têm a mesma chance de Brilhante de seus Dias Comunitários originais de 2026 e podem aparecer com Fundo Especial.",
         "A Pesquisa Especial custa US$ 4,99 ou preço regional equivalente; inclui encontros com Fundos Especiais, uma MT Elite de Ataque Carregado, uma MT Elite de Ataque Ágil e um Radar Rocket.",
-        "Pesquisas de Campo concedem encontros com Pokémon de Dias Comunitários e Clássicos de 2026; tarefas individuais não foram publicadas."
+        "Pesquisas de Campo concedem encontros com Pokémon de Dias Comunitários e Clássicos de 2026; tarefas individuais não foram publicadas.",
+        "ATAQUES DE EVOLUÇÃO — de 12/12 às 9h a 13/12 às 21h locais: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Garchomp — Poder da Terra; Zoroark — Soco Enganador; Hydreigon — Balanço Violento; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive.",
+        "O check-in em um evento de Embaixadores da Comunidade libera uma Pesquisa Temporária com encontros de Pokémon dos Dias Comunitários de 2026 com Fundo Especial e outros itens premium. O anúncio oficial não publicou as tarefas individuais."
       ]
     },
     {
@@ -16889,7 +16891,10 @@
       "notes": [
         "Sábado: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink; Piplup também pode aparecer.",
         "Domingo: Zorua, Pawniard, Sobble, Nickit e Frigibax; Gible e Deino também podem aparecer.",
-        "Brilhante e Fundo Especial são possibilidades, nunca garantias; a Pesquisa Especial paga não inclui medalha no jogo."
+        "Brilhante e Fundo Especial são possibilidades, nunca garantias; a Pesquisa Especial paga não inclui medalha no jogo.",
+        "Ataques de sábado: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico.",
+        "Ataques de domingo: Zoroark — Soco Enganador; Garchomp — Poder da Terra; Hydreigon — Balanço Violento; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive. Todos ficam disponíveis ao evoluir de 12/12 às 9h a 13/12 às 21h locais.",
+        "Check-in em evento de Embaixadores da Comunidade libera Pesquisa Temporária com encontros de 2026 com Fundo Especial e outros itens premium. Tarefas individuais não foram divulgadas oficialmente."
       ],
       "notifications": {
         "enabled": false,
@@ -18831,14 +18836,16 @@
       ],
       "notes": [
         "Os Pokémon da janela principal têm a mesma chance de Brilhante de seus Dias Comunitários originais de 2026 e podem aparecer com Fundo Especial.",
-        "A Pesquisa Especial e as Pesquisas de Campo são as mesmas do fim de semana; tarefas individuais da Pesquisa de Campo não foram publicadas."
+        "A Pesquisa Especial e as Pesquisas de Campo são as mesmas do fim de semana; tarefas individuais da Pesquisa de Campo não foram publicadas.",
+        "ATAQUES DE EVOLUÇÃO — de 12/12 às 9h a 13/12 às 21h locais: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Garchomp — Poder da Terra; Zoroark — Soco Enganador; Hydreigon — Balanço Violento; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive.",
+        "O check-in em um evento de Embaixadores da Comunidade libera uma Pesquisa Temporária com encontros de Pokémon dos Dias Comunitários de 2026 com Fundo Especial e outros itens premium. O anúncio oficial não publicou as tarefas individuais."
       ]
     },
     {
       "id": "2026-12-12-community-day-extended-bonuses",
       "slug": "2026-12-12-community-day-extended-bonuses",
       "title": "Dia Comunitário de dezembro — janela estendida",
-      "summary": "De 12/12 às 9h a 13/12 às 21h locais: aparições do elenco fora das janelas principais, ataques de evolução e bônus estendidos de Módulos Atrair e trocas.",
+      "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
       "category": "community_day_bonus",
       "tags": [
         "Dia Comunitário",
@@ -18901,7 +18908,8 @@
       "notes": [
         "Fora das janelas de 14h–17h, qualquer Pokémon em destaque pode aparecer das 9h às 21h em cada dia.",
         "O requisito temporário de evolução de Bisharp para Kingambit volta ao normal em 13/12 às 21h locais.",
-        "Esta janela não substitui as duas janelas principais de Brilhante aumentado."
+        "Esta janela não substitui as duas janelas principais de Brilhante aumentado.",
+        "ATAQUES DE EVOLUÇÃO: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Garchomp — Poder da Terra; Zoroark — Soco Enganador; Hydreigon — Balanço Violento; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive."
       ]
     },
     {
