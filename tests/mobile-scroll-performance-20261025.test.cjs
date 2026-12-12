@@ -14,10 +14,9 @@ test('Mobile scroll avoids costly sticky blur without altering desktop or approv
  assert.match(css, /background:\s*var\(--surface, #0a1730\) !important/);
  assert.match(css, /:root\[data-theme="light"\] \.topbar/);
  const html=read('index.html');
- for(const path of ['mobile-side-menu.css','experience-v1.js']) {
+ for(const path of ['mobile-side-menu.css','command-center.js','experience-v1.js']) {
   assert.ok(html.includes(path + '?v=20261025-scroll1'), path+' mobile performance cache version');
  }
- assert.ok(html.includes('command-center.js?v=20261205-news-single-view1'), 'command-center.js current cache version');
  // Other features may legitimately refresh app.js after the scroll improvement.
  assert.match(html, /app[.]js[?]v=20[0-9]{6}-[a-z0-9-]+/i, 'app.js remains cache-versioned');
  const sw=read('sw.js');
