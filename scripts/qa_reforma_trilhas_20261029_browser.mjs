@@ -25,7 +25,7 @@ try{
    class FixedDate extends NativeDate{constructor(...args){super(...(args.length?args:[now]));}static now(){return now;}}
    Object.setPrototypeOf(FixedDate,NativeDate);window.Date=FixedDate;localStorage.setItem('spidey-theme',theme);
   },theme);
-  await page.goto('http://127.0.0.1:4194/spidey-app/',{waitUntil:'networkidle'});
+  await page.goto('http://127.0.0.1:4194/spidey-app/',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(id=>state.stamps.some(e=>e.id===id)&&window.SpideyFindShareEvent?.('2026-11-16-dynamax-trails'),guideId,{timeout:20000});
   await page.evaluate(()=>setView('stampsView'));
   await page.locator(`[data-stamp-guide="${guideId}"]`).click();await page.locator('#eventDialog').waitFor({state:'visible'});
