@@ -2,6 +2,89 @@
   "schema_version": "spidey-event-v1",
   "events": [
     {
+      "id": "2026-12-11-aerial-map-view-community-test",
+      "slug": "vista-aerea-mapa-teste-comunitario-dezembro-2026",
+      "content_type": "news",
+      "title": "Vista aérea do mapa aparece para parte dos jogadores",
+      "summary": "Relatos comunitários mostram um teste limitado que permite afastar mais o zoom do mapa para consultar Ginásios, Reides, Pontos de Energia e Poképaradas próximas. Não há anúncio oficial nem liberação para todas as contas.",
+      "category": "community_discovery",
+      "tags": [
+        "Novidade",
+        "Fonte comunitária",
+        "Mapa",
+        "Vista aérea",
+        "Teste A/B",
+        "Disponibilidade limitada"
+      ],
+      "source": {
+        "name": "G47IX • observação comunitária",
+        "url": "https://x.com/g47ix/status/2131151455365054806",
+        "confidence": "verified_community"
+      },
+      "verification_sources": [
+        {
+          "name": "The Silph Road • relatos de jogadores e disponibilidade desigual",
+          "url": "https://www.reddit.com/r/TheSilphRoad/comments/1yhu5j9/new_aerial_view_ab_test_probably/",
+          "confidence": "verified_community"
+        },
+        {
+          "name": "The Silph Road • relatos adicionais de liberação gradual",
+          "url": "https://www.reddit.com/r/TheSilphRoad/comments/1yhtth5/since_when_can_we_extra_zoom_out/",
+          "confidence": "verified_community"
+        },
+        {
+          "name": "Pokémon GO • melhorias oficiais anteriores do mapa, sem confirmação desta vista aérea",
+          "url": "https://pokemongo.com/pt-BR/news/pgo-gameplay-update-oct-2026",
+          "confidence": "official_context_only"
+        }
+      ],
+      "calendar": {
+        "mode": "hidden"
+      },
+      "presentation": {
+        "requires_art": false,
+        "fallback_visual": "none",
+        "informational_news": true
+      },
+      "news": {
+        "title": "Novo zoom mostra uma vista aérea do mapa para algumas contas",
+        "summary": "Jogadores relatam uma camada de mapa mais afastada para consultar pontos e atividades próximas. A disponibilidade varia por conta e pode desaparecer; aproxime o zoom para voltar à captura normal.",
+        "published_on": "2026-12-11",
+        "label": "COMUNIDADE • TESTE LIMITADO"
+      },
+      "notes": [
+        "COMO ABRIR: nas contas incluídas no teste, afaste o zoom da visão principal com o gesto de pinça ou com toque duplo, mantendo o dedo e arrastando para cima ou para baixo.",
+        "COMO VOLTAR: aproxime o zoom para retornar à visão normal do avatar e dos Pokémon selvagens.",
+        "O QUE FOI OBSERVADO: a vista mais afastada pode mostrar Ginásios, Reides ativas, Pontos de Energia e Poképaradas. A quantidade de elementos muda conforme o nível de zoom e os relatos não provam uma distância fixa.",
+        "DISPONIBILIDADE: vários jogadores afirmam não ter o recurso, enquanto outros relatam que ele apareceu e depois sumiu. Isso é compatível com teste A/B ou liberação gradual, mas essa classificação ainda não foi confirmada oficialmente.",
+        "NÃO CONFUNDIR: o comunicado oficial de outubro confirmou melhorias de espaçamento dos elementos do mapa, não esta camada aérea adicional.",
+        "SEM DATA OFICIAL: não foi encontrada data de lançamento geral, versão mínima, plataforma exclusiva ou anúncio oficial. Por isso, esta informação fica apenas em Novidades e não cria evento no Calendário."
+      ],
+      "notifications": {
+        "enabled": false,
+        "reason": "Observação comunitária de recurso sem data oficial ou disponibilidade geral; nenhum push foi autorizado."
+      },
+      "status": "published",
+      "verified_at": "2026-12-12",
+      "updated_at": "2026-12-12T02:37:00-03:00",
+      "audit": {
+        "classification": "verified_community_aerial_map_view_limited_test",
+        "canonical_story_id": "2026-12-11-aerial-map-view-community-test",
+        "editorial_detail_pending": false,
+        "collector_source_id": "g47ix-2131151455365054806",
+        "collector_queue_file": "queue/pending/2026-12-12/g47ix-noticia-ad9af30dbeb2.json",
+        "scope": "news_only",
+        "calendar_event": false,
+        "official_announcement_found": false,
+        "official_release_date_found": false,
+        "availability_not_universal": true,
+        "ab_test_is_inference": true,
+        "art_independent_informational_news": true,
+        "no_duplicate_story_created": true,
+        "push_triggered": false
+      }
+    },
+    {
       "id": "2026-11-03-clone-special-raid-day-rumor",
       "slug": "clone-special-raid-day-mewtwo-armadura-rumor-19-dezembro-2026",
       "content_type": "news",
