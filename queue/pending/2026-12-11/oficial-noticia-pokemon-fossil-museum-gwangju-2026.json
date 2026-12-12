@@ -1,0 +1,112 @@
+{
+  "titulo": "📰 OFICIAL • NOTÍCIA",
+  "mensagem": "Museu de Fósseis Pokémon em Gwangju terá evento presencial no Pokémon GO.\n\n📅 De 18 de dezembro de 2026 a 31 de agosto de 2027\n🕘 Todos os dias, das 9h às 18h, horário da Coreia\n📍 Museu Nacional de Ciências de Gwangju, Coreia do Sul\n🦴 Pokémon fósseis na natureza e Pikachu com traje de escavação\n⚔️ Mega Aerodactyl e Reides de uma estrela sem Passe de Reide a Distância\n🔬 Pesquisas, Desafio de Coleção e surpresas de Retrato GO\n\n📌 Fonte: Pokémon GO oficial em coreano",
+  "url": "https://pokemongo.com/ko/news/ko-fossil-museum",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "oficial-https://pokemongo.com/ko/news/ko-fossil-museum",
+  "status": "aguardando_arte_premium",
+  "etapa_editorial": "detalhes_confirmados_arte_pendente",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-12T01:37:00Z",
+  "canonical_source_url": "https://pokemongo.com/ko/news/ko-fossil-museum",
+  "community_source_url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/",
+  "source_classification": "official_announcement_korean",
+  "related_event_id": "2026-12-18-pokemon-fossil-museum-gwangju",
+  "verified_schedule": {
+    "local_timezone": "Asia/Seoul",
+    "local_place": "Museu Nacional de Ciências de Gwangju, Coreia do Sul",
+    "start_local": "2026-12-18T09:00:00+09:00",
+    "end_local": "2027-08-31T18:00:00+09:00",
+    "daily_hours_local": "09:00–18:00",
+    "start_brazil": "2026-12-17T21:00:00-03:00",
+    "end_brazil": "2027-08-31T06:00:00-03:00",
+    "daily_hours_brazil": "21:00 do dia anterior–06:00",
+    "museum_general_admission_start_local_date": "2026-12-19",
+    "timed_research_claim_deadline_local": "2027-09-30T20:00:00+09:00",
+    "timed_research_claim_deadline_brazil": "2027-09-30T08:00:00-03:00"
+  },
+  "verified_details": {
+    "official_title_translation": "Museu de Fósseis Pokémon em Gwangju",
+    "official_language": "ko-KR",
+    "localization_note": "A página oficial ainda não tem versão em português ou inglês. 'Pikachu com traje de escavação' é uma tradução editorial descritiva do nome coreano, não um nome localizado oficial em português.",
+    "one_star_raids": [
+      "Pikachu com traje de escavação"
+    ],
+    "mega_raids": [
+      "Mega Aerodactyl"
+    ],
+    "raid_rules": [
+      "Cada treinador pode participar das Reides de uma estrela uma vez por Ginásio por dia.",
+      "Passes de Reide a Distância não podem ser usados nas Reides deste evento."
+    ],
+    "wild_encounters": [
+      "Omanyte",
+      "Kabuto",
+      "Aerodactyl",
+      "Lileep",
+      "Anorith",
+      "Cranidos",
+      "Shieldon",
+      "Tirtouga",
+      "Archen",
+      "Tyrunt",
+      "Amaura"
+    ],
+    "shiny_note": "Todos os encontros listados no comunicado oficial podem aparecer Brilhantes, se o jogador tiver sorte; não há garantia.",
+    "field_research": {
+      "reward_confirmed": "Encontro com Pikachu com traje de escavação",
+      "individual_tasks_published": false
+    },
+    "free_timed_research_rewards": [
+      "100 Megaenergia de Aerodactyl",
+      "3.000 de Poeira Estelar",
+      "1 Módulo Atrair",
+      "1 Incenso",
+      "Encontros com Pikachu com traje de escavação e outros Pokémon temáticos",
+      "Outras recompensas não detalhadas"
+    ],
+    "collection_challenge_rewards": [
+      "Encontro com Aerodactyl",
+      "100 Megaenergia de Aerodactyl"
+    ],
+    "bonuses": [
+      "Módulos Atrair duram três horas.",
+      "Mega Aerodactyl aparece com mais frequência em Reides."
+    ],
+    "snapshot_surprises": [
+      {
+        "local_window": "09:00–13:30",
+        "encounter": "Tyrunt",
+        "daily_limit": 5
+      },
+      {
+        "local_window": "13:30–18:00",
+        "encounter": "Amaura",
+        "daily_limit": 5
+      }
+    ],
+    "stickers": "Adesivos temáticos ao girar fotodiscos de Poképaradas ou Ginásios na área do evento, ou ao abrir presentes."
+  },
+  "source_discrepancy": {
+    "community_page_error": "O guia do Pokémon GO Hub informa no primeiro parágrafo que o evento termina em 31/08/2026, mas a fonte oficial confirma 31/08/2027.",
+    "community_snapshot_typo": "O guia comunitário lista Tyrunt e Amaura nas faixas de Retrato GO, mas depois menciona Tirtouga e Amaura como possíveis Brilhantes. A página oficial confirma Tyrunt e Amaura; esse é o dado adotado.",
+    "editorial_resolution": "Datas, espécies e regras seguem a página oficial coreana completa. O guia comunitário é usado apenas como corroboração e seus dois erros não foram propagados."
+  },
+  "coordinates_confirmed": false,
+  "locations": [],
+  "publication_blocked_by": "premium_art_required",
+  "calendar_eligible_after_art_qa": true,
+  "collector_match_found": false,
+  "collector_note": "Nenhum item correspondente foi encontrado nas filas automáticas até o SHA d2f01e27; o comunicado foi localizado na página oficial coreana e corroborado pelo Pokémon GO Hub.",
+  "editorial_reviewed_at": "2026-12-12T01:37:00Z",
+  "editorial_detail_pending": false,
+  "editorial_note": "A publicação oficial completa foi lida. O evento permanece fora de Calendário, Novidades, Semana, Home, FLY e eventos locais até a integração e o QA de uma arte Premium válida. Nenhuma coordenada, tarefa individual, Poképarada, Ginásio, rota ou encontro adicional foi inferido. A janela diária da campanha e o prazo posterior da Pesquisa Temporária foram preservados separadamente."
+}
