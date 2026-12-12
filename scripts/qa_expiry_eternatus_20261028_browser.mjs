@@ -77,7 +77,7 @@ try{
        check(audit.includes('não inclui melhorar os movimentos Max')&&audit.includes('Bulbapedia (comunidade)'),'Power-up exclusions or community attribution missing');
        checks.push({...activeCase,view:'eternatus_guide',id,free_encounter:true,power_up_from_level:15,power_up_to_level:50,community_cost_labeled:true,max_moves_excluded:true});
      }
-     checks.push({...activeCase,view:id===primaryNewsId?'news_to_detail':'catalog_to_detail',id});await closeDetail();
+     checks.push({...activeCase,view:'catalog_to_detail',id});await closeDetail();
    }
    await context.close();page=null;
    activeCase={phase:'future_week',width,theme};const futureContext=await open(width,theme,'2026-11-16T12:00:00-03:00',future);
