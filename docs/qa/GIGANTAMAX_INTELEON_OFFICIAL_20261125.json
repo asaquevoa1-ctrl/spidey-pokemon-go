@@ -1,15 +1,14 @@
 {
   "schema": "spidey-editorial-audit-v1",
-  "reviewed_at": "2026-12-05T14:49:00-03:00",
-  "main_before_edit": "ac68913553f84592ca807d76813c25fe87e22b69",
+  "reviewed_at": "2026-11-25T21:30:00-03:00",
+  "main_before_edit": "779b2dbb2d4d5d0decefd4fb04f0bfcb897a6d4d",
   "official_sources_full_text": [
     "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
     "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026"
   ],
   "community_cross_check": [
     "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
-    "https://leekduck.com/events/",
-    "https://www.serebii.net/pokemongo/todaysviewresearch/gigantamaxinteleonmaxbattledaypremiumtimedresearch.shtml"
+    "https://leekduck.com/events/"
   ],
   "collector": {
     "editorial_detail_pending_true": 0,
@@ -22,34 +21,11 @@
     "2026-12-05-inteleon-exploration-bonuses",
     "2026-12-05-max-battle-day-save-date"
   ],
-  "timed_research": {
-    "classification": "community_observed_corroborated",
-    "observed_on": "2026-12-05",
-    "official_totals": [
-      "1 Cogumelo Max",
-      "25.000 PE",
-      "6.400 Partículas Max"
-    ],
-    "official_individual_task_mapping_available": false,
-    "community_sources_coincide": true,
-    "tasks": [
-      "Capturar 1 Pokémon → 1 Cogumelo Max",
-      "Capturar 1 Pokémon → 800 Partículas Max",
-      "Vencer 1, 2, 3, 4, 5, 6 e 7 Batalhas Max → 800 Partículas Max por tarefa"
-    ],
-    "final_reward": "25.000 PE"
-  },
-  "public_surface": {
-    "field": "bonuses",
-    "reason": "O detalhe público renderiza bonuses; notes permanece metadado de apoio. A lista comunitária precisa estar no campo visível para ser útil durante o evento.",
-    "community_label_visible": true
-  },
   "publication_constraints": {
     "new_art_created": false,
     "approved_art_replaced": false,
     "gpx_enabled": false,
     "push_dispatched": false,
-    "individual_research_tasks_invented": false,
-    "community_tasks_labeled_as_official": false
+    "individual_research_tasks_invented": false
   }
 }

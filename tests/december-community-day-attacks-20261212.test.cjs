@@ -82,6 +82,24 @@ test('separa as Pesquisas de Campo comunitárias da Pesquisa Temporária oficial
   assert.ok(news.verification_sources.some((source) => source.classification === 'reliable_community_live_research'));
 });
 
+test('inclui as quatro etapas observadas da Pesquisa Especial paga sem promover relato isolado de Embaixadores', () => {
+  const communityText = news.news.community_details.join(' ');
+  assert.match(communityText, /PESQUISA ESPECIAL PAGA • ETAPA 1/);
+  assert.match(communityText, /PESQUISA ESPECIAL PAGA • ETAPA 2/);
+  assert.match(communityText, /PESQUISA ESPECIAL PAGA • ETAPA 3/);
+  assert.match(communityText, /PESQUISA ESPECIAL PAGA • ETAPA 4/);
+  assert.match(communityText, /2\.026 Poeiras Estelares/);
+  assert.match(communityText, /2\.026 PE/);
+  assert.match(communityText, /MT Elite de Ataque Carregado/);
+  assert.match(communityText, /MT Elite de Ataque Ágil/);
+  assert.match(communityText, /Fundo Especial/);
+  assert.match(communityText, /Embaixadores continuam sem confirmação comunitária independente suficiente/);
+  assert.doesNotMatch(communityText, /Caminhe 1 km em grupo|50 Ultra Bolas|15 Doces Raros GG/);
+  assert.equal(news.audit.community_paid_special_research_observed, true);
+  assert.equal(news.audit.ambassador_timed_research_individual_tasks_withheld, true);
+  assert.ok(news.verification_sources.some((source) => source.classification === 'reliable_community_live_special_research'));
+});
+
 test('renderiza somente os detalhes editoriais públicos no modal de Novidades', () => {
   assert.match(appSource, /event\.news\?\.details/);
   assert.match(appSource, /news-public-details/);

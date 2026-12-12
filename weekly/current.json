@@ -1,86 +1,52 @@
 {
   "schema_version": "spidey-weekly-v1",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
   "timezone": "America/Sao_Paulo",
-  "title": "Spidey Weekly • 07/12 a 13/12",
+  "title": "Spidey Weekly • 30/11 a 06/12",
   "visual_standard": "spidey-weekly-premium-v1",
   "status": "ready_for_art",
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-11-30",
       "weekday": "monday",
       "items": []
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-01",
       "weekday": "tuesday",
       "items": []
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-02",
       "weekday": "wednesday",
       "items": []
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-03",
       "weekday": "thursday",
       "items": []
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-04",
       "weekday": "friday",
-      "items": []
-    },
-    {
-      "date": "2026-12-12",
-      "weekday": "saturday",
       "items": [
         {
-          "id": "2026-12-12-community-day-extended-bonuses",
-          "title": "Dia Comunitário de dezembro — janela estendida",
-          "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
-          "category": "community_day_bonus",
+          "id": "2026-12-04-inteleon-remote-raid-limit",
+          "title": "Inteleon Gigamax — limite de Reides a Distância",
+          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
+          "category": "event_bonus_window",
           "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
+            "Pokémon GO oficial",
             "Global",
-            "Anúncio oficial"
+            "Inteleon Gigamax",
+            "Reides a Distância"
           ],
-          "start_brazil": "2026-12-12T09:00:00-03:00",
-          "end_brazil": "2026-12-13T21:00:00-03:00",
+          "start_brazil": "2026-12-04T21:00:00-03:00",
+          "end_brazil": "2026-12-06T01:00:00-03:00",
           "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-12-12-community-day-save-date",
-          "title": "Dia Comunitário de dezembro — sábado",
-          "summary": "12/12, das 14h às 17h locais: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink, com possibilidade de Piplup, Brilhantes e Fundos Especiais.",
-          "category": "community_day",
-          "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
-            "Global",
-            "Anúncio oficial"
-          ],
-          "start_brazil": "2026-12-12T14:00:00-03:00",
-          "end_brazil": "2026-12-12T17:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
             "confidence": "official"
           },
           "art": {},
@@ -97,25 +63,25 @@
       ]
     },
     {
-      "date": "2026-12-13",
-      "weekday": "sunday",
+      "date": "2026-12-05",
+      "weekday": "saturday",
       "items": [
         {
-          "id": "2026-12-12-community-day-extended-bonuses",
-          "title": "Dia Comunitário de dezembro — janela estendida",
-          "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
-          "category": "community_day_bonus",
+          "id": "2026-12-04-inteleon-remote-raid-limit",
+          "title": "Inteleon Gigamax — limite de Reides a Distância",
+          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
+          "category": "event_bonus_window",
           "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
+            "Pokémon GO oficial",
             "Global",
-            "Anúncio oficial"
+            "Inteleon Gigamax",
+            "Reides a Distância"
           ],
-          "start_brazil": "2026-12-12T09:00:00-03:00",
-          "end_brazil": "2026-12-13T21:00:00-03:00",
+          "start_brazil": "2026-12-04T21:00:00-03:00",
+          "end_brazil": "2026-12-06T01:00:00-03:00",
           "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
             "confidence": "official"
           },
           "art": {},
@@ -130,21 +96,85 @@
           }
         },
         {
-          "id": "2026-12-13-community-day-sunday",
-          "title": "Dia Comunitário de dezembro — domingo",
-          "summary": "13/12, das 14h às 17h locais: Zorua, Pawniard, Sobble, Nickit e Frigibax, com possibilidade de Gible e Deino, Brilhantes e Fundos Especiais.",
-          "category": "community_day",
+          "id": "2026-12-05-inteleon-exploration-bonuses",
+          "title": "Inteleon Gigamax — bônus de exploração",
+          "summary": "Em 05/12, da meia-noite às 17h locais, ficam ativos 2× Partículas Max ao explorar e 1/4 da distância para recebê-las.",
+          "category": "event_bonus_window",
           "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
+            "Pokémon GO oficial",
             "Global",
-            "Anúncio oficial"
+            "Inteleon Gigamax",
+            "Partículas Max"
           ],
-          "start_brazil": "2026-12-13T14:00:00-03:00",
-          "end_brazil": "2026-12-13T17:00:00-03:00",
+          "start_brazil": "2026-12-05T00:00:00-03:00",
+          "end_brazil": "2026-12-05T17:00:00-03:00",
           "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-05-max-battle-day-save-date",
+          "title": "Dia de Batalhas Max: Inteleon Gigamax",
+          "summary": "Em 05/12, das 14h às 17h locais, Inteleon Gigamax estará em Batalhas Max de seis estrelas, com possibilidade de Brilhante e bônus de Partículas Max.",
+          "category": "max_battle_day",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Inteleon Gigamax",
+            "Batalhas Max"
+          ],
+          "start_brazil": "2026-12-05T14:00:00-03:00",
+          "end_brazil": "2026-12-05T17:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "sunday",
+      "items": [
+        {
+          "id": "2026-12-04-inteleon-remote-raid-limit",
+          "title": "Inteleon Gigamax — limite de Reides a Distância",
+          "summary": "De 04/12 às 21h a 06/12 à 1h em Brasília, o limite diário de Reides a Distância aumenta de 10 para 20.",
+          "category": "event_bonus_window",
+          "tags": [
+            "Pokémon GO oficial",
+            "Global",
+            "Inteleon Gigamax",
+            "Reides a Distância"
+          ],
+          "start_brazil": "2026-12-04T21:00:00-03:00",
+          "end_brazil": "2026-12-06T01:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
             "confidence": "official"
           },
           "art": {},
@@ -163,64 +193,6 @@
   ],
   "sections": {
     "featured": [
-      {
-        "id": "2026-12-12-community-day-save-date",
-        "title": "Dia Comunitário de dezembro — sábado",
-        "summary": "12/12, das 14h às 17h locais: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink, com possibilidade de Piplup, Brilhantes e Fundos Especiais.",
-        "category": "community_day",
-        "tags": [
-          "Dia Comunitário",
-          "Dezembro 2026",
-          "Global",
-          "Anúncio oficial"
-        ],
-        "start_brazil": "2026-12-12T14:00:00-03:00",
-        "end_brazil": "2026-12-12T17:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-13-community-day-sunday",
-        "title": "Dia Comunitário de dezembro — domingo",
-        "summary": "13/12, das 14h às 17h locais: Zorua, Pawniard, Sobble, Nickit e Frigibax, com possibilidade de Gible e Deino, Brilhantes e Fundos Especiais.",
-        "category": "community_day",
-        "tags": [
-          "Dia Comunitário",
-          "Dezembro 2026",
-          "Global",
-          "Anúncio oficial"
-        ],
-        "start_brazil": "2026-12-13T14:00:00-03:00",
-        "end_brazil": "2026-12-13T17:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "2026-11-30-clefable-global-rewards",
         "title": "Bônus globais de Mega Clefable",
@@ -250,34 +222,6 @@
         }
       },
       {
-        "id": "2026-12-minior-geminids",
-        "title": "Minior: chuva de meteoros Geminidas",
-        "summary": "Minior na Forma Meteoro aparece na natureza durante as Geminidas.",
-        "category": "evento_especial",
-        "tags": [
-          "Minior",
-          "Geminidas",
-          "Global"
-        ],
-        "start_brazil": "2026-12-11T17:00:00-03:00",
-        "end_brazil": "2026-12-16T23:59:59-03:00",
-        "source": {
-          "name": "Pokémon GO",
-          "url": "https://pokemongo.com/news/minior-meteor-showers-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "assets/events/premium/minior-geminids-20261211-16-spidey-reference-approved-v1.webp",
-          "width": 1056,
-          "height": 1320,
-          "sha256": "184849e1cb34325f91fcc8b5f37cd378fc4e67548ba795d1935071f2a201fe49",
-          "source_role": "canonical_master",
-          "kind": "approved_master",
-          "premium": true
-        }
-      },
-      {
         "id": "official-news-auto-5ea008a69ab9",
         "title": "Pokémon GO × Duolingo: Festa de Pokémon do Duo",
         "summary": "Faça ao menos uma lição por dia em sete dias diferentes no Duolingo para receber um código individual de Pesquisa Temporária no Pokémon GO. Entre na missão até 21/12, conclua-a até 29/12 e termine a pesquisa até 31/12, sempre às 23h59 locais.",
@@ -295,6 +239,35 @@
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/duolingo-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-04-laic-2027-timed-research-deadline",
+        "title": "Prazo final — Pesquisa Temporária do LAIC 2027",
+        "summary": "Somente para quem recebeu a pesquisa pelos Drops: concluir as tarefas e resgatar as recompensas até 4/12 às 12h no horário do Pacífico, 17h de Brasília.",
+        "category": "research",
+        "tags": [
+          "LAIC 2027",
+          "Pesquisa temporária",
+          "Twitch Drops",
+          "Prazo"
+        ],
+        "start_brazil": "2026-11-20T09:00:00-03:00",
+        "end_brazil": "2026-12-04T17:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial em português",
+          "url": "https://pokemongo.com/pt-BR/news/latin-america-international-championships-2026",
           "confidence": "official"
         },
         "art": {},
@@ -365,21 +338,77 @@
         }
       },
       {
-        "id": "2026-12-08-pokemon-home-champions-campaign",
-        "title": "Pokémon GO → HOME → Champions — campanha vinculada",
-        "summary": "De 08/12 às 01:00 UTC a 18/12 às 14:59 UTC, Pokémon capturados no GO podem visitar o Pokémon Champions pelo HOME para liberar recompensas no Champions.",
-        "category": "crossover_campaign",
+        "id": "2026-12-01-tropical-paradise",
+        "title": "Paraíso Tropical",
+        "summary": "De 01/12 às 10h a 07/12 às 20h locais: estreia de Pyukumuku em reides e no Passe GO, Super Nível Máximo de Mega Slowbro, encontros, reides e Pesquisa de Campo temáticos.",
+        "category": "event",
         "tags": [
-          "Pokémon HOME oficial",
-          "Pokémon Champions",
-          "Pokémon GO",
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global",
+          "Passe GO"
+        ],
+        "start_brazil": "2026-12-01T10:00:00-03:00",
+        "end_brazil": "2026-12-07T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-01-gbl-mega-leagues",
+        "title": "Liga de Batalha GO: Grande, Ultra e Mestra: Megaedição",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
+        "tags": [
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
+        ],
+        "start_brazil": "2026-12-01T18:00:00-03:00",
+        "end_brazil": "2026-12-08T18:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-04-tropical-paradise-additional-wild",
+        "title": "Paraíso Tropical — encontros adicionais",
+        "summary": "De 04/12 às 10h a 07/12 às 20h locais, Hoppip, Lotad, Shroomish e outros se juntam aos encontros do evento; Exeggutor de Alola também pode aparecer.",
+        "category": "event_window",
+        "tags": [
+          "Pokémon GO oficial",
+          "Paraíso Tropical",
           "Global"
         ],
-        "start_brazil": "2026-12-07T22:00:00-03:00",
-        "end_brazil": "2026-12-18T11:59:00-03:00",
+        "start_brazil": "2026-12-04T10:00:00-03:00",
+        "end_brazil": "2026-12-07T20:00:00-03:00",
         "source": {
-          "name": "Pokémon HOME • anúncio oficial",
-          "url": "https://news.pokemon-home.com/en/page/879.html",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/tropical-paradise-2026",
           "confidence": "official"
         },
         "art": {},
@@ -394,86 +423,25 @@
         }
       }
     ],
-    "raids": [
+    "raids": [],
+    "max_pvp": [
       {
-        "id": "2026-12-09-pokemon-champions-five-star-raids",
-        "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
-        "summary": "De 9 a 15/12, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago terão aparições programadas na rotação sazonal; o anúncio não informa a distribuição individual.",
-        "category": "raid_rotation",
+        "id": "2026-11-30-max-cryogonal",
+        "title": "Batalhas Max: Cryogonal Dinamax",
+        "summary": "Cryogonal Dinamax em destaque nos Pontos de Energia.",
+        "category": "max_monday",
         "tags": [
-          "Pokémon GO oficial",
-          "Pokémon Champions",
-          "Reides 5★",
-          "Global"
+          "Novembro 2026",
+          "Calendário",
+          "Pokémon GO"
         ],
         "start_brazil": null,
         "end_brazil": null,
         "schedule_precision": "date",
-        "calendar_date": "2026-12-09",
+        "calendar_date": "2026-11-30",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-09-mega-gengar-raids",
-        "title": "Megarreides: Mega Gengar",
-        "summary": "De 9 a 15/12, Mega Gengar aparece na rotação de Megarreides.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Megarreides",
-          "Mega Gengar",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-09",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-shadow-dialga-raids",
-        "title": "Reides Sombrosas: Dialga Sombroso",
-        "summary": "De 2/12 a 5/1, Dialga Sombroso aparece nas Reides Sombrosas de fim de semana, segundo calendários comunitários; a presença na temporada é oficial.",
-        "category": "shadow_raids",
-        "tags": [
-          "Reides Sombrosas",
-          "Dialga Sombroso",
-          "Comunidade",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-02",
-        "source": {
-          "name": "Pokémon GO Hub • calendário comunitário de dezembro",
-          "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
+          "name": "Pokémon GO Hub • calendário de novembro (comunidade)",
+          "url": "https://pokemongohub.net/post/event/pokemon-go-november-2026-events/",
           "confidence": "verified_community"
         },
         "art": {},
@@ -486,27 +454,54 @@
           "kind": "missing",
           "premium": false
         }
+      },
+      {
+        "id": "2026-12-05-max-battle-day-save-date",
+        "title": "Dia de Batalhas Max: Inteleon Gigamax",
+        "summary": "Em 05/12, das 14h às 17h locais, Inteleon Gigamax estará em Batalhas Max de seis estrelas, com possibilidade de Brilhante e bônus de Partículas Max.",
+        "category": "max_battle_day",
+        "tags": [
+          "Global",
+          "Pokémon GO oficial",
+          "Inteleon Gigamax",
+          "Batalhas Max"
+        ],
+        "start_brazil": "2026-12-05T14:00:00-03:00",
+        "end_brazil": "2026-12-05T17:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/gigantamax-inteleon-max-battle-day-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
       }
     ],
-    "max_pvp": [],
     "also_happening": [
       {
-        "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
-        "title": "Pikachu’s Indonesia Journey • Pesquisa Temporária",
-        "summary": "Pesquisa disponível na Indonésia até 03/01/2027 às 23h59 locais, com encontros de Kanto, Pikachu de camisa batik, Meltan, PE e Passe de Batalha Premium.",
-        "category": "timed_research",
+        "id": "2026-12-pokemon-center-bangkok-opening",
+        "title": "Inauguração do Pokémon Center Bangkok",
+        "summary": "De 1º/12 às 6h a 10/12 às 23h59, no horário da Tailândia: evento nacional com Pesquisa Temporária, Poeira Estelar e adesivos comemorativos.",
+        "category": "regional_event",
         "tags": [
-          "Indonésia",
+          "Pokémon Center Bangkok",
+          "Tailândia",
           "Pesquisa Temporária",
-          "Pikachu Batik",
-          "Meltan",
-          "Regional"
+          "Adesivos"
         ],
-        "start_brazil": "2026-12-10T00:00:00-03:00",
-        "end_brazil": "2027-01-03T13:59:00-03:00",
+        "start_brazil": "2026-11-30T20:00:00-03:00",
+        "end_brazil": "2026-12-10T13:59:00-03:00",
         "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/en/news/pokemon-center-bangkok-opens-2026",
           "confidence": "official"
         },
         "art": {},
@@ -521,24 +516,20 @@
         }
       },
       {
-        "id": "2026-ana-pokemon-jet-blue",
-        "title": "ANA × Pokémon GO: Pokémon Jet Azul",
-        "summary": "Squirtle aparece em Reides especiais de sete aeroportos japoneses com Fundo de Localização do Pokémon Jet Azul; a terceira fase também oferece uma Pesquisa Temporária válida por três dias após o recebimento.",
-        "category": "regional_event",
+        "id": "2026-12-03-pokemon-go-ccxp",
+        "title": "Pokémon GO na CCXP 2026 • quinta-feira",
+        "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 12h às 21h.",
+        "category": "local_event",
         "tags": [
-          "ANA",
-          "Pokémon Jet",
-          "Azul",
-          "Japão",
-          "Squirtle",
-          "Reides especiais",
-          "Fundo de Localização"
+          "CCXP 2026",
+          "São Paulo",
+          "Evento local"
         ],
-        "start_brazil": "2026-12-11T01:00:00-03:00",
-        "end_brazil": "2027-08-31T08:00:00-03:00",
+        "start_brazil": "2026-12-03T12:00:00-03:00",
+        "end_brazil": "2026-12-03T21:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/2026_ana_blue",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
           "confidence": "official"
         },
         "art": {},
@@ -553,21 +544,20 @@
         }
       },
       {
-        "id": "2026-12-12-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 12/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
+        "id": "2026-12-04-pokemon-go-ccxp",
+        "title": "Pokémon GO na CCXP 2026 • sexta-feira",
+        "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 12h às 21h.",
+        "category": "local_event",
         "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
+          "CCXP 2026",
+          "São Paulo",
+          "Evento local"
         ],
-        "start_brazil": "2026-12-12T00:00:00-03:00",
-        "end_brazil": "2026-12-12T10:00:00-03:00",
+        "start_brazil": "2026-12-04T12:00:00-03:00",
+        "end_brazil": "2026-12-04T21:00:00-03:00",
         "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
           "confidence": "official"
         },
         "art": {},
@@ -582,21 +572,48 @@
         }
       },
       {
-        "id": "2026-12-13-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 13/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
+        "id": "2026-12-05-pokemon-go-ccxp",
+        "title": "Pokémon GO na CCXP 2026 • sábado",
+        "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 11h às 20h, conforme o comunicado específico do Pokémon GO.",
+        "category": "local_event",
         "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
+          "CCXP 2026",
+          "São Paulo",
+          "Evento local"
         ],
-        "start_brazil": "2026-12-13T00:00:00-03:00",
-        "end_brazil": "2026-12-13T10:00:00-03:00",
+        "start_brazil": "2026-12-05T11:00:00-03:00",
+        "end_brazil": "2026-12-05T20:00:00-03:00",
         "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-06-pokemon-go-ccxp",
+        "title": "Pokémon GO na CCXP 2026 • domingo",
+        "summary": "Espaço temático dos 10 anos do Pokémon GO no Expo São Paulo, das 11h às 20h.",
+        "category": "local_event",
+        "tags": [
+          "CCXP 2026",
+          "São Paulo",
+          "Evento local"
+        ],
+        "start_brazil": "2026-12-06T11:00:00-03:00",
+        "end_brazil": "2026-12-06T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-go-at-ccxp2026",
           "confidence": "official"
         },
         "art": {},
@@ -703,15 +720,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 18,
-    "events_with_weekly_art": 1,
-    "events_with_premium_weekly_art": 1,
+    "calendar_events_in_week": 17,
+    "events_with_weekly_art": 0,
+    "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 15,
-    "events_in_weekly": 16,
+    "events_without_weekly_art": 17,
+    "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-12T03:46:59.188823-03:00",
-    "current_items_filtered_at": "2026-12-12T03:46:59.175492-03:00",
+    "generated_at": "2026-12-03T10:51:43.943709-03:00",
+    "current_items_filtered_at": "2026-12-03T10:51:43.928369-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
