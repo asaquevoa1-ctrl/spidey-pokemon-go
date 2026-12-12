@@ -16893,8 +16893,34 @@
           "Os 14 ataques ficam disponíveis ao evoluir de 12/12 às 9h a 13/12 às 21h, no horário local.",
           "O check-in em um evento de Embaixadores da Comunidade libera uma Pesquisa Temporária com encontros de Pokémon de 2026 com Fundo Especial e outros itens premium. As tarefas individuais não foram publicadas oficialmente.",
           "As aparições adicionais ocorrem das 9h às 21h em cada dia; a chance aumentada de Brilhante vale nas janelas principais das 14h às 17h."
+        ],
+        "community_details": [
+          "PESQUISA DE CAMPO — Capture 3 Pokémon: encontro aleatório entre Vulpix, Vulpix de Alola, Piplup, Gible, Zorua, Pawniard, Deino, Grookey, Scorbunny, Sobble, Nickit, Lechonk, Tinkatink ou Frigibax.",
+          "PESQUISA DE CAMPO COM FUNDO ESPECIAL — Capture 5 Pokémon em grupo ou Capture 50 Pokémon: encontro aleatório entre os mesmos 14 Pokémon. O Fundo Especial é possível, não garantido."
         ]
       },
+      "verification_sources": [
+        {
+          "name": "Pokémon GO oficial — português",
+          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
+          "classification": "official_announcement"
+        },
+        {
+          "name": "Pokémon GO oficial — inglês",
+          "url": "https://pokemongo.com/news/community-day-december-2026?hl=en_us",
+          "classification": "official_announcement"
+        },
+        {
+          "name": "Leek Duck — Pesquisas atuais",
+          "url": "https://leekduck.com/research/",
+          "classification": "reliable_community_live_research"
+        },
+        {
+          "name": "GoNews Advanced — confirmação comunitária",
+          "url": "https://www.gonewsadvanced.com/research/",
+          "classification": "community_corroboration"
+        }
+      ],
       "notes": [
         "Sábado: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink; Piplup também pode aparecer.",
         "Domingo: Zorua, Pawniard, Sobble, Nickit e Frigibax; Gible e Deino também podem aparecer.",
@@ -16908,14 +16934,16 @@
         "reason": "A notícia não tem horário de evento validado."
       },
       "status": "published",
-      "verified_at": "2026-11-25",
-      "updated_at": "2026-11-25T12:00:00Z",
+      "verified_at": "2026-12-12",
+      "updated_at": "2026-12-12T11:37:00-03:00",
       "audit": {
         "classification": "official_announcement_editorially_verified",
         "editorial_detail_pending": false,
         "automatic_index_discovery": true,
         "not_a_calendar_event": true,
-        "full_article_reviewed": true
+        "full_article_reviewed": true,
+        "community_field_research_observed": true,
+        "community_details_not_promoted_as_official": true
       },
       "related_event_ids": [
         "2026-12-12-community-day-save-date",

@@ -70,10 +70,24 @@ test('explica o check-in oficial sem inventar tarefas comunitárias', () => {
   assert.match(saturday.bonuses.join(' '), /não vale para o Incenso de Aventura Diário/);
 });
 
+test('separa as Pesquisas de Campo comunitárias da Pesquisa Temporária oficial', () => {
+  const communityText = news.news.community_details.join(' ');
+  assert.match(communityText, /Capture 3 Pokémon/);
+  assert.match(communityText, /Capture 5 Pokémon em grupo/);
+  assert.match(communityText, /Capture 50 Pokémon/);
+  assert.match(communityText, /14 Pokémon/);
+  assert.match(communityText, /Fundo Especial é possível, não garantido/);
+  assert.doesNotMatch(communityText, /50 Ultra Bolas|15 Doces Raros GG|Passe de Batalha Premium/);
+  assert.equal(news.audit.community_field_research_observed, true);
+  assert.ok(news.verification_sources.some((source) => source.classification === 'reliable_community_live_research'));
+});
+
 test('renderiza somente os detalhes editoriais públicos no modal de Novidades', () => {
   assert.match(appSource, /event\.news\?\.details/);
   assert.match(appSource, /news-public-details/);
+  assert.match(appSource, /news-community-details/);
   assert.match(appSource, /Detalhes confirmados/);
+  assert.match(appSource, /Pesquisas observadas pela comunidade/);
   assert.match(news.news.summary, /aparições adicionais ocorrem das 9h às 21h de cada dia/);
   assert.doesNotMatch(news.news.details.join(' '), /50 Ultra Bolas|15 Doces Raros GG|Caminhe 1 km em grupo/);
 });

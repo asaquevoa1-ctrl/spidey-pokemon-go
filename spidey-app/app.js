@@ -618,6 +618,7 @@ function openEvent(event) {
       ${renderMaxBattleGuide(event)}
       ${bonuses.length ? `<h3>Bônus e informações</h3><ul class="bonus-list">${bonuses.map((item) => `<li>${item}</li>`).join('')}</ul>` : ''}
       ${newsOnly && Array.isArray(event.news?.details) && event.news.details.length ? `<h3>Detalhes confirmados</h3><ul class="bonus-list news-public-details">${event.news.details.map((item) => `<li>${xmlSafe(item)}</li>`).join('')}</ul>` : ''}
+      ${newsOnly && Array.isArray(event.news?.community_details) && event.news.community_details.length ? `<h3>Pesquisas observadas pela comunidade</h3><p class="microcopy">Informações comunitárias verificadas em guias atuais; não fazem parte do anúncio oficial.</p><ul class="bonus-list news-community-details">${event.news.community_details.map((item) => `<li>${xmlSafe(item)}</li>`).join('')}</ul>` : ''}
       ${newsVerificationSources(event)}
     </div>`;
   if(event.id==='2026-national-trust-27-sites' && embeddedTrustLocations.length!==27){
