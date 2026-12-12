@@ -1,4 +1,4 @@
-const CACHE = 'spidey-app-20261206-world-atlas1';
+const CACHE = 'spidey-app-20261203-alola-ingressos-brl1';
 const CORE = [
   './go-tour-alola-2027.js',
   './go-tour-alola-2027.css',

@@ -45,31 +45,12 @@ test('official story groups but does not collapse three different windows',()=>{
  assert.match(explore.notes.join(' '),/primeiro coletar todas/i);
 });
 
-test('ticket details separate official totals from corroborated community tasks',()=>{
+test('ticket details remain useful without invented tasks or local price',()=>{
  const event=byId('2026-12-05-max-battle-day-save-date');
  const text=[event.summary,...event.notes].join(' ');
  for(const fact of ['1 Cogumelo Max','25.000 PE','6.400 Partículas Max','800 Partículas Max']) assert.match(text,new RegExp(fact.replace('.', '\\.')));
- assert.match(text,/COMUNIDADE.*capture um Pokémon.*vença 1, 2, 3, 4, 5, 6 e 7 Batalhas Max/i);
- assert.match(text,/Niantic.*recompensas totais.*não a associação/i);
- assert.equal(event.audit.research.classification,'community_observed_corroborated');
- assert.equal(event.audit.research.official_individual_task_details_available,false);
- assert.equal(event.audit.research.tasks.length,3);
- assert.equal(event.audit.research.final_reward,'25.000 PE');
- assert.equal(event.verification_sources.filter(source=>source.confidence==='verified_community').length,2);
- const visibleCommunityDetail=event.bonuses.find(item=>item.startsWith('COMUNIDADE • Pesquisa paga observada'));
- assert(visibleCommunityDetail);
- assert.match(visibleCommunityDetail,/capture um Pokémon.*vença 1, 2, 3, 4, 5, 6 e 7 Batalhas Max.*25\.000 PE/i);
+ assert.match(text,/tarefas individuais.*não foram publicadas/i);
  assert.doesNotMatch(text,/R\$|Poképarada confirmada|coordenada confirmada/i);
-});
-
-test('news story exposes the community update without duplicating the campaign',()=>{
- const news=byId('official-news-gigantamax-inteleon-max-battle-day-2026');
- assert.equal(news.news.label,'OFICIAL + COMUNIDADE • PESQUISA OBSERVADA');
- assert.match(news.news.summary,/duas fontes comunitárias/i);
- assert.equal(news.audit.community_timed_research_reviewed_in_full,true);
- assert.equal(news.audit.official_individual_task_details_available,false);
- assert.equal(data.events.filter(event=>event.id==='2026-12-05-max-battle-day-save-date').length,1);
- assert.equal(data.events.filter(event=>event.id==='official-news-gigantamax-inteleon-max-battle-day-2026').length,1);
 });
 
 test('season teaser links the later confirmation and leaves other dates unannounced',()=>{

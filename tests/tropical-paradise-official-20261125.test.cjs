@@ -61,18 +61,3 @@ test('the official article does not create unannounced individual tasks',()=>{
   assert.equal(event.go_pass_tasks,undefined);
   assert.match(event.notes.join(' '),/sem listar tarefas individuais/i);
 });
-
-test('live Field Research observations stay explicitly community-sourced',()=>{
-  const event=byId('2026-12-01-tropical-paradise');
-  const observations=event.field_research_observations;
-  assert.equal(observations.classification,'verified_community_observation');
-  assert.equal(observations.official_task_to_reward_mapping_available,false);
-  assert.equal(observations.tasks.length,5);
-  const grass=observations.tasks.find(item=>item.task==='Capture 10 Pokémon do tipo Planta');
-  assert.deepEqual(grass.rewards,['Tangela','Shroomish','Bounsweet']);
-  assert.deepEqual(grass.observed_by,['Leek Duck']);
-  assert.equal(grass.observed_from_local,'2026-12-04T10:00:00');
-  const mixed=observations.tasks.find(item=>item.task==='Capture 20 Pokémon do tipo Planta ou Água');
-  assert.match(mixed.cross_check_note,/Ludicolo.*Leek Duck/);
-  assert.match(event.notes.join(' '),/COMUNIDADE.*tipo Planta.*Tangela.*Shroomish.*Bounsweet/);
-});
