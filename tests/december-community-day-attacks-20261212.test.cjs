@@ -1,0 +1,68 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.resolve(__dirname, '..');
+const catalog = JSON.parse(
+  fs.readFileSync(path.join(root, 'spidey-app/data/events.json'), 'utf8'),
+).events;
+
+const byId = new Map(catalog.map((event) => [event.id, event]));
+const saturday = byId.get('2026-12-12-community-day-save-date');
+const sunday = byId.get('2026-12-13-community-day-sunday');
+const extended = byId.get('2026-12-12-community-day-extended-bonuses');
+const news = byId.get('official-news-auto-3ecb87a52d86');
+
+const attacks = new Map([
+  ['Ninetales', 'Bola de Energia'],
+  ['Ninetales de Alola', 'Água Gelada'],
+  ['Empoleon', 'Hidrocanhão'],
+  ['Garchomp', 'Poder da Terra'],
+  ['Zoroark', 'Soco Enganador'],
+  ['Hydreigon', 'Balanço Violento'],
+  ['Rillaboom', 'Planta Mortal'],
+  ['Cinderace', 'Queimadura Explosiva'],
+  ['Inteleon', 'Hidrocanhão'],
+  ['Thievul', 'Vento Congelante'],
+  ['Oinkologne', 'Tapa de Lama'],
+  ['Tinkaton', 'Martelo Gigatônico'],
+  ['Kingambit', 'Humilhação Dividida'],
+  ['Baxcalibur', 'Fúria de Glaive'],
+]);
+
+test('mantém uma única história e as três janelas oficiais existentes', () => {
+  assert.ok(saturday && sunday && extended && news);
+  assert.deepEqual(news.related_event_ids, [
+    saturday.id,
+    sunday.id,
+    extended.id,
+  ]);
+  assert.equal(news.calendar.mode, 'hidden');
+  assert.equal(news.notifications.enabled, false);
+  assert.equal(saturday.source.url, 'https://pokemongo.com/pt-BR/news/community-day-december-2026');
+});
+
+test('mostra os 14 ataques oficiais em Novidades e nos detalhes operacionais', () => {
+  const newsText = news.notes.join(' ');
+  const detailText = [saturday, sunday, extended]
+    .flatMap((event) => event.notes)
+    .join(' ');
+
+  for (const [pokemon, attack] of attacks) {
+    assert.match(newsText, new RegExp(`${pokemon}[^;]+— ${attack}`));
+    assert.match(detailText, new RegExp(`${pokemon}[^;]+— ${attack}`));
+  }
+
+  assert.match(newsText, /12\/12 às 9h a 13\/12 às 21h locais/);
+  assert.match(extended.summary, /aparições adicionais ocorrem das 9h às 21h de cada dia/);
+});
+
+test('explica o check-in oficial sem inventar tarefas comunitárias', () => {
+  const officialText = [...news.notes, ...saturday.notes, ...sunday.notes].join(' ');
+  assert.match(officialText, /Embaixadores da Comunidade/);
+  assert.match(officialText, /Fundo Especial/);
+  assert.match(officialText, /[Tt]arefas individuais não (?:foram divulgadas|foram publicadas)/);
+  assert.doesNotMatch(officialText, /50 Ultra Bolas|15 Doces Raros GG|Caminhe 1 km em grupo/);
+  assert.match(saturday.bonuses.join(' '), /não vale para o Incenso de Aventura Diário/);
+});
