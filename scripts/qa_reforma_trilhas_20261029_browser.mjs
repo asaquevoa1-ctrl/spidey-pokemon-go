@@ -44,7 +44,8 @@ try{
   await page.locator('[data-reforma-reference]').last().scrollIntoViewIfNeeded();await page.screenshot({path:`${out}/${width}-${theme}-reforma-last.png`,fullPage:false});
   await page.locator('#dialogBackButton').click();await page.locator('#eventDialog').waitFor({state:'hidden'});
   await page.evaluate(()=>setView('newsView'));
-  await page.locator(`[data-news-event="${trailId}"]`).click();await page.locator('#eventDialog').waitFor({state:'visible'});
+  check(await page.evaluate(id=>window.SpideyOpenSharedEvent?.(id)===true,trailId),'Historical Dynamax event did not open from the public catalog');
+  await page.locator('#eventDialog').waitFor({state:'visible'});
   const roster=page.locator('.dynamax-roster');await roster.locator('summary').click();
   check(await page.locator('.dynamax-roster-list li').count()===56,'illustrative 56-slot roster opens');
   const t=await page.locator('.dynamax-guide').innerText();
