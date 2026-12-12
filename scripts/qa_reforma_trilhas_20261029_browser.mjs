@@ -20,8 +20,12 @@ try{
   const context=await browser.newContext({viewport:{width,height:900},timezoneId:'America/Sao_Paulo',serviceWorkers:'block',permissions:['clipboard-read','clipboard-write']});
   page=await context.newPage();page.setDefaultTimeout(15000);page.setDefaultNavigationTimeout(30000);page.on('pageerror',e=>errors.push(String(e)));
   await page.route('https://**/*',route=>route.abort());
-  await page.addInitScript(theme=>localStorage.setItem('spidey-theme',theme),theme);
-  await page.goto('http://127.0.0.1:4194/spidey-app/',{waitUntil:'networkidle'});
+  await page.addInitScript(theme=>{
+   const NativeDate=Date,now=new NativeDate('2026-10-29T12:00:00-03:00').valueOf();
+   class FixedDate extends NativeDate{constructor(...args){super(...(args.length?args:[now]));}static now(){return now;}}
+   Object.setPrototypeOf(FixedDate,NativeDate);window.Date=FixedDate;localStorage.setItem('spidey-theme',theme);
+  },theme);
+  await page.goto('http://127.0.0.1:4194/spidey-app/',{waitUntil:'domcontentloaded'});
   await page.waitForFunction(id=>state.stamps.some(e=>e.id===id)&&window.SpideyFindShareEvent?.('2026-11-16-dynamax-trails'),guideId,{timeout:20000});
   await page.evaluate(()=>setView('stampsView'));
   await page.locator(`[data-stamp-guide="${guideId}"]`).click();await page.locator('#eventDialog').waitFor({state:'visible'});
@@ -40,7 +44,8 @@ try{
   await page.locator('[data-reforma-reference]').last().scrollIntoViewIfNeeded();await page.screenshot({path:`${out}/${width}-${theme}-reforma-last.png`,fullPage:false});
   await page.locator('#dialogBackButton').click();await page.locator('#eventDialog').waitFor({state:'hidden'});
   await page.evaluate(()=>setView('newsView'));
-  await page.locator(`[data-news-event="${trailId}"]`).click();await page.locator('#eventDialog').waitFor({state:'visible'});
+  check(await page.evaluate(id=>window.SpideyOpenSharedEvent?.(id)===true,trailId),'Historical Dynamax event did not open from the public catalog');
+  await page.locator('#eventDialog').waitFor({state:'visible'});
   const roster=page.locator('.dynamax-roster');await roster.locator('summary').click();
   check(await page.locator('.dynamax-roster-list li').count()===56,'illustrative 56-slot roster opens');
   const t=await page.locator('.dynamax-guide').innerText();
