@@ -80,7 +80,7 @@ test('Botoes de salto fazem scroll real, focam destino e nao se duplicam',()=>{
 });
 test('HTML e PWA carregam estilo e JS novos sem mudar shell de FLY',()=>{
  assert.match(html,/fly-premium-20261102\.css\?v=20261102-flypremium1/);
- assert.match(html,/fly-premium-20261102\.js\?v=20261206-world-atlas1/);
+ assert.match(html,/fly-premium-20261102\.js\?v=20261213-world-atlas2/);
  assert.match(html,/fly-v1\.js\?v=/);
  assert.ok(html.indexOf('fly-v1.js?v=')<html.indexOf('fly-premium-20261102.js?v='));
  assert.match(sw,/const CACHE = 'spidey-app-[0-9]{8}-[^']+'/);

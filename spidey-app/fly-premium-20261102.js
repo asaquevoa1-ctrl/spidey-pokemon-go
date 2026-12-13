@@ -82,7 +82,11 @@
       const style=node('style');style.id='spidey-atlas-style';style.textContent=css;document.head.append(style);
       root=node('section','spidey-world-atlas');root.setAttribute('aria-label','Spidey World Atlas');
       root.innerHTML='<div class="atlas-kicker">SPIDEY · WORLD ATLAS</div><h2>Explore o mundo</h2><p>Escolha um destino, confira seu horário e copie as coordenadas.</p><label for="atlasDestination">Destino</label><select id="atlasDestination"></select><img class="atlas-art" hidden decoding="async" loading="lazy" alt=""><strong class="atlas-city"></strong><div class="atlas-facts"><div><span>Horário local</span><strong data-atlas-local>—</strong></div><div><span>Horário de Brasília</span><strong data-atlas-br>—</strong></div><div><span>Coordenadas</span><strong data-atlas-coordinate></strong></div><div><span>Fuso horário</span><strong data-atlas-zone></strong></div></div><div class="atlas-actions"><button type="button" data-atlas-copy>Copiar coordenadas</button><button type="button" data-atlas-route>Ver rota mundial</button></div><p data-atlas-note></p><p class="atlas-status" role="status"></p>';
-      const quick=view.querySelector('.fly-premium-quick-nav');(quick||hero).insertAdjacentElement('afterend',root);
+      // Preserve the event selector at the top of FLY on narrow screens.
+      // The Atlas is context, not a gate in front of the route controls.
+      const selector=view.querySelector('#flyEventSelect');
+      const quick=view.querySelector('.fly-premium-quick-nav');
+      (selector||quick||hero).insertAdjacentElement('afterend',root);
       root.querySelector('select').addEventListener('change',e=>{active=points[Number(e.target.value)]||localCity;show();});
       root.querySelector('[data-atlas-copy]').addEventListener('click',async()=>{const s=root.querySelector('.atlas-status'),value=coord(active);try{await navigator.clipboard.writeText(value);s.textContent='Coordenadas copiadas.';}catch{window.prompt('Copie as coordenadas:',value);}});
       root.querySelector('[data-atlas-route]').addEventListener('click',()=>{const t=view.querySelector('#flyRouteList');if(!t)return;t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});t.setAttribute('tabindex','-1');t.focus({preventScroll:true});});
