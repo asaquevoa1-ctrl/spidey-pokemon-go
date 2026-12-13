@@ -16896,7 +16896,7 @@
         ],
         "community_details": [
           "PESQUISA DE CAMPO — Capture 3 Pokémon: encontro aleatório entre Vulpix, Vulpix de Alola, Piplup, Gible, Zorua, Pawniard, Deino, Grookey, Scorbunny, Sobble, Nickit, Lechonk, Tinkatink ou Frigibax.",
-          "PESQUISA DE CAMPO COM FUNDO ESPECIAL — Capture 5 Pokémon em grupo ou Capture 50 Pokémon: encontro aleatório entre os mesmos 14 Pokémon. O Fundo Especial é possível, não garantido.",
+          "PESQUISA DE CAMPO COM FUNDO ESPECIAL — Capture 5 Pokémon em grupo ou Capture 50 Pokémon: encontro aleatório entre os mesmos 14 Pokémon, com Fundo Especial garantido. Na tarefa Capture 3 Pokémon, o Fundo Especial continua sendo apenas uma possibilidade.",
           "PESQUISA ESPECIAL PAGA • ETAPA 1 — Capture 15 Pokémon: Grookey; faça 10 Boas Jogadas: Vulpix; capture 30 Pokémon: Vulpix de Alola; faça 20 Boas Jogadas: Scorbunny. Recompensas da etapa: Piplup, 2 Incensos e 2.026 Poeiras Estelares.",
           "PESQUISA ESPECIAL PAGA • ETAPA 2 — Capture 15 Pokémon: Tinkatink; faça 10 Boas Jogadas: Lechonk; capture 30 Pokémon: Frigibax; faça 20 Boas Jogadas: Sobble. Recompensas da etapa: Deino, 2 Pedaços de Estrela e 2.026 PE.",
           "PESQUISA ESPECIAL PAGA • ETAPA 3 — Capture 15 Pokémon: Nickit; faça 10 Boas Jogadas: Zorua; capture 30 Pokémon: Pawniard. Recompensas da etapa: Gible, 2 Ovos da Sorte e 2.026 Poeiras Estelares.",
@@ -16934,12 +16934,17 @@
           "name": "GoNews Advanced — confirmação comunitária",
           "url": "https://www.gonewsadvanced.com/research/",
           "classification": "community_corroboration"
+        },
+        {
+          "name": "Nintendo Wire — conferência comunitária do Fundo Especial",
+          "url": "https://nintendowire.com/guides/pokemon-go/community-day-for-december-12th-2026/",
+          "classification": "community_secondary_confirmation"
         }
       ],
       "notes": [
         "Sábado: Vulpix, Vulpix de Alola, Grookey, Scorbunny, Lechonk e Tinkatink; Piplup também pode aparecer.",
         "Domingo: Zorua, Pawniard, Sobble, Nickit e Frigibax; Gible e Deino também podem aparecer.",
-        "Brilhante e Fundo Especial são possibilidades, nunca garantias; a Pesquisa Especial paga não inclui medalha no jogo.",
+        "Brilhante e Fundo Especial na tarefa Capture 3 Pokémon são possibilidades. As tarefas Capture 5 Pokémon em grupo e Capture 50 Pokémon garantem Fundo Especial; a Pesquisa Especial paga também garante Fundo Especial nos encontros e não inclui medalha no jogo.",
         "Ataques de sábado: Ninetales — Bola de Energia; Ninetales de Alola — Água Gelada; Empoleon — Hidrocanhão; Rillaboom — Planta Mortal; Cinderace — Queimadura Explosiva; Oinkologne — Tapa de Lama; Tinkaton — Martelo Gigatônico.",
         "Ataques de domingo: Zoroark — Soco Enganador; Garchomp — Poder da Terra; Hydreigon — Balanço Violento; Inteleon — Hidrocanhão; Thievul — Vento Congelante; Kingambit — Humilhação Dividida; Baxcalibur — Fúria de Glaive. Todos ficam disponíveis ao evoluir de 12/12 às 9h a 13/12 às 21h locais.",
         "Check-in em evento de Embaixadores da Comunidade libera Pesquisa Temporária com encontros de 2026 com Fundo Especial e outros itens premium. Tarefas individuais não foram divulgadas oficialmente."
@@ -16950,7 +16955,7 @@
       },
       "status": "published",
       "verified_at": "2026-12-12",
-      "updated_at": "2026-12-12T15:37:00-03:00",
+      "updated_at": "2026-12-13T14:37:00-03:00",
       "audit": {
         "classification": "official_announcement_editorially_verified",
         "editorial_detail_pending": false,
@@ -16958,6 +16963,7 @@
         "not_a_calendar_event": true,
         "full_article_reviewed": true,
         "community_field_research_observed": true,
+        "community_special_background_guarantee_verified": true,
         "community_paid_special_research_observed": true,
         "ambassador_timed_research_individual_tasks_withheld": true,
         "community_details_not_promoted_as_official": true

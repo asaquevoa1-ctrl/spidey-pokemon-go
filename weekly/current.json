@@ -523,35 +523,6 @@
           "kind": "missing",
           "premium": false
         }
-      },
-      {
-        "id": "2026-12-13-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 13/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
-        "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
-        ],
-        "start_brazil": "2026-12-13T00:00:00-03:00",
-        "end_brazil": "2026-12-13T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
       }
     ]
   },
@@ -646,15 +617,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 16,
+    "calendar_events_in_week": 15,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 14,
-    "events_in_weekly": 15,
+    "events_without_weekly_art": 13,
+    "events_in_weekly": 14,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-13T03:59:28.926105-03:00",
-    "current_items_filtered_at": "2026-12-13T03:59:28.914003-03:00",
+    "generated_at": "2026-12-13T14:38:51.409089-03:00",
+    "current_items_filtered_at": "2026-12-13T14:38:51.349284-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
