@@ -1,0 +1,34 @@
+{
+  "reviewed_at": "2026-12-04T17:50:00Z",
+  "base_main_sha": "d1022a7019d7a0c64dca2e4e633cd60c78c97f15",
+  "classification": "collector_regression_and_duplicate_reconciliation",
+  "canonical_records": [
+    "oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+    "oficial-https://pokemongo.com/pt-BR/news/chingling-hatch-day-2026",
+    "official-news-gigantamax-inteleon-max-battle-day-2026"
+  ],
+  "collector_records": [
+    "pokeminers-1578421256351383633",
+    "g47ix-2128552879480807514",
+    "g47ix-2128895264094105909"
+  ],
+  "checks": {
+    "full_official_articles_read": true,
+    "community_source_read": true,
+    "automatic_headline_archived": true,
+    "history_preserved": true,
+    "editorial_detail_pending": false,
+    "duplicate_public_story_created": false,
+    "duplicate_event_created": false,
+    "premium_art_requirement_preserved": true,
+    "community_tasks_label_preserved": true,
+    "unreleased_mega_claim_promoted": false,
+    "coordinates_or_gpx_created": false,
+    "push_triggered": false
+  },
+  "notes": [
+    "A descoberta automática publicou uma manchete do Tchibum de Verão após a curadoria completa já existir; o registro foi arquivado e ligado à fila canônica.",
+    "A recoleta inglesa do Tchibum de Verão e os resumos G47IX de Chingling e Inteleon foram preservados como duplicatas vinculadas.",
+    "As tarefas de Chingling publicadas pelo Pokémon GO Hub foram registradas apenas como observação comunitária, sem promoção a confirmação oficial."
+  ]
+}
