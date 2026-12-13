@@ -6,6 +6,40 @@ from scripts.build_spidey_weekly import BR, build, event_range
 
 
 class WeeklyCurrentExpiryTest(unittest.TestCase):
+    def test_december_community_day_and_clefable_boundaries_stay_distinct(self):
+        sunday_id = "2026-12-13-community-day-sunday"
+        clefable_id = "2026-11-30-clefable-global-rewards"
+        extended_id = "2026-12-12-community-day-extended-bonuses"
+
+        def current_ids(reference):
+            payload = build(date(2026, 12, 13), reference=reference)
+            return {
+                item["id"]
+                for section in payload["sections"].values()
+                for item in section
+            }
+
+        at_main_close = current_ids(
+            datetime.fromisoformat("2026-12-13T17:00:00-03:00")
+        )
+        after_main_close = current_ids(
+            datetime.fromisoformat("2026-12-13T17:00:00.000001-03:00")
+        )
+        at_extended_close = current_ids(
+            datetime.fromisoformat("2026-12-13T21:00:00-03:00")
+        )
+        after_extended_close = current_ids(
+            datetime.fromisoformat("2026-12-13T21:00:00.000001-03:00")
+        )
+
+        self.assertIn(sunday_id, at_main_close)
+        self.assertIn(clefable_id, at_main_close)
+        self.assertNotIn(sunday_id, after_main_close)
+        self.assertNotIn(clefable_id, after_main_close)
+        self.assertIn(extended_id, after_main_close)
+        self.assertIn(extended_id, at_extended_close)
+        self.assertNotIn(extended_id, after_extended_close)
+
     def test_indonesia_journey_leaves_week_after_its_brazil_end_boundary(self):
         event_id = "2026-12-13-pikachu-indonesia-journey"
 
