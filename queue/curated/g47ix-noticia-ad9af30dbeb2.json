@@ -1,0 +1,20 @@
+{
+  "titulo": "Vista aérea do mapa — teste comunitário verificado",
+  "source_url": "https://x.com/g47ix/status/2131151455365054806",
+  "source_classification": "verified_community_observation",
+  "source_verified": true,
+  "status": "published_as_informational_news",
+  "art_required_for_publication": false,
+  "gerar_gpx": false,
+  "coordenadas": [],
+  "related_event_ids": [
+    "2026-12-11-aerial-map-view-community-test"
+  ],
+  "verification_urls": [
+    "https://www.reddit.com/r/TheSilphRoad/comments/1yhu5j9/new_aerial_view_ab_test_probably/",
+    "https://www.reddit.com/r/TheSilphRoad/comments/1yhtth5/since_when_can_we_extra_zoom_out/"
+  ],
+  "official_context_url": "https://pokemongo.com/pt-BR/news/pgo-gameplay-update-oct-2026",
+  "curation_note": "Vários jogadores relatam a camada de zoom adicional e a disponibilidade desigual. Teste A/B ou liberação gradual continua sendo inferência comunitária; não existe anúncio oficial, data geral ou garantia por conta. A melhoria oficial de espaçamento do mapa anunciada em outubro é contexto distinto.",
+  "curated_at_utc": "2026-12-12T05:37:00+00:00"
+}

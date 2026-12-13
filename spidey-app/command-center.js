@@ -38,8 +38,16 @@
     const intro=document.querySelector('.experience-intro');
     intro.querySelector('.eyebrow').textContent='SEU GUIA POKÉMON GO';
     const shortcuts=document.createElement('div');shortcuts.className='cc-shortcuts';shortcuts.innerHTML='<button class="action-btn" data-cc-view="flyView">Jogar pelo mundo</button><button class="action-btn" data-cc-view="stampsView">Explorar selos</button><button class="action-btn" data-cc-view="newsView">Novidades</button>';intro.append(shortcuts);
-    const news=document.createElement('section');news.id='newsView';news.hidden=true;news.className='app-view';news.innerHTML='<section class="hero hero-compact"><span class="eyebrow">NOVIDADES</span><h1>Fique por dentro</h1><p>Veja o que vem por aí e acompanhe os anúncios de cada evento.</p></section><section class="section"><div id="newsList" class="cc-news-list"></div></section>';main.append(news);
-    const b=document.createElement('button');b.className='app-tab';b.dataset.view='newsView';b.textContent='Novidades';nav.append(b);b.addEventListener('click',()=>{renderNews();setView('newsView')});
+    // The production shell already owns the Premium News view and its tab.
+    // Keep the lightweight fallback for older QA shells, but never append a
+    // second #newsView: duplicate IDs made both the current, expiry-aware feed
+    // and the legacy feed visible at once.
+    let news=document.getElementById('newsView');
+    if(!news){
+      news=document.createElement('section');news.id='newsView';news.hidden=true;news.className='app-view';news.innerHTML='<section class="hero hero-compact"><span class="eyebrow">NOVIDADES</span><h1>Fique por dentro</h1><p>Veja o que vem por aí e acompanhe os anúncios de cada evento.</p></section><section class="section"><div id="newsList" class="cc-news-list"></div></section>';main.append(news);
+    }
+    let b=nav.querySelector('.app-tab[data-view="newsView"]');
+    if(!b){b=document.createElement('button');b.className='app-tab';b.dataset.view='newsView';b.textContent='Novidades';nav.append(b);b.addEventListener('click',()=>{renderNews();setView('newsView')})}
     shortcuts.addEventListener('click',e=>{const b=e.target.closest('[data-cc-view]');if(!b)return;if(b.dataset.ccView==='flyView')window.SpideyFly.render();if(b.dataset.ccView==='newsView')renderNews();setView(b.dataset.ccView)});
     news.addEventListener('click',e=>{const b=e.target.closest('[data-news-event]');if(b)openEvent(state.events.find(e=>e.id===b.dataset.newsEvent))});
     // Decorate rendered cards without taking ownership of their data or artwork.

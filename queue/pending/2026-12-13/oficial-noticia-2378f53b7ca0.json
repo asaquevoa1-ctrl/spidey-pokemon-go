@@ -5,8 +5,8 @@
   "gerar_gpx": false,
   "aprovar": true,
   "_source_id": "oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
-  "status": "aguardando_curadoria_premium",
-  "etapa_editorial": "aguardando_curadoria_premium",
+  "status": "duplicado",
+  "etapa_editorial": "vinculado_ao_registro_canonico",
   "pipeline": "spidey_premium_editorial",
   "art_standard_version": "spidey-premium-v1",
   "media_policy": "premium_editorial",
@@ -15,5 +15,13 @@
   "usar_logo_oficial": true,
   "proibir_render_arte": true,
   "proibir_fallback": true,
-  "created_at_utc": "2026-12-13T00:38:35.910445+00:00"
+  "created_at_utc": "2026-12-13T00:38:35.910445+00:00",
+  "collector_record_id": "oficial-noticia-2378f53b7ca0-20261213",
+  "duplicate_of": "oficial-https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+  "related_event_id": "2026-12-07-summer-splash",
+  "canonical_source_url": "https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+  "alternate_source_url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+  "editorial_reviewed_at": "2026-12-13T04:30:00Z",
+  "editorial_detail_pending": false,
+  "editorial_note": "Recoleta automática de 13/12 vinculada à curadoria oficial completa já existente; não cria nova história, evento, arte ou publicação pública."
 }

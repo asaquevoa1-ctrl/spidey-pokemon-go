@@ -1,0 +1,37 @@
+{
+  "schema": "spidey-editorial-audit-v1",
+  "reviewed_at": "2026-12-04T15:25:00Z",
+  "base_main_sha": "27f4bc39793feccd89b922c037759c72fccd6906",
+  "story": {
+    "id": "2026-12-07-summer-splash",
+    "classification": "official_announcement",
+    "canonical_url": "https://pokemongo.com/pt-BR/news/pokemon-go-summer-splash-2026",
+    "alternate_url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+    "full_article_read": true,
+    "official_publication_date": "2026-12-04",
+    "collector_match_found": false,
+    "existing_story_found": false,
+    "calendar_publication": "blocked_pending_premium_art",
+    "history_preserved": true
+  },
+  "checks": {
+    "official_pt_br": true,
+    "official_en": true,
+    "community_cross_check": [],
+    "community_source_available_at_review": false,
+    "community_details_promoted_beyond_official": false,
+    "dated_event_added_to_public_catalog": false,
+    "premium_asset_created_or_replaced": false,
+    "exact_locations_or_coordinates_invented": false,
+    "push_triggered": false
+  },
+  "notes": [
+    "A publicação oficial confirma a campanha de 07/12/2026 às 10h a 31/01/2027 às 20h, horário local.",
+    "A Pesquisa temporária gratuita é regional e inclui o Brasil, mais Argentina, Austrália, Bolívia, Chile, Nova Zelândia, Paraguai, Peru e Uruguai.",
+    "As novas etapas ficam disponíveis após 21/12/2026, 04/01/2027 e 18/01/2027, sempre às 10h locais e somente após concluir a anterior.",
+    "A localização pt-BR confirma Rio de Janeiro, Melbourne, Buenos Aires e Santiago para Explorar Juntos; a lista detalhada inglesa confirma as mesmas cidades.",
+    "O parágrafo introdutório inglês cita Brisbane e Viña del Mar, divergindo da própria lista detalhada; a divergência foi preservada nos metadados e não exibida como duas caças adicionais.",
+    "O mapa com os pontos exatos será divulgado futuramente; nenhum endereço, coordenada, Poképarada, Ginásio ou GPX foi criado.",
+    "A campanha permanece apenas na fila editorial até existir pôster Premium integrado e validado."
+  ]
+}
