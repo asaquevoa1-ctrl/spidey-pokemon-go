@@ -76,9 +76,11 @@ test('separa as Pesquisas de Campo comunitárias da Pesquisa Temporária oficial
   assert.match(communityText, /Capture 5 Pokémon em grupo/);
   assert.match(communityText, /Capture 50 Pokémon/);
   assert.match(communityText, /14 Pokémon/);
-  assert.match(communityText, /Fundo Especial é possível, não garantido/);
+  assert.match(communityText, /Capture 5 Pokémon em grupo ou Capture 50 Pokémon[^.]+Fundo Especial garantido/);
+  assert.match(communityText, /Capture 3 Pokémon[^.]+apenas uma possibilidade/);
   assert.doesNotMatch(communityText, /50 Ultra Bolas|15 Doces Raros GG|Passe de Batalha Premium/);
   assert.equal(news.audit.community_field_research_observed, true);
+  assert.equal(news.audit.community_special_background_guarantee_verified, true);
   assert.ok(news.verification_sources.some((source) => source.classification === 'reliable_community_live_research'));
 });
 

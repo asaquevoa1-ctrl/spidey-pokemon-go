@@ -6,6 +6,26 @@ from scripts.build_spidey_weekly import BR, build, event_range
 
 
 class WeeklyCurrentExpiryTest(unittest.TestCase):
+    def test_indonesia_journey_leaves_week_after_its_brazil_end_boundary(self):
+        event_id = "2026-12-13-pikachu-indonesia-journey"
+
+        def current_ids(reference):
+            payload = build(date(2026, 12, 13), reference=reference)
+            return {
+                item["id"]
+                for section in payload["sections"].values()
+                for item in section
+            }
+
+        self.assertIn(
+            event_id,
+            current_ids(datetime.fromisoformat("2026-12-13T10:00:00-03:00")),
+        )
+        self.assertNotIn(
+            event_id,
+            current_ids(datetime.fromisoformat("2026-12-13T10:00:00.000001-03:00")),
+        )
+
     def test_ana_blue_expires_at_the_official_japan_end_boundary(self):
         event_id = "2026-ana-pokemon-jet-blue"
 
