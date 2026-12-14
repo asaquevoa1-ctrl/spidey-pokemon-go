@@ -24,9 +24,10 @@ test('current weekly package covers 7–13 December and all published copies mat
   ]);
 });
 
-test('current weekly package includes confirmed highlights without reviving ended windows', () => {
+test('current weekly package keeps confirmed highlights without reviving ended windows', () => {
   const ids = itemIds(weekly);
-  assert.ok(ids.has('2026-12-12-community-day-extended-bonuses'));
+  assert.equal(ids.has('2026-12-12-community-day-extended-bonuses'), false,
+    'the extended Community Day window leaves current surfaces after 21:00 in São Paulo');
   assert.equal(ids.has('2026-12-13-community-day-sunday'), false,
     'the main Sunday window leaves current surfaces after 17:00 in São Paulo');
   assert.equal(ids.has('2026-11-30-clefable-global-rewards'), false,

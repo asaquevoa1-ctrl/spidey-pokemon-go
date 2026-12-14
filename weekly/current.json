@@ -35,72 +35,12 @@
     {
       "date": "2026-12-12",
       "weekday": "saturday",
-      "items": [
-        {
-          "id": "2026-12-12-community-day-extended-bonuses",
-          "title": "Dia Comunitário de dezembro — janela estendida",
-          "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
-          "category": "community_day_bonus",
-          "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
-            "Global",
-            "Anúncio oficial"
-          ],
-          "start_brazil": "2026-12-12T09:00:00-03:00",
-          "end_brazil": "2026-12-13T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-13",
       "weekday": "sunday",
-      "items": [
-        {
-          "id": "2026-12-12-community-day-extended-bonuses",
-          "title": "Dia Comunitário de dezembro — janela estendida",
-          "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
-          "category": "community_day_bonus",
-          "tags": [
-            "Dia Comunitário",
-            "Dezembro 2026",
-            "Global",
-            "Anúncio oficial"
-          ],
-          "start_brazil": "2026-12-12T09:00:00-03:00",
-          "end_brazil": "2026-12-13T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • anúncio oficial",
-            "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     }
   ],
   "sections": {
@@ -294,35 +234,6 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-12-community-day-extended-bonuses",
-        "title": "Dia Comunitário de dezembro — janela estendida",
-        "summary": "De 12/12 às 9h a 13/12 às 21h locais: ataques de evolução e bônus estendidos; as aparições adicionais ocorrem das 9h às 21h de cada dia.",
-        "category": "community_day_bonus",
-        "tags": [
-          "Dia Comunitário",
-          "Dezembro 2026",
-          "Global",
-          "Anúncio oficial"
-        ],
-        "start_brazil": "2026-12-12T09:00:00-03:00",
-        "end_brazil": "2026-12-13T21:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/community-day-december-2026",
           "confidence": "official"
         },
         "art": {},
@@ -588,15 +499,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 13,
+    "calendar_events_in_week": 12,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 12,
-    "events_in_weekly": 13,
+    "events_without_weekly_art": 11,
+    "events_in_weekly": 12,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-13T19:59:23.827798-03:00",
-    "current_items_filtered_at": "2026-12-13T19:59:23.812077-03:00",
+    "generated_at": "2026-12-13T21:37:55.187729-03:00",
+    "current_items_filtered_at": "2026-12-13T21:37:55.159043-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
