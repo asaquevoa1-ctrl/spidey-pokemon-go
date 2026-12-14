@@ -1,50 +1,456 @@
 {
   "schema_version": "spidey-weekly-v1",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "timezone": "America/Sao_Paulo",
-  "title": "Spidey Weekly • 07/12 a 13/12",
+  "title": "Spidey Weekly • 14/12 a 20/12",
   "visual_standard": "spidey-weekly-premium-v1",
   "status": "ready_for_art",
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "weekday": "monday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-14-max-monday-eevee",
+          "title": "Segunda Max: Eevee Dinamax",
+          "summary": "14/12, das 6h às 21h locais: Eevee Dinamax em destaque nos Pontos de Energia.",
+          "category": "max_monday",
+          "tags": [
+            "Segunda Max",
+            "Eevee Dinamax",
+            "Global"
+          ],
+          "start_brazil": "2026-12-14T06:00:00-03:00",
+          "end_brazil": "2026-12-14T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-14-pokemon-champions-go-pass-claim",
+          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Pokémon Champions",
+            "Global"
+          ],
+          "start_brazil": "2026-12-14T20:00:00-03:00",
+          "end_brazil": "2026-12-16T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "weekday": "tuesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-14-pokemon-champions-go-pass-claim",
+          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Pokémon Champions",
+            "Global"
+          ],
+          "start_brazil": "2026-12-14T20:00:00-03:00",
+          "end_brazil": "2026-12-16T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "weekday": "wednesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-14-pokemon-champions-go-pass-claim",
+          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Pokémon Champions",
+            "Global"
+          ],
+          "start_brazil": "2026-12-14T20:00:00-03:00",
+          "end_brazil": "2026-12-16T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-16-raid-hour-ho-oh",
+          "title": "Hora de Reides: Ho-Oh",
+          "summary": "16/12, das 18h às 19h locais: Ho-Oh em destaque nas Reides de cinco estrelas.",
+          "category": "raid_hour",
+          "tags": [
+            "Hora de Reides",
+            "Ho-Oh",
+            "Global"
+          ],
+          "start_brazil": "2026-12-16T18:00:00-03:00",
+          "end_brazil": "2026-12-16T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "weekday": "thursday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-17-spotlight-bergmite",
+          "title": "Hora do Holofote: Bergmite",
+          "summary": "17/12, das 18h às 19h locais: Bergmite em destaque, com 2× PE por evolução.",
+          "category": "spotlight_hour",
+          "tags": [
+            "Hora do Holofote",
+            "Bergmite",
+            "Global"
+          ],
+          "start_brazil": "2026-12-17T18:00:00-03:00",
+          "end_brazil": "2026-12-17T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "weekday": "friday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-18-clone-remote-raid-limit",
+          "title": "Dia de Reides Especial: Clones — limite a distância",
+          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
+          "category": "event_bonus_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Reides a Distância"
+          ],
+          "start_brazil": "2026-12-18T07:00:00-03:00",
+          "end_brazil": "2026-12-20T06:59:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "weekday": "saturday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-18-clone-remote-raid-limit",
+          "title": "Dia de Reides Especial: Clones — limite a distância",
+          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
+          "category": "event_bonus_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Reides a Distância"
+          ],
+          "start_brazil": "2026-12-18T07:00:00-03:00",
+          "end_brazil": "2026-12-20T06:59:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-19-clone-all-day-bonuses",
+          "title": "Dia de Reides Especial: Clones — bônus do dia",
+          "summary": "Em 19/12, da meia-noite às 23h59 locais, será possível receber até seis Passes de Reide gratuitos ao girar fotodiscos de Ginásios; o ingresso pago amplia os bônus.",
+          "category": "event_bonus_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Passe de Reide",
+            "Ingresso"
+          ],
+          "start_brazil": "2026-12-19T00:00:00-03:00",
+          "end_brazil": "2026-12-19T23:59:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-19-clone-raids-morning",
+          "title": "Pokémon Clone — Reides antes do Mewtwo de Armadura",
+          "summary": "Em 19/12, aproximadamente das 6h às 14h locais, Pikachu Clone estará em Reides de uma estrela, e Venusaur, Charizard e Blastoise Clone em Reides de três estrelas.",
+          "category": "raid_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Pokémon Clone",
+            "Reides"
+          ],
+          "start_brazil": "2026-12-19T06:00:00-03:00",
+          "end_brazil": "2026-12-19T14:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-19-raid-day-save-date",
+          "title": "Dia de Reides Especial: Clones — Mewtwo de Armadura",
+          "summary": "Em 19/12, das 14h às 17h locais, Mewtwo de Armadura estará em Reides de cinco estrelas e conhecerá Golpe Psíquico. A versão Brilhante não estará disponível.",
+          "category": "raid_day",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Mewtwo de Armadura",
+            "Pokémon Clone",
+            "Dia de Reides"
+          ],
+          "start_brazil": "2026-12-19T14:00:00-03:00",
+          "end_brazil": "2026-12-19T17:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-19-clone-raids-evening",
+          "title": "Pokémon Clone — Reides após o Mewtwo de Armadura",
+          "summary": "Em 19/12, aproximadamente das 17h às 21h locais, voltam as Reides de Pikachu Clone, Venusaur Clone, Charizard Clone e Blastoise Clone.",
+          "category": "raid_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Pokémon Clone",
+            "Reides"
+          ],
+          "start_brazil": "2026-12-19T17:00:00-03:00",
+          "end_brazil": "2026-12-19T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "weekday": "sunday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-18-clone-remote-raid-limit",
+          "title": "Dia de Reides Especial: Clones — limite a distância",
+          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
+          "category": "event_bonus_window",
+          "tags": [
+            "Global",
+            "Pokémon GO oficial",
+            "Reides a Distância"
+          ],
+          "start_brazil": "2026-12-18T07:00:00-03:00",
+          "end_brazil": "2026-12-20T06:59:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     }
   ],
   "sections": {
     "featured": [
+      {
+        "id": "2026-12-19-raid-day-save-date",
+        "title": "Dia de Reides Especial: Clones — Mewtwo de Armadura",
+        "summary": "Em 19/12, das 14h às 17h locais, Mewtwo de Armadura estará em Reides de cinco estrelas e conhecerá Golpe Psíquico. A versão Brilhante não estará disponível.",
+        "category": "raid_day",
+        "tags": [
+          "Global",
+          "Pokémon GO oficial",
+          "Mewtwo de Armadura",
+          "Pokémon Clone",
+          "Dia de Reides"
+        ],
+        "start_brazil": "2026-12-19T14:00:00-03:00",
+        "end_brazil": "2026-12-19T17:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
       {
         "id": "2026-12-minior-geminids",
         "title": "Minior: chuva de meteoros Geminidas",
@@ -91,6 +497,34 @@
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/duolingo-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-15-choose-your-path",
+        "title": "Escolha Seu Caminho — dezembro",
+        "summary": "Pesquisa Temporária com escolha entre Explorar, Capturar ou Batalhar; a escolha define tarefas e bônus da semana.",
+        "category": "timed_research",
+        "tags": [
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global"
+        ],
+        "start_brazil": "2026-12-15T10:00:00-03:00",
+        "end_brazil": "2026-12-21T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/choose-your-path-daydream-destinations-2026",
           "confidence": "official"
         },
         "art": {},
@@ -218,22 +652,24 @@
           "kind": "missing",
           "premium": false
         }
-      },
+      }
+    ],
+    "raids": [
       {
-        "id": "2026-12-08-gbl-great-mountain",
-        "title": "Liga de Batalha GO: Grande: Megaedição + Copa Montanhosa",
-        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
-        "category": "pvp",
+        "id": "2026-12-16-raid-hour-ho-oh",
+        "title": "Hora de Reides: Ho-Oh",
+        "summary": "16/12, das 18h às 19h locais: Ho-Oh em destaque nas Reides de cinco estrelas.",
+        "category": "raid_hour",
         "tags": [
-          "PvP",
-          "Liga de Batalha GO",
-          "Destinos dos Sonhos"
+          "Hora de Reides",
+          "Ho-Oh",
+          "Global"
         ],
-        "start_brazil": "2026-12-08T18:00:00-03:00",
-        "end_brazil": "2026-12-15T18:00:00-03:00",
+        "start_brazil": "2026-12-16T18:00:00-03:00",
+        "end_brazil": "2026-12-16T19:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
           "confidence": "official"
         },
         "art": {},
@@ -246,9 +682,7 @@
           "kind": "missing",
           "premium": false
         }
-      }
-    ],
-    "raids": [
+      },
       {
         "id": "2026-12-09-pokemon-champions-five-star-raids",
         "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
@@ -281,6 +715,36 @@
         }
       },
       {
+        "id": "2026-12-16-raids-ho-oh",
+        "title": "Reides 5★: Ho-Oh",
+        "summary": "De 16 a 22/12, Ho-Oh aparece na rotação de Reides de cinco estrelas.",
+        "category": "raid_rotation",
+        "tags": [
+          "Reides 5★",
+          "Ho-Oh",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-16",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
         "id": "2026-12-09-mega-gengar-raids",
         "title": "Megarreides: Mega Gengar",
         "summary": "De 9 a 15/12, Mega Gengar aparece na rotação de Megarreides.",
@@ -294,6 +758,36 @@
         "end_brazil": null,
         "schedule_precision": "date",
         "calendar_date": "2026-12-09",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-16-mega-skarmory-raids",
+        "title": "Megarreides: Mega Skarmory",
+        "summary": "De 16 a 22/12, Mega Skarmory aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
+        "tags": [
+          "Megarreides",
+          "Mega Skarmory",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-16",
         "source": {
           "name": "Pokémon GO • calendário oficial de dezembro",
           "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
@@ -342,7 +836,36 @@
         }
       }
     ],
-    "max_pvp": [],
+    "max_pvp": [
+      {
+        "id": "2026-12-14-max-monday-eevee",
+        "title": "Segunda Max: Eevee Dinamax",
+        "summary": "14/12, das 6h às 21h locais: Eevee Dinamax em destaque nos Pontos de Energia.",
+        "category": "max_monday",
+        "tags": [
+          "Segunda Max",
+          "Eevee Dinamax",
+          "Global"
+        ],
+        "start_brazil": "2026-12-14T06:00:00-03:00",
+        "end_brazil": "2026-12-14T21:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ],
     "also_happening": [
       {
         "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
@@ -393,6 +916,209 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial em inglês",
           "url": "https://pokemongo.com/news/2026_ana_blue",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-14-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 14/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-14T00:00:00-03:00",
+        "end_brazil": "2026-12-14T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-15-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 15/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-15T00:00:00-03:00",
+        "end_brazil": "2026-12-15T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-16-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 16/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-16T00:00:00-03:00",
+        "end_brazil": "2026-12-16T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-17-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 17/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-17T00:00:00-03:00",
+        "end_brazil": "2026-12-17T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-18-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 18/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-18T00:00:00-03:00",
+        "end_brazil": "2026-12-18T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-19-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 19/12",
+        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-19T00:00:00-03:00",
+        "end_brazil": "2026-12-19T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-20-pikachu-indonesia-journey",
+        "title": "Pikachu’s Indonesia Journey • 20/12",
+        "summary": "Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
+        "category": "regional_event",
+        "tags": [
+          "Indonésia",
+          "Jacarta",
+          "Pikachu Batik",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-20T00:00:00-03:00",
+        "end_brazil": "2026-12-20T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
           "confidence": "official"
         },
         "art": {},
@@ -499,15 +1225,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 12,
+    "calendar_events_in_week": 32,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 11,
-    "events_in_weekly": 12,
+    "events_without_weekly_art": 29,
+    "events_in_weekly": 30,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-13T21:37:55.187729-03:00",
-    "current_items_filtered_at": "2026-12-13T21:37:55.159043-03:00",
+    "generated_at": "2026-12-14T07:54:56.772866-03:00",
+    "current_items_filtered_at": "2026-12-14T07:54:56.755919-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
