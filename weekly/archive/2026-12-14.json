@@ -12,34 +12,6 @@
       "weekday": "monday",
       "items": [
         {
-          "id": "2026-12-14-max-monday-eevee",
-          "title": "Segunda Max: Eevee Dinamax",
-          "summary": "14/12, das 6h às 21h locais: Eevee Dinamax em destaque nos Pontos de Energia.",
-          "category": "max_monday",
-          "tags": [
-            "Segunda Max",
-            "Eevee Dinamax",
-            "Global"
-          ],
-          "start_brazil": "2026-12-14T06:00:00-03:00",
-          "end_brazil": "2026-12-14T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
           "id": "2026-12-14-pokemon-champions-go-pass-claim",
           "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
           "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
@@ -624,22 +596,20 @@
         }
       },
       {
-        "id": "2026-12-08-unannounced-event",
-        "title": "Evento de Celebração de Pokémon Champions",
-        "summary": "De 08/12 às 10h a 14/12 às 20h locais: encontros, reides, Kecleon em Poképaradas, Pesquisa de Campo com Doce Raro e um Passe GO próprio.",
-        "category": "event",
+        "id": "2026-12-08-gbl-great-mountain",
+        "title": "Liga de Batalha GO: Grande: Megaedição + Copa Montanhosa",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
         "tags": [
-          "Pokémon GO oficial",
-          "Destinos dos Sonhos",
-          "Global",
-          "Pokémon Champions",
-          "Passe GO"
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
         ],
-        "start_brazil": "2026-12-08T10:00:00-03:00",
-        "end_brazil": "2026-12-14T20:00:00-03:00",
+        "start_brazil": "2026-12-08T18:00:00-03:00",
+        "end_brazil": "2026-12-15T18:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
           "confidence": "official"
         },
         "art": {},
@@ -836,36 +806,7 @@
         }
       }
     ],
-    "max_pvp": [
-      {
-        "id": "2026-12-14-max-monday-eevee",
-        "title": "Segunda Max: Eevee Dinamax",
-        "summary": "14/12, das 6h às 21h locais: Eevee Dinamax em destaque nos Pontos de Energia.",
-        "category": "max_monday",
-        "tags": [
-          "Segunda Max",
-          "Eevee Dinamax",
-          "Global"
-        ],
-        "start_brazil": "2026-12-14T06:00:00-03:00",
-        "end_brazil": "2026-12-14T21:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      }
-    ],
+    "max_pvp": [],
     "also_happening": [
       {
         "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
@@ -916,35 +857,6 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial em inglês",
           "url": "https://pokemongo.com/news/2026_ana_blue",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-14-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 14/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
-        "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
-        ],
-        "start_brazil": "2026-12-14T00:00:00-03:00",
-        "end_brazil": "2026-12-14T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
           "confidence": "official"
         },
         "art": {},
@@ -1225,15 +1137,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 32,
+    "calendar_events_in_week": 29,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 29,
-    "events_in_weekly": 30,
+    "events_without_weekly_art": 27,
+    "events_in_weekly": 28,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-14T07:54:56.772866-03:00",
-    "current_items_filtered_at": "2026-12-14T07:54:56.755919-03:00",
+    "generated_at": "2026-12-15T05:50:40.631573-03:00",
+    "current_items_filtered_at": "2026-12-15T05:50:40.617577-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
