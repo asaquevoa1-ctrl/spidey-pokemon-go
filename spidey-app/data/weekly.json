@@ -10,132 +10,17 @@
     {
       "date": "2026-12-14",
       "weekday": "monday",
-      "items": [
-        {
-          "id": "2026-12-14-pokemon-champions-go-pass-claim",
-          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Pokémon Champions",
-            "Global"
-          ],
-          "start_brazil": "2026-12-14T20:00:00-03:00",
-          "end_brazil": "2026-12-16T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-15",
       "weekday": "tuesday",
-      "items": [
-        {
-          "id": "2026-12-14-pokemon-champions-go-pass-claim",
-          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Pokémon Champions",
-            "Global"
-          ],
-          "start_brazil": "2026-12-14T20:00:00-03:00",
-          "end_brazil": "2026-12-16T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-16",
       "weekday": "wednesday",
-      "items": [
-        {
-          "id": "2026-12-14-pokemon-champions-go-pass-claim",
-          "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Pokémon Champions",
-            "Global"
-          ],
-          "start_brazil": "2026-12-14T20:00:00-03:00",
-          "end_brazil": "2026-12-16T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-12-16-raid-hour-ho-oh",
-          "title": "Hora de Reides: Ho-Oh",
-          "summary": "16/12, das 18h às 19h locais: Ho-Oh em destaque nas Reides de cinco estrelas.",
-          "category": "raid_hour",
-          "tags": [
-            "Hora de Reides",
-            "Ho-Oh",
-            "Global"
-          ],
-          "start_brazil": "2026-12-16T18:00:00-03:00",
-          "end_brazil": "2026-12-16T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-17",
@@ -596,20 +481,20 @@
         }
       },
       {
-        "id": "2026-12-14-pokemon-champions-go-pass-claim",
-        "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
-        "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
-        "category": "go_pass_deadline",
+        "id": "2026-12-15-gbl-ultra-holiday",
+        "title": "Liga de Batalha GO: Ultra: Megaedição + Copa Festiva",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
         "tags": [
-          "Pokémon GO oficial",
-          "Pokémon Champions",
-          "Global"
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
         ],
-        "start_brazil": "2026-12-14T20:00:00-03:00",
-        "end_brazil": "2026-12-16T20:00:00-03:00",
+        "start_brazil": "2026-12-15T18:00:00-03:00",
+        "end_brazil": "2026-12-22T18:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
           "confidence": "official"
         },
         "art": {},
@@ -625,34 +510,6 @@
       }
     ],
     "raids": [
-      {
-        "id": "2026-12-16-raid-hour-ho-oh",
-        "title": "Hora de Reides: Ho-Oh",
-        "summary": "16/12, das 18h às 19h locais: Ho-Oh em destaque nas Reides de cinco estrelas.",
-        "category": "raid_hour",
-        "tags": [
-          "Hora de Reides",
-          "Ho-Oh",
-          "Global"
-        ],
-        "start_brazil": "2026-12-16T18:00:00-03:00",
-        "end_brazil": "2026-12-16T19:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "2026-12-16-raids-ho-oh",
         "title": "Reides 5★: Ho-Oh",
@@ -1018,15 +875,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 24,
+    "calendar_events_in_week": 22,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 22,
-    "events_in_weekly": 23,
+    "events_without_weekly_art": 21,
+    "events_in_weekly": 22,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-16T12:35:23.264867-03:00",
-    "current_items_filtered_at": "2026-12-16T12:35:23.249328-03:00",
+    "generated_at": "2026-12-16T20:09:43.974094-03:00",
+    "current_items_filtered_at": "2026-12-16T20:09:43.954358-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
