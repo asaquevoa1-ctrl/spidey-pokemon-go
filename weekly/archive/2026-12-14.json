@@ -596,20 +596,20 @@
         }
       },
       {
-        "id": "2026-12-08-gbl-great-mountain",
-        "title": "Liga de Batalha GO: Grande: Megaedição + Copa Montanhosa",
-        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
-        "category": "pvp",
+        "id": "2026-12-14-pokemon-champions-go-pass-claim",
+        "title": "Passe GO: Celebração de Pokémon Champions — resgate final",
+        "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 16/12 às 20h locais.",
+        "category": "go_pass_deadline",
         "tags": [
-          "PvP",
-          "Liga de Batalha GO",
-          "Destinos dos Sonhos"
+          "Pokémon GO oficial",
+          "Pokémon Champions",
+          "Global"
         ],
-        "start_brazil": "2026-12-08T18:00:00-03:00",
-        "end_brazil": "2026-12-15T18:00:00-03:00",
+        "start_brazil": "2026-12-14T20:00:00-03:00",
+        "end_brazil": "2026-12-16T20:00:00-03:00",
         "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
           "confidence": "official"
         },
         "art": {},
@@ -654,37 +654,6 @@
         }
       },
       {
-        "id": "2026-12-09-pokemon-champions-five-star-raids",
-        "title": "Celebração de Pokémon Champions — rotação de Reides 5★",
-        "summary": "De 9 a 15/12, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki e Regidrago terão aparições programadas na rotação sazonal; o anúncio não informa a distribuição individual.",
-        "category": "raid_rotation",
-        "tags": [
-          "Pokémon GO oficial",
-          "Pokémon Champions",
-          "Reides 5★",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-09",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/pokemon-champions-celebration-event-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-16-raids-ho-oh",
         "title": "Reides 5★: Ho-Oh",
         "summary": "De 16 a 22/12, Ho-Oh aparece na rotação de Reides de cinco estrelas.",
@@ -698,36 +667,6 @@
         "end_brazil": null,
         "schedule_precision": "date",
         "calendar_date": "2026-12-16",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-09-mega-gengar-raids",
-        "title": "Megarreides: Mega Gengar",
-        "summary": "De 9 a 15/12, Mega Gengar aparece na rotação de Megarreides.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Megarreides",
-          "Mega Gengar",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-09",
         "source": {
           "name": "Pokémon GO • calendário oficial de dezembro",
           "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
@@ -857,35 +796,6 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial em inglês",
           "url": "https://pokemongo.com/news/2026_ana_blue",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-15-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 15/12",
-        "summary": "Evento oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
-        "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
-        ],
-        "start_brazil": "2026-12-15T00:00:00-03:00",
-        "end_brazil": "2026-12-15T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
           "confidence": "official"
         },
         "art": {},
@@ -1137,15 +1047,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 29,
+    "calendar_events_in_week": 25,
     "events_with_weekly_art": 1,
     "events_with_premium_weekly_art": 1,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 27,
-    "events_in_weekly": 28,
+    "events_without_weekly_art": 23,
+    "events_in_weekly": 24,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-15T05:50:40.631573-03:00",
-    "current_items_filtered_at": "2026-12-15T05:50:40.617577-03:00",
+    "generated_at": "2026-12-16T01:29:01.758087-03:00",
+    "current_items_filtered_at": "2026-12-16T01:29:01.738463-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
