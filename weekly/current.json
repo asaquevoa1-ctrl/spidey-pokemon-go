@@ -309,34 +309,6 @@
         }
       },
       {
-        "id": "2026-12-minior-geminids",
-        "title": "Minior: chuva de meteoros Geminidas",
-        "summary": "Minior na Forma Meteoro aparece na natureza durante as Geminidas.",
-        "category": "evento_especial",
-        "tags": [
-          "Minior",
-          "Geminidas",
-          "Global"
-        ],
-        "start_brazil": "2026-12-11T17:00:00-03:00",
-        "end_brazil": "2026-12-16T23:59:59-03:00",
-        "source": {
-          "name": "Pokémon GO",
-          "url": "https://pokemongo.com/news/minior-meteor-showers-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "assets/events/premium/minior-geminids-20261211-16-spidey-reference-approved-v1.webp",
-          "width": 1056,
-          "height": 1320,
-          "sha256": "184849e1cb34325f91fcc8b5f37cd378fc4e67548ba795d1935071f2a201fe49",
-          "source_role": "canonical_master",
-          "kind": "approved_master",
-          "premium": true
-        }
-      },
-      {
         "id": "official-news-auto-5ea008a69ab9",
         "title": "Pokémon GO × Duolingo: Festa de Pokémon do Duo",
         "summary": "Faça ao menos uma lição por dia em sete dias diferentes no Duolingo para receber um código individual de Pesquisa Temporária no Pokémon GO. Entre na missão até 21/12, conclua-a até 29/12 e termine a pesquisa até 31/12, sempre às 23h59 locais.",
@@ -495,6 +467,34 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-18-clone-remote-raid-limit",
+        "title": "Dia de Reides Especial: Clones — limite a distância",
+        "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
+        "category": "event_bonus_window",
+        "tags": [
+          "Global",
+          "Pokémon GO oficial",
+          "Reides a Distância"
+        ],
+        "start_brazil": "2026-12-18T07:00:00-03:00",
+        "end_brazil": "2026-12-20T06:59:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
           "confidence": "official"
         },
         "art": {},
@@ -875,15 +875,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 22,
-    "events_with_weekly_art": 1,
-    "events_with_premium_weekly_art": 1,
+    "calendar_events_in_week": 21,
+    "events_with_weekly_art": 0,
+    "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
     "events_without_weekly_art": 21,
-    "events_in_weekly": 22,
+    "events_in_weekly": 21,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-16T20:09:43.974094-03:00",
-    "current_items_filtered_at": "2026-12-16T20:09:43.954358-03:00",
+    "generated_at": "2026-12-17T00:24:03.712819-03:00",
+    "current_items_filtered_at": "2026-12-17T00:24:03.693985-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
