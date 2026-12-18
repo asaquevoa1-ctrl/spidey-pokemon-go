@@ -395,35 +395,6 @@
         }
       },
       {
-        "id": "2026-12-08-pokemon-home-champions-campaign",
-        "title": "Pokémon GO → HOME → Champions — campanha vinculada",
-        "summary": "De 08/12 às 01:00 UTC a 18/12 às 14:59 UTC, Pokémon capturados no GO podem visitar o Pokémon Champions pelo HOME para liberar recompensas no Champions.",
-        "category": "crossover_campaign",
-        "tags": [
-          "Pokémon HOME oficial",
-          "Pokémon Champions",
-          "Pokémon GO",
-          "Global"
-        ],
-        "start_brazil": "2026-12-07T22:00:00-03:00",
-        "end_brazil": "2026-12-18T11:59:00-03:00",
-        "source": {
-          "name": "Pokémon HOME • anúncio oficial",
-          "url": "https://news.pokemon-home.com/en/page/879.html",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-15-gbl-ultra-holiday",
         "title": "Liga de Batalha GO: Ultra: Megaedição + Copa Festiva",
         "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
@@ -463,6 +434,35 @@
         ],
         "start_brazil": "2026-12-18T07:00:00-03:00",
         "end_brazil": "2026-12-20T06:59:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-19-clone-all-day-bonuses",
+        "title": "Dia de Reides Especial: Clones — bônus do dia",
+        "summary": "Em 19/12, da meia-noite às 23h59 locais, será possível receber até seis Passes de Reide gratuitos ao girar fotodiscos de Ginásios; o ingresso pago amplia os bônus.",
+        "category": "event_bonus_window",
+        "tags": [
+          "Global",
+          "Pokémon GO oficial",
+          "Passe de Reide",
+          "Ingresso"
+        ],
+        "start_brazil": "2026-12-19T00:00:00-03:00",
+        "end_brazil": "2026-12-19T23:59:00-03:00",
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
@@ -788,15 +788,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 18,
+    "calendar_events_in_week": 17,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 18,
-    "events_in_weekly": 18,
+    "events_without_weekly_art": 17,
+    "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-18T11:12:37.299775-03:00",
-    "current_items_filtered_at": "2026-12-18T11:12:37.280983-03:00",
+    "generated_at": "2026-12-18T16:09:01.747953-03:00",
+    "current_items_filtered_at": "2026-12-18T16:09:01.734578-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
