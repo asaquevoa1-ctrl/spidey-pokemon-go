@@ -25,36 +25,7 @@
     {
       "date": "2026-12-17",
       "weekday": "thursday",
-      "items": [
-        {
-          "id": "2026-12-17-spotlight-bergmite",
-          "title": "Hora do Holofote: Bergmite",
-          "summary": "17/12, das 18h às 19h locais: Bergmite em destaque, com 2× PE por evolução.",
-          "category": "spotlight_hour",
-          "tags": [
-            "Hora do Holofote",
-            "Bergmite",
-            "Global"
-          ],
-          "start_brazil": "2026-12-17T18:00:00-03:00",
-          "end_brazil": "2026-12-17T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-18",
@@ -846,15 +817,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 20,
+    "calendar_events_in_week": 19,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 20,
-    "events_in_weekly": 20,
+    "events_without_weekly_art": 19,
+    "events_in_weekly": 19,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-17T18:25:12.423157-03:00",
-    "current_items_filtered_at": "2026-12-17T18:25:12.403538-03:00",
+    "generated_at": "2026-12-17T21:53:20.090287-03:00",
+    "current_items_filtered_at": "2026-12-17T21:53:20.079314-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
