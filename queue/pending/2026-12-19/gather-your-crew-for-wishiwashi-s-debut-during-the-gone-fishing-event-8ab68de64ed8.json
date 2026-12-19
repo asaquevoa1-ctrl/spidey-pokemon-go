@@ -1,0 +1,21 @@
+{
+  "titulo": "📰 Gather your crew for Wishiwashi’s debut during the Gone Fishing event!",
+  "mensagem": "Gather your crew for Wishiwashi’s debut during the Gone Fishing event!\n\n🔗 https://pokemongo.com/news/gone-fishing-2027\n\n🔎 Fonte operacional: PokeMiners #miner-bot",
+  "url": "https://pokemongo.com/news/gone-fishing-2027",
+  "source_channel_url": "https://discord.com/channels/1139279003451150467/1550962794814373898/1583590721599049733",
+  "image_url": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "media_policy": "source_first",
+  "_source_id": "pokeminers-1583590721599049733",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-19T00:37:51.972836+00:00"
+}
