@@ -123,35 +123,6 @@
           }
         },
         {
-          "id": "2026-12-19-clone-raids-morning",
-          "title": "Pokémon Clone — Reides antes do Mewtwo de Armadura",
-          "summary": "Em 19/12, aproximadamente das 6h às 14h locais, Pikachu Clone estará em Reides de uma estrela, e Venusaur, Charizard e Blastoise Clone em Reides de três estrelas.",
-          "category": "raid_window",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Pokémon Clone",
-            "Reides"
-          ],
-          "start_brazil": "2026-12-19T06:00:00-03:00",
-          "end_brazil": "2026-12-19T14:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
           "id": "2026-12-19-raid-day-save-date",
           "title": "Dia de Reides Especial: Clones — Mewtwo de Armadura",
           "summary": "Em 19/12, das 14h às 17h locais, Mewtwo de Armadura estará em Reides de cinco estrelas e conhecerá Golpe Psíquico. A versão Brilhante não estará disponível.",
@@ -759,15 +730,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 16,
+    "calendar_events_in_week": 15,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 16,
-    "events_in_weekly": 16,
+    "events_without_weekly_art": 15,
+    "events_in_weekly": 15,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-19T11:26:57.311290-03:00",
-    "current_items_filtered_at": "2026-12-19T11:26:57.293067-03:00",
+    "generated_at": "2026-12-19T15:40:58.515324-03:00",
+    "current_items_filtered_at": "2026-12-19T15:40:58.503848-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
