@@ -92,35 +92,6 @@
             "kind": "missing",
             "premium": false
           }
-        },
-        {
-          "id": "2026-12-19-clone-all-day-bonuses",
-          "title": "Dia de Reides Especial: Clones — bônus do dia",
-          "summary": "Em 19/12, da meia-noite às 23h59 locais, será possível receber até seis Passes de Reide gratuitos ao girar fotodiscos de Ginásios; o ingresso pago amplia os bônus.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Passe de Reide",
-            "Ingresso"
-          ],
-          "start_brazil": "2026-12-19T00:00:00-03:00",
-          "end_brazil": "2026-12-19T23:59:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
         }
       ]
     },
@@ -316,35 +287,6 @@
         ],
         "start_brazil": "2026-12-18T07:00:00-03:00",
         "end_brazil": "2026-12-20T06:59:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-19-clone-all-day-bonuses",
-        "title": "Dia de Reides Especial: Clones — bônus do dia",
-        "summary": "Em 19/12, da meia-noite às 23h59 locais, será possível receber até seis Passes de Reide gratuitos ao girar fotodiscos de Ginásios; o ingresso pago amplia os bônus.",
-        "category": "event_bonus_window",
-        "tags": [
-          "Global",
-          "Pokémon GO oficial",
-          "Passe de Reide",
-          "Ingresso"
-        ],
-        "start_brazil": "2026-12-19T00:00:00-03:00",
-        "end_brazil": "2026-12-19T23:59:00-03:00",
         "source": {
           "name": "Pokémon GO • comunicado oficial",
           "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
@@ -641,15 +583,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 13,
+    "calendar_events_in_week": 12,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 13,
-    "events_in_weekly": 13,
+    "events_without_weekly_art": 12,
+    "events_in_weekly": 12,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-19T22:18:15.143002-03:00",
-    "current_items_filtered_at": "2026-12-19T22:18:15.130421-03:00",
+    "generated_at": "2026-12-20T03:50:58.966733-03:00",
+    "current_items_filtered_at": "2026-12-20T03:50:58.956057-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
