@@ -30,104 +30,17 @@
     {
       "date": "2026-12-18",
       "weekday": "friday",
-      "items": [
-        {
-          "id": "2026-12-18-clone-remote-raid-limit",
-          "title": "Dia de Reides Especial: Clones — limite a distância",
-          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-18T07:00:00-03:00",
-          "end_brazil": "2026-12-20T06:59:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-19",
       "weekday": "saturday",
-      "items": [
-        {
-          "id": "2026-12-18-clone-remote-raid-limit",
-          "title": "Dia de Reides Especial: Clones — limite a distância",
-          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-18T07:00:00-03:00",
-          "end_brazil": "2026-12-20T06:59:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-20",
       "weekday": "sunday",
-      "items": [
-        {
-          "id": "2026-12-18-clone-remote-raid-limit",
-          "title": "Dia de Reides Especial: Clones — limite a distância",
-          "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
-          "category": "event_bonus_window",
-          "tags": [
-            "Global",
-            "Pokémon GO oficial",
-            "Reides a Distância"
-          ],
-          "start_brazil": "2026-12-18T07:00:00-03:00",
-          "end_brazil": "2026-12-20T06:59:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial",
-            "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     }
   ],
   "sections": {
@@ -262,34 +175,6 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-18-clone-remote-raid-limit",
-        "title": "Dia de Reides Especial: Clones — limite a distância",
-        "summary": "De 18/12 às 7h a 20/12 às 6h59 em Brasília, o limite diário de Reides a Distância aumenta para 20.",
-        "category": "event_bonus_window",
-        "tags": [
-          "Global",
-          "Pokémon GO oficial",
-          "Reides a Distância"
-        ],
-        "start_brazil": "2026-12-18T07:00:00-03:00",
-        "end_brazil": "2026-12-20T06:59:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial",
-          "url": "https://pokemongo.com/pt-BR/news/clone-special-raid-day-2026",
           "confidence": "official"
         },
         "art": {},
@@ -460,35 +345,6 @@
           "kind": "missing",
           "premium": false
         }
-      },
-      {
-        "id": "2026-12-20-pikachu-indonesia-journey",
-        "title": "Pikachu’s Indonesia Journey • 20/12",
-        "summary": "Última janela oficial em toda a Indonésia, das 10h às 20h locais, com extras presenciais no Central Park Mall.",
-        "category": "regional_event",
-        "tags": [
-          "Indonésia",
-          "Jacarta",
-          "Pikachu Batik",
-          "Regional"
-        ],
-        "start_brazil": "2026-12-20T00:00:00-03:00",
-        "end_brazil": "2026-12-20T10:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO · anúncio oficial em inglês",
-          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
       }
     ]
   },
@@ -583,15 +439,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 12,
+    "calendar_events_in_week": 10,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 12,
-    "events_in_weekly": 12,
+    "events_without_weekly_art": 10,
+    "events_in_weekly": 10,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-20T03:50:58.966733-03:00",
-    "current_items_filtered_at": "2026-12-20T03:50:58.956057-03:00",
+    "generated_at": "2026-12-20T10:38:02.922960-03:00",
+    "current_items_filtered_at": "2026-12-20T10:38:02.904268-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
