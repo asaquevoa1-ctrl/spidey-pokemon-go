@@ -1,0 +1,775 @@
+{
+  "schema_version": "spidey-weekly-v1",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-27",
+  "timezone": "America/Sao_Paulo",
+  "title": "Spidey Weekly • 21/12 a 27/12",
+  "visual_standard": "spidey-weekly-premium-v1",
+  "status": "ready_for_art",
+  "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "monday",
+      "items": [
+        {
+          "id": "2026-12-21-max-monday-alolan-sandshrew",
+          "title": "Segunda Max: Sandshrew de Alola Dinamax",
+          "summary": "21/12, das 6h às 21h locais: Sandshrew de Alola Dinamax em destaque nos Pontos de Energia.",
+          "category": "max_monday",
+          "tags": [
+            "Segunda Max",
+            "Sandshrew de Alola Dinamax",
+            "Global"
+          ],
+          "start_brazil": "2026-12-21T06:00:00-03:00",
+          "end_brazil": "2026-12-21T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "tuesday",
+      "items": []
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "wednesday",
+      "items": [
+        {
+          "id": "2026-12-23-raid-hour-lugia",
+          "title": "Hora de Reides: Lugia",
+          "summary": "23/12, das 18h às 19h locais: Lugia em destaque nas Reides de cinco estrelas.",
+          "category": "raid_hour",
+          "tags": [
+            "Hora de Reides",
+            "Lugia",
+            "Global"
+          ],
+          "start_brazil": "2026-12-23T18:00:00-03:00",
+          "end_brazil": "2026-12-23T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "thursday",
+      "items": [
+        {
+          "id": "2026-12-24-spotlight-delibird",
+          "title": "Hora do Holofote: Delibird",
+          "summary": "24/12, das 18h às 19h locais: Delibird em destaque, com 2× PE por captura.",
+          "category": "spotlight_hour",
+          "tags": [
+            "Hora do Holofote",
+            "Delibird",
+            "Global"
+          ],
+          "start_brazil": "2026-12-24T18:00:00-03:00",
+          "end_brazil": "2026-12-24T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "friday",
+      "items": []
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "saturday",
+      "items": [
+        {
+          "id": "2026-12-26-hatch-day-save-date",
+          "title": "Dia de Chocar",
+          "summary": "Data oficial confirmada para Dia de Chocar. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
+          "category": "hatch_day",
+          "tags": [
+            "Global",
+            "Data confirmada",
+            "Próxima Temporada"
+          ],
+          "start_brazil": null,
+          "end_brazil": null,
+          "schedule_precision": "date",
+          "calendar_date": "2026-12-26",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "sunday",
+      "items": []
+    }
+  ],
+  "sections": {
+    "featured": [
+      {
+        "id": "2026-12-26-hatch-day-save-date",
+        "title": "Dia de Chocar",
+        "summary": "Data oficial confirmada para Dia de Chocar. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
+        "category": "hatch_day",
+        "tags": [
+          "Global",
+          "Data confirmada",
+          "Próxima Temporada"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-26",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "official-news-auto-5ea008a69ab9",
+        "title": "Pokémon GO × Duolingo: Festa de Pokémon do Duo",
+        "summary": "Faça ao menos uma lição por dia em sete dias diferentes no Duolingo para receber um código individual de Pesquisa Temporária no Pokémon GO. Entre na missão até 21/12, conclua-a até 29/12 e termine a pesquisa até 31/12, sempre às 23h59 locais.",
+        "category": "timed_research",
+        "tags": [
+          "Novidade",
+          "Pokémon GO oficial",
+          "Duolingo",
+          "Pesquisa Temporária",
+          "Fundo Especial",
+          "Tag de idioma"
+        ],
+        "start_brazil": "2026-11-16T22:00:00-03:00",
+        "end_brazil": "2026-12-31T23:59:59-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/duolingo-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-15-choose-your-path",
+        "title": "Escolha Seu Caminho — dezembro",
+        "summary": "Pesquisa Temporária com escolha entre Explorar, Capturar ou Batalhar; a escolha define tarefas e bônus da semana.",
+        "category": "timed_research",
+        "tags": [
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global"
+        ],
+        "start_brazil": "2026-12-15T10:00:00-03:00",
+        "end_brazil": "2026-12-21T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/choose-your-path-daydream-destinations-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-go-pass-kyurem",
+        "title": "Passe GO: dezembro — Kyurem e Incubadora Temporária",
+        "summary": "De 01/12 às 10h a 05/01 às 10h locais: Passe gratuito com encontro de Kyurem e Passe Deluxe pago com Incubadora Temporária e recompensas extras.",
+        "category": "go_pass",
+        "tags": [
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global"
+        ],
+        "start_brazil": "2026-12-01T10:00:00-03:00",
+        "end_brazil": "2027-01-05T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-pass-december-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-daydream-destinations-season",
+        "title": "Temporada Destinos dos Sonhos",
+        "summary": "De 01/12/2026 às 10h a 01/03/2027 às 10h locais: temporada com GO Tour Alola, Mega Froslass, Mega Drampa e novas rotações Dinamax/Gigamax.",
+        "category": "season",
+        "tags": [
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global"
+        ],
+        "start_brazil": "2026-12-01T10:00:00-03:00",
+        "end_brazil": "2027-03-01T10:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • página oficial da temporada",
+          "url": "https://pokemongo.com/seasons/daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-15-gbl-ultra-holiday",
+        "title": "Liga de Batalha GO: Ultra: Megaedição + Copa Festiva",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
+        "tags": [
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
+        ],
+        "start_brazil": "2026-12-15T18:00:00-03:00",
+        "end_brazil": "2026-12-22T18:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-22-winter-holiday",
+        "title": "Festas de fim de ano 2026",
+        "summary": "De 22/12 às 10h a 28/12 às 20h locais: estreias com trajes festivos, Rolycoly Brilhante, Super Nível Máximo de Mega Glalie, encontros, reides, pesquisas e Passe GO.",
+        "category": "event",
+        "tags": [
+          "Pokémon GO oficial",
+          "Destinos dos Sonhos",
+          "Global",
+          "Passe GO"
+        ],
+        "start_brazil": "2026-12-22T10:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial em português",
+          "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-22-gbl-master-holiday",
+        "title": "Liga de Batalha GO: Mestra: Megaedição + Copa Festiva",
+        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
+        "category": "pvp",
+        "tags": [
+          "PvP",
+          "Liga de Batalha GO",
+          "Destinos dos Sonhos"
+        ],
+        "start_brazil": "2026-12-22T18:00:00-03:00",
+        "end_brazil": "2026-12-29T18:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial",
+          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ],
+    "raids": [
+      {
+        "id": "2026-12-23-raid-hour-lugia",
+        "title": "Hora de Reides: Lugia",
+        "summary": "23/12, das 18h às 19h locais: Lugia em destaque nas Reides de cinco estrelas.",
+        "category": "raid_hour",
+        "tags": [
+          "Hora de Reides",
+          "Lugia",
+          "Global"
+        ],
+        "start_brazil": "2026-12-23T18:00:00-03:00",
+        "end_brazil": "2026-12-23T19:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-16-raids-ho-oh",
+        "title": "Reides 5★: Ho-Oh",
+        "summary": "De 16 a 22/12, Ho-Oh aparece na rotação de Reides de cinco estrelas.",
+        "category": "raid_rotation",
+        "tags": [
+          "Reides 5★",
+          "Ho-Oh",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-16",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-23-raids-lugia",
+        "title": "Reides 5★: Lugia",
+        "summary": "De 23 a 29/12, Lugia aparece na rotação de Reides de cinco estrelas.",
+        "category": "raid_rotation",
+        "tags": [
+          "Reides 5★",
+          "Lugia",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-23",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-16-mega-skarmory-raids",
+        "title": "Megarreides: Mega Skarmory",
+        "summary": "De 16 a 22/12, Mega Skarmory aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
+        "tags": [
+          "Megarreides",
+          "Mega Skarmory",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-16",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-23-mega-glalie-raids",
+        "title": "Megarreides: Mega Glalie",
+        "summary": "De 23 a 29/12, Mega Glalie aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
+        "tags": [
+          "Megarreides",
+          "Mega Glalie",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-23",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-shadow-dialga-raids",
+        "title": "Reides Sombrosas: Dialga Sombroso",
+        "summary": "De 2/12 a 5/1, Dialga Sombroso aparece nas Reides Sombrosas de fim de semana, segundo calendários comunitários; a presença na temporada é oficial.",
+        "category": "shadow_raids",
+        "tags": [
+          "Reides Sombrosas",
+          "Dialga Sombroso",
+          "Comunidade",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-02",
+        "source": {
+          "name": "Pokémon GO Hub • calendário comunitário de dezembro",
+          "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
+          "confidence": "verified_community"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ],
+    "max_pvp": [
+      {
+        "id": "2026-12-21-max-monday-alolan-sandshrew",
+        "title": "Segunda Max: Sandshrew de Alola Dinamax",
+        "summary": "21/12, das 6h às 21h locais: Sandshrew de Alola Dinamax em destaque nos Pontos de Energia.",
+        "category": "max_monday",
+        "tags": [
+          "Segunda Max",
+          "Sandshrew de Alola Dinamax",
+          "Global"
+        ],
+        "start_brazil": "2026-12-21T06:00:00-03:00",
+        "end_brazil": "2026-12-21T21:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ],
+    "also_happening": [
+      {
+        "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
+        "title": "Pikachu’s Indonesia Journey • Pesquisa Temporária",
+        "summary": "Pesquisa disponível na Indonésia até 03/01/2027 às 23h59 locais, com encontros de Kanto, Pikachu de camisa batik, Meltan, PE e Passe de Batalha Premium.",
+        "category": "timed_research",
+        "tags": [
+          "Indonésia",
+          "Pesquisa Temporária",
+          "Pikachu Batik",
+          "Meltan",
+          "Regional"
+        ],
+        "start_brazil": "2026-12-10T00:00:00-03:00",
+        "end_brazil": "2027-01-03T13:59:00-03:00",
+        "source": {
+          "name": "Pokémon GO · anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-ana-pokemon-jet-blue",
+        "title": "ANA × Pokémon GO: Pokémon Jet Azul",
+        "summary": "Squirtle aparece em Reides especiais de sete aeroportos japoneses com Fundo de Localização do Pokémon Jet Azul; a terceira fase também oferece uma Pesquisa Temporária válida por três dias após o recebimento.",
+        "category": "regional_event",
+        "tags": [
+          "ANA",
+          "Pokémon Jet",
+          "Azul",
+          "Japão",
+          "Squirtle",
+          "Reides especiais",
+          "Fundo de Localização"
+        ],
+        "start_brazil": "2026-12-11T01:00:00-03:00",
+        "end_brazil": "2027-08-31T08:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • anúncio oficial em inglês",
+          "url": "https://pokemongo.com/news/2026_ana_blue",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ]
+  },
+  "stamps": [
+    {
+      "id": "pokexciting-singapore-changi-jewel-five-stamps-2026",
+      "title": "PokéXciting! Singapura · 5 selos",
+      "summary": "Cinco selos locais no Aeroporto de Changi e no Jewel. Coordenadas compartilhadas pela comunidade, ainda não verificadas como PokéStops exatas.",
+      "stamp_count": 5,
+      "source": {
+        "name": "Pokémon GO • PokéXciting! Singapore",
+        "url": "https://pokemongo.com/news/event-singapore-30th-anniversary-2026",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "2026-dia-de-muertos-reforma-stamp-guide",
+      "title": "Día de Muertos • Caça aos Selos no Paseo de la Reforma",
+      "summary": "Día de Muertos no Paseo de la Reforma: de 31/10 a 05/11, use as seis referências do mapa para encontrar os selos no jogo e buscar Duskull com coroa de cempasúchil e Fundo de Localização.",
+      "stamp_count": 0,
+      "source": {
+        "name": "Pokémon GO • anúncio oficial Día de Muertos",
+        "url": "https://pokemongo.com/es-MX/news/dia-de-muertos-2026",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "2026-lego-pikachu-europa",
+      "title": "LEGO × Pikachu · Europa",
+      "summary": "Coordenadas comunitárias de pontos LEGO × Pokémon GO, organizadas por continente. O jogo mostra encerramento em 3 de fevereiro de 2027. Pontos não verificados individualmente.",
+      "stamp_count": 74,
+      "source": {
+        "name": "Comunidade Pokémon GO • lista de coordenadas LEGO",
+        "url": "https://www.reddit.com/r/PokemonGoSpoofing/comments/1ve2nlr/lego_x_pokemon_event/",
+        "confidence": "community"
+      }
+    },
+    {
+      "id": "2026-lego-pikachu-austrália",
+      "title": "LEGO × Pikachu · Oceania · Austrália",
+      "summary": "Coordenadas comunitárias de pontos LEGO × Pokémon GO, organizadas por continente. O jogo mostra encerramento em 3 de fevereiro de 2027. Pontos não verificados individualmente.",
+      "stamp_count": 21,
+      "source": {
+        "name": "Comunidade Pokémon GO • lista de coordenadas LEGO",
+        "url": "https://www.reddit.com/r/PokemonGoSpoofing/comments/1ve2nlr/lego_x_pokemon_event/",
+        "confidence": "community"
+      }
+    },
+    {
+      "id": "2026-lego-pikachu-estados-unidos",
+      "title": "LEGO × Pikachu · América do Norte · Estados Unidos",
+      "summary": "Coordenadas comunitárias de pontos LEGO × Pokémon GO, organizadas por continente. O jogo mostra encerramento em 3 de fevereiro de 2027. Pontos não verificados individualmente.",
+      "stamp_count": 117,
+      "source": {
+        "name": "Comunidade Pokémon GO • lista de coordenadas LEGO",
+        "url": "https://www.reddit.com/r/PokemonGoSpoofing/comments/1ve2nlr/lego_x_pokemon_event/",
+        "confidence": "community"
+      }
+    },
+    {
+      "id": "2026-go-wild-area-sendai-stamp-rally",
+      "title": "Área Selvagem GO 2026 · 7 selos de Sendai",
+      "summary": "A Caça aos Selos oficial reúne sete Poképaradas em Sendai, visitáveis em qualquer ordem somente no dia principal do ingresso.",
+      "stamp_count": 7,
+      "source": {
+        "name": "Pokémon GO • esclarecimento oficial das Caças aos Selos",
+        "url": "https://pokemongo.com/en/news/go-wild-area-stamp-rally-details-2026",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "2026-go-wild-area-mexico-city-stamp-rally",
+      "title": "Área Selvagem GO 2026 · 7 selos da Cidade do México",
+      "summary": "O circuito oficial passa por sete lugares da Cidade do México. Confira onde ficam os pontos, planeje a visita e marque seus selos sem confundir referências de locais com Poképaradas.",
+      "stamp_count": 7,
+      "source": {
+        "name": "Pokémon GO • Área Selvagem — gameplay oficial",
+        "url": "https://pokemongo.com/gowildarea/mexico-city/gameplay",
+        "confidence": "official"
+      }
+    },
+    {
+      "id": "pokexciting-cross-region-2026",
+      "title": "PokéXciting! Cross-Region GO Stamp Rally",
+      "summary": "Rally regional oficial com cinco selos PokéXciting! distribuídos por cidades da Ásia-Pacífico.",
+      "stamp_count": 5,
+      "source": {
+        "name": "Pokémon GO",
+        "url": "https://pokemongo.com/en/news/event-apac-stamp-rally-2026",
+        "confidence": "official"
+      }
+    }
+  ],
+  "meta": {
+    "calendar_events_in_week": 20,
+    "events_with_weekly_art": 0,
+    "events_with_premium_weekly_art": 0,
+    "events_with_official_weekly_art": 0,
+    "events_without_weekly_art": 18,
+    "events_in_weekly": 18,
+    "events_with_generated_weekly_art": 0,
+    "generated_at": "2026-12-21T06:27:12.011175-03:00",
+    "current_items_filtered_at": "2026-12-21T06:27:11.991958-03:00",
+    "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
+  }
+}
