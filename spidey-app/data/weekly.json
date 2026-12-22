@@ -252,34 +252,6 @@
         }
       },
       {
-        "id": "2026-12-15-gbl-ultra-holiday",
-        "title": "Liga de Batalha GO: Ultra: Megaedição + Copa Festiva",
-        "summary": "Rotação oficial da Liga de Batalha GO: Destinos dos Sonhos.",
-        "category": "pvp",
-        "tags": [
-          "PvP",
-          "Liga de Batalha GO",
-          "Destinos dos Sonhos"
-        ],
-        "start_brazil": "2026-12-15T18:00:00-03:00",
-        "end_brazil": "2026-12-22T18:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-22-winter-holiday",
         "title": "Festas de fim de ano 2026",
         "summary": "De 22/12 às 10h a 28/12 às 20h locais: estreias com trajes festivos, Rolycoly Brilhante, Super Nível Máximo de Mega Glalie, encontros, reides, pesquisas e Passe GO.",
@@ -348,6 +320,35 @@
           "Global"
         ],
         "start_brazil": "2026-12-25T10:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial em português",
+          "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-26-winter-holiday-unlimited-go-points",
+        "title": "Passe GO: Festas de fim de ano — Pontos GO sem limite diário",
+        "summary": "De 26/12 à 0h até 28/12 às 20h locais, não haverá limite diário para ganhar Pontos GO no Passe GO do evento.",
+        "category": "go_pass_window",
+        "tags": [
+          "Pokémon GO oficial",
+          "Festas de fim de ano",
+          "Passe GO",
+          "Global"
+        ],
+        "start_brazil": "2026-12-26T00:00:00-03:00",
         "end_brazil": "2026-12-28T20:00:00-03:00",
         "source": {
           "name": "Pokémon GO • comunicado oficial em português",
@@ -704,15 +705,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 18,
+    "calendar_events_in_week": 17,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
     "events_without_weekly_art": 17,
     "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-22T14:03:08.083125-03:00",
-    "current_items_filtered_at": "2026-12-22T14:03:08.063925-03:00",
+    "generated_at": "2026-12-22T19:16:11.304565-03:00",
+    "current_items_filtered_at": "2026-12-22T19:16:11.293147-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
