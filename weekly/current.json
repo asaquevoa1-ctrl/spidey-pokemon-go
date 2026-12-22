@@ -10,36 +10,7 @@
     {
       "date": "2026-12-21",
       "weekday": "monday",
-      "items": [
-        {
-          "id": "2026-12-21-max-monday-alolan-sandshrew",
-          "title": "Segunda Max: Sandshrew de Alola Dinamax",
-          "summary": "21/12, das 6h às 21h locais: Sandshrew de Alola Dinamax em destaque nos Pontos de Energia.",
-          "category": "max_monday",
-          "tags": [
-            "Segunda Max",
-            "Sandshrew de Alola Dinamax",
-            "Global"
-          ],
-          "start_brazil": "2026-12-21T06:00:00-03:00",
-          "end_brazil": "2026-12-21T21:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-22",
@@ -225,34 +196,6 @@
         }
       },
       {
-        "id": "2026-12-15-choose-your-path",
-        "title": "Escolha Seu Caminho — dezembro",
-        "summary": "Pesquisa Temporária com escolha entre Explorar, Capturar ou Batalhar; a escolha define tarefas e bônus da semana.",
-        "category": "timed_research",
-        "tags": [
-          "Pokémon GO oficial",
-          "Destinos dos Sonhos",
-          "Global"
-        ],
-        "start_brazil": "2026-12-15T10:00:00-03:00",
-        "end_brazil": "2026-12-21T20:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • anúncio oficial",
-          "url": "https://pokemongo.com/pt-BR/news/choose-your-path-daydream-destinations-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-go-pass-kyurem",
         "title": "Passe GO: dezembro — Kyurem e Incubadora Temporária",
         "summary": "De 01/12 às 10h a 05/01 às 10h locais: Passe gratuito com encontro de Kyurem e Passe Deluxe pago com Incubadora Temporária e recompensas extras.",
@@ -380,6 +323,35 @@
         "source": {
           "name": "Pokémon GO • anúncio oficial",
           "url": "https://pokemongo.com/pt-BR/news/go-battle-league-daydream-destinations",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-25-winter-holiday-additional-go-pass-tasks",
+        "title": "Passe GO: Festas de fim de ano — tarefas adicionais",
+        "summary": "De 25/12 às 10h até o fim do evento, tarefas adicionais do Passe GO ficam disponíveis; o anúncio não revelou as tarefas ou recompensas individuais.",
+        "category": "go_pass_window",
+        "tags": [
+          "Pokémon GO oficial",
+          "Festas de fim de ano",
+          "Passe GO",
+          "Global"
+        ],
+        "start_brazil": "2026-12-25T10:00:00-03:00",
+        "end_brazil": "2026-12-28T20:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial em português",
+          "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
           "confidence": "official"
         },
         "art": {},
@@ -575,36 +547,7 @@
         }
       }
     ],
-    "max_pvp": [
-      {
-        "id": "2026-12-21-max-monday-alolan-sandshrew",
-        "title": "Segunda Max: Sandshrew de Alola Dinamax",
-        "summary": "21/12, das 6h às 21h locais: Sandshrew de Alola Dinamax em destaque nos Pontos de Energia.",
-        "category": "max_monday",
-        "tags": [
-          "Segunda Max",
-          "Sandshrew de Alola Dinamax",
-          "Global"
-        ],
-        "start_brazil": "2026-12-21T06:00:00-03:00",
-        "end_brazil": "2026-12-21T21:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      }
-    ],
+    "max_pvp": [],
     "also_happening": [
       {
         "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
@@ -761,15 +704,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 20,
+    "calendar_events_in_week": 18,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 18,
-    "events_in_weekly": 18,
+    "events_without_weekly_art": 17,
+    "events_in_weekly": 17,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-21T16:20:27.619459-03:00",
-    "current_items_filtered_at": "2026-12-21T16:20:27.606288-03:00",
+    "generated_at": "2026-12-21T22:43:05.826595-03:00",
+    "current_items_filtered_at": "2026-12-21T22:43:05.809373-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
