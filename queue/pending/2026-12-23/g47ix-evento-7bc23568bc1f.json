@@ -1,0 +1,19 @@
+{
+  "titulo": "📅 G47IX • EVENTO",
+  "mensagem": "🎄 Pokémon Spotlight Hour: Delibird!\n(it was announced as regular but it might be costumed version)\n⭐ Bonus: 2× Catch XP\n💫 500 Stardust per catch!\n\n✨ Shiny available, but not boosted.\n\n#PokemonGO\n\n📌 Fonte: G47IX",
+  "url": "https://x.com/g47ix/status/2135758590174724281",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "g47ix-2135758590174724281",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-23T17:16:13.017294+00:00"
+}
