@@ -20,36 +20,7 @@
     {
       "date": "2026-12-23",
       "weekday": "wednesday",
-      "items": [
-        {
-          "id": "2026-12-23-raid-hour-lugia",
-          "title": "Hora de Reides: Lugia",
-          "summary": "23/12, das 18h às 19h locais: Lugia em destaque nas Reides de cinco estrelas.",
-          "category": "raid_hour",
-          "tags": [
-            "Hora de Reides",
-            "Lugia",
-            "Global"
-          ],
-          "start_brazil": "2026-12-23T18:00:00-03:00",
-          "end_brazil": "2026-12-23T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-24",
@@ -369,34 +340,6 @@
     ],
     "raids": [
       {
-        "id": "2026-12-23-raid-hour-lugia",
-        "title": "Hora de Reides: Lugia",
-        "summary": "23/12, das 18h às 19h locais: Lugia em destaque nas Reides de cinco estrelas.",
-        "category": "raid_hour",
-        "tags": [
-          "Hora de Reides",
-          "Lugia",
-          "Global"
-        ],
-        "start_brazil": "2026-12-23T18:00:00-03:00",
-        "end_brazil": "2026-12-23T19:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-23-raids-lugia",
         "title": "Reides 5★: Lugia",
         "summary": "De 23 a 29/12, Lugia aparece na rotação de Reides de cinco estrelas.",
@@ -645,15 +588,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 15,
+    "calendar_events_in_week": 14,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 15,
-    "events_in_weekly": 15,
+    "events_without_weekly_art": 14,
+    "events_in_weekly": 14,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-23T15:02:59.121157-03:00",
-    "current_items_filtered_at": "2026-12-23T15:02:59.102523-03:00",
+    "generated_at": "2026-12-23T20:22:09.848173-03:00",
+    "current_items_filtered_at": "2026-12-23T20:22:09.835350-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
