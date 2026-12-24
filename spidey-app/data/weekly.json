@@ -25,36 +25,7 @@
     {
       "date": "2026-12-24",
       "weekday": "thursday",
-      "items": [
-        {
-          "id": "2026-12-24-spotlight-delibird",
-          "title": "Hora do Holofote: Delibird",
-          "summary": "24/12, das 18h às 19h locais: Delibird em destaque, com 2× PE por captura.",
-          "category": "spotlight_hour",
-          "tags": [
-            "Hora do Holofote",
-            "Delibird",
-            "Global"
-          ],
-          "start_brazil": "2026-12-24T18:00:00-03:00",
-          "end_brazil": "2026-12-24T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-25",
@@ -588,15 +559,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 14,
+    "calendar_events_in_week": 13,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 14,
-    "events_in_weekly": 14,
+    "events_without_weekly_art": 13,
+    "events_in_weekly": 13,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-24T16:04:32.024921-03:00",
-    "current_items_filtered_at": "2026-12-24T16:04:32.010153-03:00",
+    "generated_at": "2026-12-24T20:40:04.235842-03:00",
+    "current_items_filtered_at": "2026-12-24T20:40:04.220669-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
