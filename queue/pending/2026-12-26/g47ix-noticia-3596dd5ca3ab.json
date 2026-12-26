@@ -1,0 +1,19 @@
+{
+  "titulo": "📰 G47IX • NOTÍCIA",
+  "mensagem": "🔒 Pokémon GO is testing a new Privacy Mode!\n\nA new option in Advanced Settings lets you temporarily hide your Pokémon's catch location for 8 hours.\n\n📍 Catch location and Poké Ball details are also being moved back near the top of the Pokémon details screen.\n\n⚠️ The feature isn't available to all Trainers yet, and catch locations may still be visible through Appraisal.\n\n#PokemonGO\n\n📌 Fonte: G47IX",
+  "url": "https://x.com/g47ix/status/2136067916822937715",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "g47ix-2136067916822937715",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-26T01:47:14.934149+00:00"
+}
