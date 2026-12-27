@@ -35,38 +35,7 @@
     {
       "date": "2026-12-26",
       "weekday": "saturday",
-      "items": [
-        {
-          "id": "2026-12-26-hatch-day-save-date",
-          "title": "Dia de Chocar",
-          "summary": "Data oficial confirmada para Dia de Chocar. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
-          "category": "hatch_day",
-          "tags": [
-            "Global",
-            "Data confirmada",
-            "Próxima Temporada"
-          ],
-          "start_brazil": null,
-          "end_brazil": null,
-          "schedule_precision": "date",
-          "calendar_date": "2026-12-26",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-27",
@@ -76,36 +45,6 @@
   ],
   "sections": {
     "featured": [
-      {
-        "id": "2026-12-26-hatch-day-save-date",
-        "title": "Dia de Chocar",
-        "summary": "Data oficial confirmada para Dia de Chocar. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
-        "category": "hatch_day",
-        "tags": [
-          "Global",
-          "Data confirmada",
-          "Próxima Temporada"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-26",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "official-news-auto-5ea008a69ab9",
         "title": "Pokémon GO × Duolingo: Festa de Pokémon do Duo",
@@ -559,15 +498,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 13,
+    "calendar_events_in_week": 12,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 13,
-    "events_in_weekly": 13,
+    "events_without_weekly_art": 12,
+    "events_in_weekly": 12,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-26T20:52:19.851717-03:00",
-    "current_items_filtered_at": "2026-12-26T20:52:19.834777-03:00",
+    "generated_at": "2026-12-27T03:16:12.323724-03:00",
+    "current_items_filtered_at": "2026-12-27T03:16:12.308433-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
