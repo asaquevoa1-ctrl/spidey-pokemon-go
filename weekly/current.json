@@ -1,50 +1,287 @@
 {
   "schema_version": "spidey-weekly-v1",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
   "timezone": "America/Sao_Paulo",
-  "title": "Spidey Weekly • 21/12 a 27/12",
+  "title": "Spidey Weekly • 28/12 a 03/01",
   "visual_standard": "spidey-weekly-premium-v1",
   "status": "ready_for_art",
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "weekday": "monday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-28-max-monday-magikarp",
+          "title": "Segunda Max: Magikarp Dinamax",
+          "summary": "28/12, das 6h às 21h locais: Magikarp Dinamax em destaque nos Pontos de Energia.",
+          "category": "max_monday",
+          "tags": [
+            "Segunda Max",
+            "Magikarp Dinamax",
+            "Global"
+          ],
+          "start_brazil": "2026-12-28T06:00:00-03:00",
+          "end_brazil": "2026-12-28T21:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-28-winter-holiday-claim-window",
+          "title": "Passe GO: Festas de fim de ano — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Festas de fim de ano",
+            "Passe GO",
+            "Global"
+          ],
+          "start_brazil": "2026-12-28T20:00:00-03:00",
+          "end_brazil": "2026-12-30T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial em português",
+            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "weekday": "tuesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-28-winter-holiday-claim-window",
+          "title": "Passe GO: Festas de fim de ano — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Festas de fim de ano",
+            "Passe GO",
+            "Global"
+          ],
+          "start_brazil": "2026-12-28T20:00:00-03:00",
+          "end_brazil": "2026-12-30T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial em português",
+            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-30",
       "weekday": "wednesday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-28-winter-holiday-claim-window",
+          "title": "Passe GO: Festas de fim de ano — resgate final",
+          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
+          "category": "go_pass_deadline",
+          "tags": [
+            "Pokémon GO oficial",
+            "Festas de fim de ano",
+            "Passe GO",
+            "Global"
+          ],
+          "start_brazil": "2026-12-28T20:00:00-03:00",
+          "end_brazil": "2026-12-30T20:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial em português",
+            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        },
+        {
+          "id": "2026-12-30-raid-hour-therian-trio",
+          "title": "Hora de Reides: Tornadus, Thundurus e Landorus (Forma Therian)",
+          "summary": "30/12, das 18h às 19h locais: Tornadus, Thundurus e Landorus em suas Formas Therian estarão em destaque.",
+          "category": "raid_hour",
+          "tags": [
+            "Hora de Reides",
+            "Forma Therian",
+            "Global"
+          ],
+          "start_brazil": "2026-12-30T18:00:00-03:00",
+          "end_brazil": "2026-12-30T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "weekday": "thursday",
-      "items": []
+      "items": [
+        {
+          "id": "2026-12-31-spotlight-plusle-minun",
+          "title": "Hora do Holofote: Plusle e Minun",
+          "summary": "31/12, das 18h às 19h locais: Plusle e Minun em destaque, com 2× Doces por captura.",
+          "category": "spotlight_hour",
+          "tags": [
+            "Hora do Holofote",
+            "Plusle",
+            "Minun",
+            "Global"
+          ],
+          "start_brazil": "2026-12-31T18:00:00-03:00",
+          "end_brazil": "2026-12-31T19:00:00-03:00",
+          "source": {
+            "name": "Pokémon GO • calendário oficial de dezembro",
+            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "weekday": "friday",
       "items": []
     },
     {
-      "date": "2026-12-26",
+      "date": "2027-01-02",
       "weekday": "saturday",
-      "items": []
+      "items": [
+        {
+          "id": "2027-01-02-community-day-classic-save-date",
+          "title": "Dia Comunitário Clássico",
+          "summary": "Data oficial confirmada para Dia Comunitário Clássico. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
+          "category": "community_day",
+          "tags": [
+            "Global",
+            "Data confirmada",
+            "Próxima Temporada"
+          ],
+          "start_brazil": null,
+          "end_brazil": null,
+          "schedule_precision": "date",
+          "calendar_date": "2027-01-02",
+          "source": {
+            "name": "Pokémon GO • comunicado oficial",
+            "url": "https://pokemongo.com/pt-BR/news/save-the-date-s25",
+            "confidence": "official"
+          },
+          "art": {},
+          "weekly_art": {
+            "url": "",
+            "width": 0,
+            "height": 0,
+            "sha256": "",
+            "source_role": "missing",
+            "kind": "missing",
+            "premium": false
+          }
+        }
+      ]
     },
     {
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "weekday": "sunday",
       "items": []
     }
   ],
   "sections": {
     "featured": [
+      {
+        "id": "2027-01-02-community-day-classic-save-date",
+        "title": "Dia Comunitário Clássico",
+        "summary": "Data oficial confirmada para Dia Comunitário Clássico. Horário, Pokémon, bônus e demais detalhes ainda não foram anunciados.",
+        "category": "community_day",
+        "tags": [
+          "Global",
+          "Data confirmada",
+          "Próxima Temporada"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2027-01-02",
+        "source": {
+          "name": "Pokémon GO • comunicado oficial",
+          "url": "https://pokemongo.com/pt-BR/news/save-the-date-s25",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
       {
         "id": "official-news-auto-5ea008a69ab9",
         "title": "Pokémon GO × Duolingo: Festa de Pokémon do Duo",
@@ -250,6 +487,34 @@
     ],
     "raids": [
       {
+        "id": "2026-12-30-raid-hour-therian-trio",
+        "title": "Hora de Reides: Tornadus, Thundurus e Landorus (Forma Therian)",
+        "summary": "30/12, das 18h às 19h locais: Tornadus, Thundurus e Landorus em suas Formas Therian estarão em destaque.",
+        "category": "raid_hour",
+        "tags": [
+          "Hora de Reides",
+          "Forma Therian",
+          "Global"
+        ],
+        "start_brazil": "2026-12-30T18:00:00-03:00",
+        "end_brazil": "2026-12-30T19:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
         "id": "2026-12-23-raids-lugia",
         "title": "Reides 5★: Lugia",
         "summary": "De 23 a 29/12, Lugia aparece na rotação de Reides de cinco estrelas.",
@@ -280,6 +545,36 @@
         }
       },
       {
+        "id": "2026-12-30-raids-therian-trio",
+        "title": "Reides 5★: Tornadus, Thundurus e Landorus (Forma Therian)",
+        "summary": "De 30/12 a 05/01, Tornadus, Thundurus e Landorus em suas Formas Therian aparecem nas Reides de cinco estrelas.",
+        "category": "raid_rotation",
+        "tags": [
+          "Reides 5★",
+          "Forma Therian",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-30",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
         "id": "2026-12-23-mega-glalie-raids",
         "title": "Megarreides: Mega Glalie",
         "summary": "De 23 a 29/12, Mega Glalie aparece na rotação de Megarreides.",
@@ -293,6 +588,36 @@
         "end_brazil": null,
         "schedule_precision": "date",
         "calendar_date": "2026-12-23",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      },
+      {
+        "id": "2026-12-30-mega-falinks-raids",
+        "title": "Megarreides: Mega Falinks",
+        "summary": "De 30/12 a 05/01, Mega Falinks aparece na rotação de Megarreides.",
+        "category": "mega_raid_rotation",
+        "tags": [
+          "Megarreides",
+          "Mega Falinks",
+          "Global"
+        ],
+        "start_brazil": null,
+        "end_brazil": null,
+        "schedule_precision": "date",
+        "calendar_date": "2026-12-30",
         "source": {
           "name": "Pokémon GO • calendário oficial de dezembro",
           "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
@@ -341,7 +666,36 @@
         }
       }
     ],
-    "max_pvp": [],
+    "max_pvp": [
+      {
+        "id": "2026-12-28-max-monday-magikarp",
+        "title": "Segunda Max: Magikarp Dinamax",
+        "summary": "28/12, das 6h às 21h locais: Magikarp Dinamax em destaque nos Pontos de Energia.",
+        "category": "max_monday",
+        "tags": [
+          "Segunda Max",
+          "Magikarp Dinamax",
+          "Global"
+        ],
+        "start_brazil": "2026-12-28T06:00:00-03:00",
+        "end_brazil": "2026-12-28T21:00:00-03:00",
+        "source": {
+          "name": "Pokémon GO • calendário oficial de dezembro",
+          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
+          "confidence": "official"
+        },
+        "art": {},
+        "weekly_art": {
+          "url": "",
+          "width": 0,
+          "height": 0,
+          "sha256": "",
+          "source_role": "missing",
+          "kind": "missing",
+          "premium": false
+        }
+      }
+    ],
     "also_happening": [
       {
         "id": "2026-12-10-pikachu-indonesia-journey-timed-research",
@@ -498,15 +852,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 12,
+    "calendar_events_in_week": 21,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 12,
-    "events_in_weekly": 12,
+    "events_without_weekly_art": 19,
+    "events_in_weekly": 19,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-27T20:06:01.647577-03:00",
-    "current_items_filtered_at": "2026-12-27T20:06:01.629358-03:00",
+    "generated_at": "2026-12-28T00:03:53.612220-03:00",
+    "current_items_filtered_at": "2026-12-28T00:03:53.597413-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
