@@ -459,36 +459,6 @@
         }
       },
       {
-        "id": "2026-12-23-raids-lugia",
-        "title": "Reides 5★: Lugia",
-        "summary": "De 23 a 29/12, Lugia aparece na rotação de Reides de cinco estrelas.",
-        "category": "raid_rotation",
-        "tags": [
-          "Reides 5★",
-          "Lugia",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-23",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-30-raids-therian-trio",
         "title": "Reides 5★: Tornadus, Thundurus e Landorus (Forma Therian)",
         "summary": "De 30/12 a 05/01, Tornadus, Thundurus e Landorus em suas Formas Therian aparecem nas Reides de cinco estrelas.",
@@ -502,36 +472,6 @@
         "end_brazil": null,
         "schedule_precision": "date",
         "calendar_date": "2026-12-30",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
-        "id": "2026-12-23-mega-glalie-raids",
-        "title": "Megarreides: Mega Glalie",
-        "summary": "De 23 a 29/12, Mega Glalie aparece na rotação de Megarreides.",
-        "category": "mega_raid_rotation",
-        "tags": [
-          "Megarreides",
-          "Mega Glalie",
-          "Global"
-        ],
-        "start_brazil": null,
-        "end_brazil": null,
-        "schedule_precision": "date",
-        "calendar_date": "2026-12-23",
         "source": {
           "name": "Pokémon GO • calendário oficial de dezembro",
           "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
@@ -767,15 +707,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 16,
+    "calendar_events_in_week": 14,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 16,
-    "events_in_weekly": 16,
+    "events_without_weekly_art": 14,
+    "events_in_weekly": 14,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-29T23:03:29.528137-03:00",
-    "current_items_filtered_at": "2026-12-29T23:03:29.508576-03:00",
+    "generated_at": "2026-12-30T06:41:28.444874-03:00",
+    "current_items_filtered_at": "2026-12-30T06:41:28.432610-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
