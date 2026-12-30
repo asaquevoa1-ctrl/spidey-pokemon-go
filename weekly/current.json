@@ -10,135 +10,17 @@
     {
       "date": "2026-12-28",
       "weekday": "monday",
-      "items": [
-        {
-          "id": "2026-12-28-winter-holiday-claim-window",
-          "title": "Passe GO: Festas de fim de ano — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Festas de fim de ano",
-            "Passe GO",
-            "Global"
-          ],
-          "start_brazil": "2026-12-28T20:00:00-03:00",
-          "end_brazil": "2026-12-30T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-29",
       "weekday": "tuesday",
-      "items": [
-        {
-          "id": "2026-12-28-winter-holiday-claim-window",
-          "title": "Passe GO: Festas de fim de ano — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Festas de fim de ano",
-            "Passe GO",
-            "Global"
-          ],
-          "start_brazil": "2026-12-28T20:00:00-03:00",
-          "end_brazil": "2026-12-30T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-30",
       "weekday": "wednesday",
-      "items": [
-        {
-          "id": "2026-12-28-winter-holiday-claim-window",
-          "title": "Passe GO: Festas de fim de ano — resgate final",
-          "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
-          "category": "go_pass_deadline",
-          "tags": [
-            "Pokémon GO oficial",
-            "Festas de fim de ano",
-            "Passe GO",
-            "Global"
-          ],
-          "start_brazil": "2026-12-28T20:00:00-03:00",
-          "end_brazil": "2026-12-30T20:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • comunicado oficial em português",
-            "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        },
-        {
-          "id": "2026-12-30-raid-hour-therian-trio",
-          "title": "Hora de Reides: Tornadus, Thundurus e Landorus (Forma Therian)",
-          "summary": "30/12, das 18h às 19h locais: Tornadus, Thundurus e Landorus em suas Formas Therian estarão em destaque.",
-          "category": "raid_hour",
-          "tags": [
-            "Hora de Reides",
-            "Forma Therian",
-            "Global"
-          ],
-          "start_brazil": "2026-12-30T18:00:00-03:00",
-          "end_brazil": "2026-12-30T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2026-12-31",
@@ -342,35 +224,6 @@
         }
       },
       {
-        "id": "2026-12-28-winter-holiday-claim-window",
-        "title": "Passe GO: Festas de fim de ano — resgate final",
-        "summary": "Depois do fim do evento, recompensas já desbloqueadas podem ser resgatadas até 30/12 às 20h locais.",
-        "category": "go_pass_deadline",
-        "tags": [
-          "Pokémon GO oficial",
-          "Festas de fim de ano",
-          "Passe GO",
-          "Global"
-        ],
-        "start_brazil": "2026-12-28T20:00:00-03:00",
-        "end_brazil": "2026-12-30T20:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • comunicado oficial em português",
-          "url": "https://pokemongo.com/pt-BR/news/winter-holiday-2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
-      {
         "id": "2026-12-29-new-year-2027",
         "title": "Ano-Novo 2027",
         "summary": "Data confirmada no calendário oficial de dezembro; detalhes e horário ainda não foram publicados em texto.",
@@ -430,34 +283,6 @@
       }
     ],
     "raids": [
-      {
-        "id": "2026-12-30-raid-hour-therian-trio",
-        "title": "Hora de Reides: Tornadus, Thundurus e Landorus (Forma Therian)",
-        "summary": "30/12, das 18h às 19h locais: Tornadus, Thundurus e Landorus em suas Formas Therian estarão em destaque.",
-        "category": "raid_hour",
-        "tags": [
-          "Hora de Reides",
-          "Forma Therian",
-          "Global"
-        ],
-        "start_brazil": "2026-12-30T18:00:00-03:00",
-        "end_brazil": "2026-12-30T19:00:00-03:00",
-        "source": {
-          "name": "Pokémon GO • calendário oficial de dezembro",
-          "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-          "confidence": "official"
-        },
-        "art": {},
-        "weekly_art": {
-          "url": "",
-          "width": 0,
-          "height": 0,
-          "sha256": "",
-          "source_role": "missing",
-          "kind": "missing",
-          "premium": false
-        }
-      },
       {
         "id": "2026-12-30-raids-therian-trio",
         "title": "Reides 5★: Tornadus, Thundurus e Landorus (Forma Therian)",
@@ -707,15 +532,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 14,
+    "calendar_events_in_week": 12,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 14,
-    "events_in_weekly": 14,
+    "events_without_weekly_art": 12,
+    "events_in_weekly": 12,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-30T14:52:39.102311-03:00",
-    "current_items_filtered_at": "2026-12-30T14:52:39.089355-03:00",
+    "generated_at": "2026-12-30T20:52:35.554136-03:00",
+    "current_items_filtered_at": "2026-12-30T20:52:35.535427-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
