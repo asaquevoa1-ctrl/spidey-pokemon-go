@@ -1,0 +1,19 @@
+{
+  "titulo": "📅 G47IX • EVENTO",
+  "mensagem": "⚡ Pokémon Spotlight Hour: Minun & Plusle!\n\n🍬 Bonus: 2× Catch Candy\n\n✨ Both Shinies are available, but Shiny rates are not boosted.\n\n#PokemonGO\n\n📌 Fonte: G47IX",
+  "url": "https://x.com/g47ix/status/2138476620545507548",
+  "gerar_gpx": false,
+  "aprovar": true,
+  "_source_id": "g47ix-2138476620545507548",
+  "status": "aguardando_curadoria_premium",
+  "etapa_editorial": "aguardando_curadoria_premium",
+  "pipeline": "spidey_premium_editorial",
+  "art_standard_version": "spidey-premium-v1",
+  "media_policy": "premium_editorial",
+  "arte_obrigatoria": true,
+  "arte_padrao_spidey": true,
+  "usar_logo_oficial": true,
+  "proibir_render_arte": true,
+  "proibir_fallback": true,
+  "created_at_utc": "2026-12-31T06:19:21.833594+00:00"
+}
