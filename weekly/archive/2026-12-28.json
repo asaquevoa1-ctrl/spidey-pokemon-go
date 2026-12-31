@@ -25,37 +25,7 @@
     {
       "date": "2026-12-31",
       "weekday": "thursday",
-      "items": [
-        {
-          "id": "2026-12-31-spotlight-plusle-minun",
-          "title": "Hora do Holofote: Plusle e Minun",
-          "summary": "31/12, das 18h às 19h locais: Plusle e Minun em destaque, com 2× Doces por captura.",
-          "category": "spotlight_hour",
-          "tags": [
-            "Hora do Holofote",
-            "Plusle",
-            "Minun",
-            "Global"
-          ],
-          "start_brazil": "2026-12-31T18:00:00-03:00",
-          "end_brazil": "2026-12-31T19:00:00-03:00",
-          "source": {
-            "name": "Pokémon GO • calendário oficial de dezembro",
-            "url": "https://pokemongo.com/pt-BR/news/monthly-content-update-dec2026",
-            "confidence": "official"
-          },
-          "art": {},
-          "weekly_art": {
-            "url": "",
-            "width": 0,
-            "height": 0,
-            "sha256": "",
-            "source_role": "missing",
-            "kind": "missing",
-            "premium": false
-          }
-        }
-      ]
+      "items": []
     },
     {
       "date": "2027-01-01",
@@ -532,15 +502,15 @@
     }
   ],
   "meta": {
-    "calendar_events_in_week": 12,
+    "calendar_events_in_week": 11,
     "events_with_weekly_art": 0,
     "events_with_premium_weekly_art": 0,
     "events_with_official_weekly_art": 0,
-    "events_without_weekly_art": 12,
-    "events_in_weekly": 12,
+    "events_without_weekly_art": 11,
+    "events_in_weekly": 11,
     "events_with_generated_weekly_art": 0,
-    "generated_at": "2026-12-31T12:35:29.141066-03:00",
-    "current_items_filtered_at": "2026-12-31T12:35:29.121761-03:00",
+    "generated_at": "2026-12-31T19:01:34.144466-03:00",
+    "current_items_filtered_at": "2026-12-31T19:01:34.128728-03:00",
     "source": "spidey-app/data/events.json + stamps.json + premium-approved-master.js"
   }
 }
